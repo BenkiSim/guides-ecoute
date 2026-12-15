@@ -1,0 +1,469 @@
+{
+ "fichier": "father-of-peace-the-year-of-madness-and-the-mystery-century",
+ "artiste": "Father of Peace",
+ "album": "The Year of Madness & The Mystery Century",
+ "annee": 2026,
+ "pochette": "https://images.genius.com/30b2bb3bf9730827a9b662ce0eac5631.1000x1000x1.jpg",
+ "apple_music_album_id": 6803535118,
+ "genius_prefixe": "https://genius.com/Father-of-peace-",
+ "fiche": [
+  [
+   "Sortie",
+   "25 septembre 2026 (24 septembre selon Genius)"
+  ],
+  [
+   "Label",
+   "Trade Secret Records (licence exclusive)"
+  ],
+  [
+   "Genre",
+   "Rock alternatif (Genius, Rate Your Music), avec des incursions metal, funk et garage"
+  ],
+  [
+   "Format",
+   "Double album, 16 titres, 45 min"
+  ],
+  [
+   "Groupe",
+   "Avshalom Ariel (chant, guitare), May Alpert (basse, chant), Tom Bollig (batterie)"
+  ]
+ ],
+ "contexte": "Trio israélien emmené par Avshalom Ariel (chant, guitare) avec Tom Bollig à la batterie, Father of Peace a explosé en 2024 avec Enemy, viral au point d'attirer l'attention de Fred Durst. Depuis, le groupe vit autant sur TikTok que sur scène : des dizaines de vidéos courtes et des dates de tournée qui affichent complet. Ce double album colle les huit nouveaux titres de The Mystery Century (avec May Alpert, la nouvelle bassiste) au mini-album The Year of Madness de 2024 (avec April Mandil à la basse). En pratique, c'est presque toute leur discographie en 45 minutes, et on entend le groupe passer de l'indie rock nerveux de 2024 à quelque chose de plus lourd et plus metal en 2026.",
+ "disques": [
+  {
+   "debut": 1,
+   "titre": "Disque 1 · The Mystery Century",
+   "etiquette": "Disque 1 · The Mystery Century (2026)"
+  },
+  {
+   "debut": 9,
+   "titre": "Disque 2 · The Year of Madness",
+   "etiquette": "Disque 2 · The Year of Madness (2024)"
+  }
+ ],
+ "sources": "Sources : Genius (crédits, annotations, dates de sortie), All Things Rock (critique du 26 septembre 2026), Spotify (durées), Apple Music (label). Les annotations Genius sont rédigées par des contributeurs et affichées depuis Genius. Usage personnel.",
+ "genres": {
+  "Rock alternatif": "Né dans les scènes indépendantes américaines et britanniques des années 1980 (R.E.M., Pixies), devenu grand public dans les années 1990 avec Nirvana ou Radiohead. Terme large : du rock à guitares qui se tient à l'écart des codes du rock FM.",
+  "Metal alternatif": "Apparu à la fin des années 1980 : riffs lourds du metal, mais structures, voix et textures empruntées au rock alternatif. Références : Faith No More, Tool, Deftones, System of a Down.",
+  "Hyperpop": "Courant né en ligne dans les années 2010 (PC Music, SOPHIE, 100 gecs) : pop poussée à l'excès, sons saturés, ruptures brutales, collages d'un genre à l'autre en quelques secondes.",
+  "Funk rock": "Fusion du groove funk (basse syncopée, guitare rythmique sèche) et de l'énergie rock. Pionniers : Funkadelic ; version la plus connue : Red Hot Chili Peppers.",
+  "Pop rock": "Rock à guitares taillé pour la chanson : couplets courts, refrains immédiats, production nette.",
+  "Indie rock": "Rock issu des labels indépendants, plus artisanal et plus libre dans le ton. Des Pavement des années 1990 aux Strokes et Arctic Monkeys des années 2000.",
+  "Garage rock": "Rock brut des années 1960 joué par des groupes amateurs (The Sonics, The Kingsmen), relancé au début des années 2000 (The White Stripes, The Hives). Son sale, tempo direct, peu d'effets.",
+  "Rock progressif": "Né à la fin des années 1960 (King Crimson, Yes, Genesis) : morceaux construits en parties, changements de mesure, virtuosité. Héritiers modernes : The Mars Volta, Muse par moments.",
+  "Rock expérimental": "Rock qui privilégie la recherche sonore et les formes inhabituelles plutôt que le format chanson.",
+  "Couleurs moyen-orientales": "Emprunts aux musiques arabes, persanes ou juives orientales : modes (maqâm) avec seconde augmentée, ornements de la voix, rythmes impairs.",
+  "R&B alternatif": "Branche du R&B des années 2010 plus atmosphérique et introspective (Frank Ocean, The Weeknd, SZA). L'original d'Escapism. de RAYE en relève.",
+  "Ballade rock": "Morceau lent et mélodique au sein d'un répertoire rock, centré sur la voix et l'émotion."
+ },
+ "recadrage_genius": {
+  "42527543": [
+   92,
+   376
+  ],
+  "42527661": [
+   401,
+   685
+  ],
+  "42527666": [
+   704,
+   1018
+  ],
+  "42527677": [
+   1018,
+   1302
+  ],
+  "41651033": [
+   92,
+   608
+  ],
+  "41651090": [
+   634,
+   1275
+  ],
+  "39008464": [
+   88,
+   332
+  ],
+  "39008455": [
+   357,
+   554
+  ],
+  "41690720": [
+   570,
+   821
+  ],
+  "42490803": [
+   92,
+   354
+  ],
+  "42490808": [
+   378,
+   729
+  ],
+  "42490814": [
+   753,
+   1016
+  ]
+ },
+ "morceaux": [
+  {
+   "n": 1,
+   "titre": "The Chaos",
+   "duree": "3:28",
+   "slug_genius": "the-chaos",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Metal alternatif",
+    "Rock alternatif"
+   ],
+   "source_genre": "Genius classe le titre en rock alternatif ; All Things Rock compare son riff à Muse dans ses moments les plus lourds.",
+   "en_une_phrase": "Un riff de sept cordes qui écrase tout, et un refrain qu'on a en tête après une écoute : le nouveau Father of Peace commence fort.",
+   "histoire": "C'est le single qui a lancé la partie Mystery Century, sorti le 21 août 2026, un mois avant l'album. Il est crédité aux quatre musiciens, April Mandil comprise, ce qui suggère une écriture entamée avant son départ. C'est aussi le morceau qui montre le mieux le virage du groupe : là où The Year of Madness lorgnait vers l'indie rock, celui-ci assume une vraie lourdeur metal.",
+   "texte_resume": "Le narrateur est au milieu des décombres, visible de partout, et ne pense qu'à se tirer : dans l'espace ou sous terre, là où il pourrait fixer des « charts and numbers » jusqu'à ce que son âme vieillisse. Difficile de ne pas y entendre un groupe né sur TikTok qui parle de la pression des chiffres. Le refrain retourne les rôles (à toi de nous divertir), le couplet vise un type souriant en costume, mort à l'intérieur. Et puis le pont surprend : malgré tout, il croit encore au beau.",
+   "anecdotes": [],
+   "apple_music_id": 6803535120,
+   "genius_song_id": 14112960,
+   "clips": [
+    {
+     "youtube_id": "rE9NWhuWKOs",
+     "libelle": "Clip officiel"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titre": "Of Course",
+   "duree": "1:47",
+   "slug_genius": "of-course",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Metal alternatif",
+    "Hyperpop"
+   ],
+   "source_genre": "All Things Rock le décrit comme du System of a Down passé par le filtre de 100 gecs, figure de l'hyperpop.",
+   "en_une_phrase": "Une minute quarante-sept de n'importe quoi parfaitement maîtrisé : ça part dans tous les sens et ça retombe toujours sur ses pattes.",
+   "histoire": "Inédit, sorti avec l'album. C'est le morceau le plus court du disque et l'un des plus appréciés par la critique (10/10 chez All Things Rock). Il illustre bien le principe du groupe : chaque passage de 30 secondes pourrait servir de vidéo à lui seul.",
+   "texte_resume": "Aucune histoire à suivre ici, plutôt une série de saynètes absurdes : se faire rouler dessus par des pneus XL, des engueulades au dîner, un « big pig » qui désigne le gagnant. C'est l'écriture par images et par sons de System of a Down, où le sens compte moins que le rythme des mots. Le pré-refrain détonne par son calme, puis une voix parlée te félicite d'être entré dans la « nouvelle ère ». Clin d'œil évident au titre du disque.",
+   "anecdotes": [],
+   "apple_music_id": 6803535573,
+   "genius_song_id": 14112993,
+   "clips": []
+  },
+  {
+   "n": 3,
+   "titre": "No Complaints",
+   "duree": "2:00",
+   "slug_genius": "no-complaints",
+   "production": "Avshalom Ariel, Tom Bollig (coproduction Gal Oved)",
+   "invites": "aucun",
+   "genres": [
+    "Rock alternatif",
+    "Pop rock"
+   ],
+   "source_genre": "Genius le classe en rock ; la critique le range parmi les singles les plus joyeux du groupe.",
+   "en_une_phrase": "Le morceau le plus lu de l'album sur Genius : un refrain qui reste et un humour qui fait passer la déprime.",
+   "histoire": "Sorti en single le 20 juin 2025, entre le premier mini-album et le nouveau disque. Il a été enregistré avec April Mandil à la basse, et co-produit, mixé et masterisé par Gal Oved, l'ingénieur qui suit le groupe depuis ses débuts. C'est aujourd'hui le titre le plus consulté de l'album sur Genius (environ 16 000 vues).",
+   "texte_resume": "Ça commence par un « fuck my life » sans détour, l'envie de tout lâcher en soirée, puis le refus de « retourner en enfer ». Le refrain est le cœur du morceau : pas de plaintes, pas de drame, et surtout pas de paillettes sur le pyjama. C'est absurde et attendrissant à la fois. Le pont devient plus sincère, sur la peur des temps durs et l'envie d'avancer à deux, avant une dernière pique, fier de vivre dans ce « Futurama ».",
+   "anecdotes": [
+    "Le morceau s'arrête net à deux minutes. La critique d'All Things Rock le regrette, mais ça colle au format des réseaux sur lesquels le groupe s'est fait connaître."
+   ],
+   "apple_music_id": 6803535579,
+   "genius_song_id": 12156725,
+   "clips": []
+  },
+  {
+   "n": 4,
+   "titre": "Persian",
+   "duree": "2:14",
+   "slug_genius": "persian",
+   "production": "Avshalom Ariel, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Rock alternatif",
+    "Couleurs moyen-orientales"
+   ],
+   "source_genre": "All Things Rock parle d'une « aventure sonore moyen-orientale » ; le podcast Minting New Rock Star souligne les influences arabes et orientales du groupe.",
+   "en_une_phrase": "Une chanson d'amitié qui se moque d'elle-même, sur des gammes orientales menaçantes.",
+   "histoire": "Sorti en single le 27 mars 2026 avec un clip officiel. Selon les annotations Genius, la « personne persane » est Tom Bollig, le batteur, d'origine iranienne. Un Israélien qui écrit une déclaration d'amitié à un Iranien, sur fond de conflit ouvert entre les deux pays : c'est sans doute le morceau le plus politique du groupe, même s'il ne le dit jamais frontalement. Côté crédits, Ariel est l'auteur principal, Bollig est crédité comme co-compositeur et co-parolier.",
+   "texte_resume": "Il y a dans « la famille » quelqu'un que le narrateur croit persan, un vrai cheval de Troie, dont l'histoire contredit l'Histoire. Il jalouse ses muscles et finit par lui lancer un « je t'aime, mon farsi ». Puis ça déraille : une chasse amoureuse sans fin, un amour couvert de sang, et une pique à ceux qui parlent de Dieu en vain. Le ton reste léger, mais le sujet ne l'est pas.",
+   "anecdotes": [
+    "Selon des fans sur Genius, l'admiration d'Avshalom pour les muscles de Tom est une blague récurrente des vidéos du groupe."
+   ],
+   "apple_music_id": 6803535582,
+   "genius_song_id": 13306477,
+   "clips": [
+    {
+     "youtube_id": "yEpid5qAWfY",
+     "libelle": "Clip officiel"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titre": "mysterycentury",
+   "duree": "2:32",
+   "slug_genius": "mysterycentury",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Rock alternatif",
+    "Rock progressif"
+   ],
+   "source_genre": "Genius le classe en rock alternatif ; All Things Rock le présente comme le morceau le plus « avancé » du disque, ce qui le rapproche du prog.",
+   "en_une_phrase": "Le morceau-titre, et probablement le plus ambitieux : de la science-fiction de bande dessinée portée par un groupe qui joue très bien.",
+   "histoire": "Inédit, sorti avec l'album, il donne son nom à la partie Mystery Century. All Things Rock y voit la meilleure démonstration du niveau du trio, avec Tom Bollig qui se lâche enfin à la batterie. Vers la fin, un court passage chanté par May Alpert fait partie des moments que la critique retient le plus.",
+   "texte_resume": "Un rendez-vous maladroit, une phrase qui résume le disque (quand on fait confiance à la science, on perd la magie), et c'est parti. Black-out des communications, ciel qui s'ouvre, nouveaux venus, chute des entreprises. Les flics sentent les intentions et lâchent leurs armes, on part en pieuvre volante vers « Nueva Ithaca ». Tout se termine dans un vaisseau en panne, le caleçon plein de sable. C'est complètement absurde, mais il y a une vraie idée derrière : un siècle où le merveilleux reprend sa place.",
+   "anecdotes": [],
+   "apple_music_id": 6803535585,
+   "genius_song_id": 14112994,
+   "clips": []
+  },
+  {
+   "n": 6,
+   "titre": "In The Pond",
+   "duree": "2:36",
+   "slug_genius": "in-the-pond",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Ballade rock",
+    "Indie rock"
+   ],
+   "source_genre": "Genius le classe en rock alternatif ; c'est le titre le plus lent du disque.",
+   "en_une_phrase": "La seule vraie respiration du disque : une ballade douce, peut-être une chanson d'adieu.",
+   "histoire": "Inédit, sorti avec l'album. Placé juste avant Bluish, il fonctionne comme une pause au milieu d'un disque très chargé. La critique d'All Things Rock le trouve en retrait, mais il montre une facette du groupe qu'on entend peu ailleurs.",
+   "texte_resume": "Sous la pluie, dans l'étang, dans le feu, le narrateur promet de protéger l'autre et de rester près de lui. Le deuxième couplet change tout : il est « parti dans les champs du ciel ». On peut l'entendre comme quelqu'un qui parle après sa mort, ou simplement après une séparation. Le refrain joue sur l'idée d'être invisible (« unsee me ») tout en promettant qu'on se reverra.",
+   "anecdotes": [],
+   "apple_music_id": 6803535592,
+   "genius_song_id": 14112995,
+   "clips": []
+  },
+  {
+   "n": 7,
+   "titre": "Bluish",
+   "duree": "2:31",
+   "slug_genius": "bluish",
+   "production": "Avshalom Ariel, Tom Bollig (production additionnelle Gal Oved)",
+   "invites": "aucun",
+   "genres": [
+    "Funk rock",
+    "Rock alternatif"
+   ],
+   "source_genre": "All Things Rock le décrit comme un morceau funk rapide ; Genius le classe en rock.",
+   "en_une_phrase": "Le tube : un funk ultra-accrocheur sur une histoire d'amour qui n'existe qu'à travers un écran.",
+   "histoire": "Sorti le 30 janvier 2026, clip le 23 février. C'est le premier titre avec May Alpert, qui remplace April Mandil à la basse et chante le refrain avec Avshalom. Le groupe l'a poussé en boucle sur les réseaux, et ça a marché : c'est l'un des extraits qu'on retrouve dans le plus de vidéos courtes. Le mixage est signé Geoff Swan.",
+   "texte_resume": "Il se souvient de sa peau, plus de son visage. Le refrain en duo pose les bonnes questions : est-elle juste un souhait, un bug, un « strangely beautiful language » ? Des voix pixelisées au téléphone, un pouls qu'il sent dans ses os. Le « bluish », c'est la lumière bleue de l'écran. Puis l'eau devient dure comme du métal et il pense avoir passé un pacte avec le diable. C'est la chanson d'un type qui n'a jamais vraiment vécu de relation et pour qui ces échanges en ligne sont ce qui s'en approche le plus.",
+   "anecdotes": [],
+   "apple_music_id": 6803535594,
+   "genius_song_id": 13089114,
+   "clips": [
+    {
+     "youtube_id": "ujbBa324_4w",
+     "libelle": "Clip officiel"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "titre": "Heaven",
+   "duree": "2:09",
+   "slug_genius": "heaven",
+   "production": "Avshalom Ariel, Tom Bollig, April Mandil, May Alpert (coproduction Gal Oved)",
+   "invites": "aucun",
+   "genres": [
+    "Pop rock",
+    "Rock alternatif"
+   ],
+   "source_genre": "Genius le classe à la fois en rock, pop et alternatif.",
+   "en_une_phrase": "Un refrain euphorique qui cache un texte beaucoup plus tordu qu'il n'y paraît.",
+   "histoire": "Sorti en single le 29 août 2025. C'est l'un des rares titres coécrits avec des auteurs extérieurs, Curtis Peoples et kodeblooded, et l'un des plus pop du groupe. Il coupe brutalement autour de deux minutes, comme No Complaints.",
+   "texte_resume": "En surface c'est le paradis : le soleil en Sagittaire, des céréales à la cannelle, une vague folle. Mais les couplets disent autre chose : il a besoin qu'on lui confirme qu'on le déteste, il doit rester immobile pour sa sécurité. Et au milieu, une ligne qui nomme Israël et une femme qui meurt. Le contraste est voulu : le morceau a l'air léger, il ne l'est pas.",
+   "anecdotes": [],
+   "apple_music_id": 6803535596,
+   "genius_song_id": 12357158,
+   "clips": []
+  },
+  {
+   "n": 9,
+   "titre": "Business State Of Mind",
+   "duree": "3:25",
+   "slug_genius": "business-state-of-mind",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Indie rock",
+    "Rock alternatif"
+   ],
+   "source_genre": "All Things Rock décrit un couplet indie rock qui explose à la manière des Presidents of the United States of America ; Genius le classe en rock alternatif.",
+   "en_une_phrase": "Le morceau qui ouvre la première époque du groupe : une satire du boulot et un cri pour un café.",
+   "histoire": "Premier titre du mini-album The Year of Madness, sorti en single le 11 juin 2024. Le line-up d'origine joue dessus : Avshalom Ariel, Tom Bollig et April Mandil. On y entend déjà la recette du groupe : un couplet calme, puis tout part d'un coup.",
+   "texte_resume": "Un oiseau de nuit qui se fane comme un fruit qui tourne en légume, et qui interrompt une dispute pour prendre un appel. Le refrain dit tout : tout son temps passe entre le téléphone et les gens, alors qu'il veut juste un café. La troisième partie oppose ce qu'il aime vraiment (musique, vin, citron, citron vert). Le morceau monte en tension jusqu'à l'outro où le café devient franchement un « fucking coffee ».",
+   "anecdotes": [],
+   "apple_music_id": 6803535599,
+   "genius_song_id": 11083268,
+   "clips": []
+  },
+  {
+   "n": 10,
+   "titre": "Advice",
+   "duree": "3:18",
+   "slug_genius": "advice",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Garage rock",
+    "Indie rock"
+   ],
+   "source_genre": "All Things Rock parle d'un « garage rock stomp » porté par des harmonies vocales.",
+   "en_une_phrase": "Un anti-conseil plein d'autodérision, sur une base garage bien carrée.",
+   "histoire": "Sorti en single le 2 juillet 2024, quelques semaines après Business State of Mind. Il confirme la ligne du premier disque : guitares sèches, harmonies vocales soignées, textes qui rient de leurs propres angoisses.",
+   "texte_resume": "Il s'est réveillé là par erreur, il a fait semblant parce qu'il était trop nerveux, il voulait juste être normal. Donc ne lui demande surtout pas de conseil : il a passé des années dans le noir, à flotter dans sa propre galaxie, et ne tiendrait pas deux jours dans une téléréalité. Le pont lâche tout et réclame une vague en pleine figure. Au passage, une phrase sur une vie entière de folie à soigner, qui fait écho au titre du mini-album.",
+   "anecdotes": [],
+   "apple_music_id": 6803535601,
+   "genius_song_id": 11083269,
+   "clips": []
+  },
+  {
+   "n": 11,
+   "titre": "Escapism.",
+   "duree": "3:09",
+   "slug_genius": "escapism",
+   "production": "Avshalom Ariel, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Rock alternatif",
+    "R&B alternatif"
+   ],
+   "source_genre": "Reprise rock d'un titre de RAYE, classé R&B alternatif ; Genius classe cette version en rock.",
+   "en_une_phrase": "Une reprise rock de RAYE qui transforme une confession R&B en virée nocturne bien plus nerveuse.",
+   "histoire": "La version originale, Escapism. de RAYE avec 070 Shake, est sortie fin 2022 et a été un énorme succès viral. Father of Peace l'a reprise et publiée le 30 mai 2024 : c'est l'enregistrement le plus ancien de l'album. Les crédits d'écriture (RAYE, 070 Shake, Mike Sabath) viennent de là, pas du groupe.",
+   "texte_resume": "Une rupture annoncée la veille, et la fuite en avant : bar, verres, cocaïne à l'arrière du taxi, hôtel, et on recommence. Le pré-refrain énumère tout (appels, textos, larmes d'ivrogne) et le refrain supplie un médecin de faire passer la douleur. Le groupe garde le texte tel quel ; ça change la perspective, mais ça marche.",
+   "anecdotes": [],
+   "apple_music_id": 6803535754,
+   "genius_song_id": 11083270,
+   "clips": []
+  },
+  {
+   "n": 12,
+   "titre": "The Land Of Foreign Suns",
+   "duree": "2:20",
+   "slug_genius": "the-land-of-foreign-suns",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Indie rock",
+    "Funk rock"
+   ],
+   "source_genre": "All Things Rock évoque des basses « caoutchouteuses » et des guitares souples, typiques du funk, dans une chanson indie ; Genius la classe en rock alternatif.",
+   "en_une_phrase": "Deux minutes vingt d'exil intérieur, et selon All Things Rock le meilleur titre du premier disque.",
+   "histoire": "Sorti en single le 15 août 2024, coécrit avec Nir Horowitz, qu'on retrouve aussi sur Enemy. Dans le mini-album d'origine, il s'enchaîne directement avec The Year of Madness ; l'enchaînement est conservé ici.",
+   "texte_resume": "Au pays des soleils étrangers, il n'arrive plus à se mêler aux autres : la curiosité est partie, il ne reste qu'une voix en colère. Il voudrait plonger la tête dans l'eau vive et laisser un extraterrestre l'emporter. Les enfants sautent partout ; lui préfère rester sur son nuage orange. C'est court, mais c'est probablement le texte le plus juste du mini-album sur le sentiment de ne pas être à sa place.",
+   "anecdotes": [
+    "L'eau revient souvent chez le groupe : In The Pond, Bluish, et ici la « white water »."
+   ],
+   "apple_music_id": 6803535755,
+   "genius_song_id": 11083271,
+   "clips": []
+  },
+  {
+   "n": 13,
+   "titre": "The Year Of Madness",
+   "duree": "3:36",
+   "slug_genius": "the-year-of-madness",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Indie rock",
+    "Rock alternatif"
+   ],
+   "source_genre": "All Things Rock le décrit comme le titre lent et marquant du mini-album ; Genius le classe en rock alternatif.",
+   "en_une_phrase": "Le morceau-titre de 2024, et le plus grave : voir une amie proche s'effondrer sans pouvoir rien faire.",
+   "histoire": "Sorti avec le mini-album le 20 septembre 2024. C'est le titre qui donne son nom à la première époque du groupe, et sans doute le plus personnel. Le groupe en a publié une version retravaillée, « but it's not rock and it's faster ».",
+   "texte_resume": "Elle roule à contresens, franchit les lignes, s'enferme dans Mac Miller, Gilmore Girls et les Kardashian. Lui reste, « pour l'instant ». Le refrain dit qu'elle est « devenue deux », et plus loin il demande « quelle fille es-tu maintenant ». Entre les deux, le souvenir d'une nuit où il a dû appeler son père, pour la deuxième fois. Pas besoin d'en dire plus pour comprendre de quoi on parle.",
+   "anecdotes": [],
+   "apple_music_id": 6803535762,
+   "genius_song_id": 11083272,
+   "clips": [
+    {
+     "youtube_id": "krJ9SerWxFc",
+     "libelle": "Clip officiel"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "titre": "I'm A Unicorn",
+   "duree": "2:51",
+   "slug_genius": "im-a-unicorn",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Rock expérimental",
+    "Rock alternatif"
+   ],
+   "source_genre": "All Things Rock rapproche ce titre et Trapeze de l'audace sonore des derniers The Mars Volta ; Genius le classe en rock alternatif.",
+   "en_une_phrase": "Une berceuse planante et un peu perchée, l'un des titres les plus étranges du groupe.",
+   "histoire": "Sorti avec le mini-album le 20 septembre 2024. All Things Rock le considère comme un point faible du disque, tout en reconnaissant une prise de risque proche de The Mars Volta. On l'écoute plutôt pour son ambiance que pour sa structure.",
+   "texte_resume": "Tu es ma vie, tu es mon âme, j'ai envie de pleurer, je suis une licorne. Voilà le refrain. Autour, il est seul, il plane trop, il pense à sa voix du matin, il voudrait une dernière journée ensemble. Il y a aussi ce passage où il raconte avoir écrit quelque chose en dormant, sans plus rien y comprendre au réveil. Ça résume assez bien la chanson.",
+   "anecdotes": [],
+   "apple_music_id": 6803535769,
+   "genius_song_id": 11083273,
+   "clips": []
+  },
+  {
+   "n": 15,
+   "titre": "Enemy",
+   "duree": "3:34",
+   "slug_genius": "enemy",
+   "production": "non crédité sur Genius (écriture : Avshalom Ariel, Nir Horowitz, Tom Bollig)",
+   "invites": "aucun",
+   "genres": [
+    "Metal alternatif",
+    "Rock alternatif",
+    "Couleurs moyen-orientales"
+   ],
+   "source_genre": "All Things Rock compare son refrain à System of a Down et note un solo inspiré de mélodies traditionnelles israéliennes ; Genius le classe en rock.",
+   "en_une_phrase": "Le morceau qui a tout lancé : vouloir chasser quelqu'un de sa vie et finir par admettre qu'il fait partie de soi.",
+   "histoire": "Sorti en single le 25 juillet 2024, deux mois avant le mini-album. Il est devenu viral, a dépassé les centaines de milliers d'écoutes et a reçu le soutien public de Fred Durst, le chanteur de Limp Bizkit. C'est le morceau qui a fait connaître le groupe hors d'Israël. Une version avec cordes a suivi en février 2025, et il reste un des moments forts des concerts.",
+   "texte_resume": "Il a la nausée en repensant aux dégâts et voudrait le jeter de la voiture, puis carrément du pays. Il lui demande de l'oublier, tout en lui rappelant qu'il mangeait dans sa main. Le deuxième couplet lâche le morceau : il rêve encore de se réconcilier, et ça l'agace. D'où le refrain, l'ennemi qui fait partie de lui. Musicalement, la tension monte jusqu'à un refrain très System of a Down, avec un solo aux couleurs israéliennes au milieu.",
+   "anecdotes": [
+    "Certains commentateurs sur Genius ont donné une lecture politique à la ligne sur le fait de « jeter quelqu'un hors du pays ». Les annotations, elles, y lisent une rupture."
+   ],
+   "apple_music_id": 6803535772,
+   "genius_song_id": 11083263,
+   "clips": [
+    {
+     "youtube_id": "wcfO9ENSYAQ",
+     "libelle": "Clip officiel"
+    },
+    {
+     "youtube_id": "lL4ZOVyWXj0",
+     "libelle": "Clip officiel, version cordes"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "titre": "Trapeze",
+   "duree": "3:36",
+   "slug_genius": "trapeze",
+   "production": "Avshalom Ariel, April Mandil, May Alpert, Tom Bollig",
+   "invites": "aucun",
+   "genres": [
+    "Indie rock",
+    "Rock expérimental"
+   ],
+   "source_genre": "All Things Rock le rapproche, avec I'm A Unicorn, de l'audace sonore de The Mars Volta ; Genius le classe en rock alternatif.",
+   "en_une_phrase": "La fin du disque : un encouragement à quelqu'un qui monte sur scène pour la première fois.",
+   "histoire": "Dernier titre du mini-album de 2024, sorti le 20 septembre 2024, il ferme aussi l'édition double. Il conclut le disque sur une note d'espoir après une série de morceaux plus sombres.",
+   "texte_resume": "Quelqu'un sort de l'ombre, change de visage, commence à se faire un nom. Personne ne sait qui tu es tant que tu ne l'as pas chanté, et le narrateur promet d'être là pour applaudir. Le refrain installe une image très forte : sur un trapèze, larmes aux yeux, genoux qui tremblent, avec trois cents crabes en dessous. Venant d'un groupe qui est passé de l'anonymat à la viralité en quelques mois, c'est difficile de ne pas le prendre comme un autoportrait.",
+   "anecdotes": [],
+   "apple_music_id": 6803535777,
+   "genius_song_id": 11083274,
+   "clips": []
+  }
+ ]
+}

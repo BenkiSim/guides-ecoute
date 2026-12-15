@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide d'écoute · %%ARTIST%% · %%ALBUM%%</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap">
+<style>
+:root{--bg:#f3f2f2;--surface:#eae9e9;--ink:#201e1d;--accent:#ec3013;--accent-100:#fff2ef;--muted:#605d5d;--line:2px solid var(--ink)}
+*{box-sizing:border-box;border-radius:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Archivo",system-ui,sans-serif}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;font-weight:600;margin:0}
+a{color:inherit}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.layout{display:grid;grid-template-columns:300px 1fr;max-width:1440px;margin:0 auto;min-height:100vh}
+nav.side{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:var(--line);background:var(--surface);padding:18px 0 24px}
+.brand{padding:0 18px 14px;border-bottom:var(--line);display:flex;gap:12px;align-items:center;text-decoration:none}
+.brand img{width:56px;height:56px;border:var(--line);object-fit:cover}
+.brand b{display:block;font-weight:600;line-height:1.2;font-size:14px}.brand small{color:var(--muted);font-size:12px}
+.navdisc{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;padding:16px 18px 6px}
+.navhome{display:block;padding:10px 18px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid #d6d4d4}.navhome:hover{color:var(--accent)}
+.navitem{display:flex;gap:10px;align-items:baseline;padding:7px 18px;text-decoration:none;border-left:4px solid transparent;font-size:15px}
+.navitem:hover{background:var(--bg)}
+.navitem.active{border-left-color:var(--accent);background:var(--bg);font-weight:600}
+.navitem .num{color:var(--accent);font-variant-numeric:tabular-nums;width:20px}
+.navitem .tt{flex:1}.vico{color:var(--accent);flex:none;align-self:center}.mobnav .vico{width:10px;height:8px;margin-left:3px;vertical-align:middle}.clip{margin-top:28px}.ytthumb{display:none;position:absolute;inset:0}.ytthumb img{width:100%;height:100%;object-fit:cover;display:block}.ytthumb .play{position:absolute;left:50%;top:50%;width:72px;height:52px;margin:-26px 0 0 -36px;background:var(--accent)}.ytthumb .play:after{content:"";position:absolute;left:29px;top:15px;border-left:20px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}.ytthumb:hover .play{background:var(--ink)}html.local .ytthumb{display:block}html.local .ytbox iframe{display:none}.ytbox{position:relative;max-width:900px;aspect-ratio:16/9;background:#000;border:var(--line)}.ytbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.navitem .dur{font-size:12px;color:var(--muted)}
+.navintro{display:block;padding:10px 18px 0;font-size:14px;font-weight:600;text-decoration:none}
+main{padding:28px 40px 60px;min-width:0}
+header.album{display:grid;grid-template-columns:minmax(200px,340px) 1fr;gap:32px;align-items:start;border-bottom:var(--line);padding-bottom:28px;margin-bottom:28px}
+.cover{border:var(--line);aspect-ratio:1;overflow:hidden;background:var(--surface)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-size:40px;line-height:1.05;margin:6px 0 6px}
+.artist{font-size:20px;font-weight:600;margin-bottom:16px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px;border-top:var(--line);border-bottom:var(--line);padding:10px 0;margin:0 0 16px}
+.facts dt{color:var(--muted)}.facts dd{margin:0}
+.ctx{margin:0 0 14px;max-width:70ch}
+.hint{font-size:13px;color:var(--muted);margin:0}
+.btn{display:inline-block;border:var(--line);padding:7px 12px;font-size:14px;font-weight:600;text-decoration:none;background:var(--bg);cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.trackhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:var(--line);padding-bottom:12px}
+.trackhead h2{font-size:32px;line-height:1.1;margin:4px 0}
+.trackhead h2 .num{color:var(--accent)}
+.meta{font-size:14px;color:var(--muted);margin:0}
+.pn{display:flex;gap:8px}.pn.bottom{justify-content:space-between;margin-top:28px;border-top:var(--line);padding-top:14px}
+.player{margin:18px 0 6px}
+iframe.am{width:100%;max-width:720px;height:175px;border:var(--line);display:block;background:var(--surface)}
+.player .lnk{display:inline-block;margin-top:6px}
+.phrase{background:var(--accent-100);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0}
+.phrase h3{margin:0 0 4px}
+h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:22px 0 8px}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px}
+.colside{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow-y:auto;padding-right:4px}
+.gen{border:var(--line);padding:12px;background:#fff;overflow:auto;max-height:75vh}
+.ann{border-top:var(--line);padding:10px 0 8px}
+.ann blockquote{margin:0 0 6px;font-weight:600;font-size:18px;line-height:1.3}
+.ann p{margin:0;font-size:15px}
+ul{margin:0;padding-left:18px}li{margin-bottom:6px;font-size:15px}
+a.lnk{font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);font-size:14px}
+footer{margin-top:40px;font-size:12px;color:var(--muted);border-top:var(--line);padding-top:10px}
+.genre{margin:16px 0 0;padding:12px 0;border-top:var(--line);border-bottom:var(--line)}
+.glabel{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-right:10px}
+.gtag{position:relative;display:inline-block;border:var(--line);background:var(--ink);color:var(--bg);padding:4px 10px;margin:0 6px 6px 0;font-weight:600;font-size:14px;cursor:help}
+.gtag .gdef{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:20;width:320px;max-width:80vw;background:var(--bg);color:var(--ink);border:var(--line);border-top:4px solid var(--accent);padding:10px 12px;font-weight:400;font-size:14px;line-height:1.5;box-shadow:0 12px 32px rgba(45,43,43,.25)}
+.gtag:hover .gdef,.gtag:focus .gdef{display:block}
+.gsrc{font-size:13px;color:var(--muted);margin:4px 0 0}
+.resume{max-width:75ch}
+.genwrap{max-width:none}
+iframe.gframe{width:100%;height:80vh;border:var(--line);background:#fff;display:block}
+.gfall,.ghint{font-size:13px;color:var(--muted);margin:6px 0}
+.mobnav{display:none}
+@media (max-width:960px){
+ .layout{grid-template-columns:1fr}
+ nav.side{display:none}
+ .mobnav{display:flex;position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:var(--line);overflow-x:auto;gap:0}
+ .mobnav a{flex:0 0 auto;padding:10px 12px;text-decoration:none;font-weight:600;font-size:14px;border-right:1px solid var(--muted)}
+ .mobnav a.active{background:var(--accent);color:#fff}
+ main{padding:18px 16px 48px}
+ header.album{grid-template-columns:1fr;gap:16px}
+ h1{font-size:30px}
+ .cols{grid-template-columns:1fr;gap:0}
+ .colside{position:static;max-height:none;overflow:visible}
+ .trackhead h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+<div class="mobnav" id="mobnav"><a href="#intro" data-n="0">Intro</a>%%MOBNAV%%</div>
+<div class="layout">
+<nav class="side">
+<a class="brand" href="#intro"><img src="%%COVER%%" alt=""><span><b>%%ALBUM%%</b><small>%%ARTIST%% · Guide d'écoute</small></span></a>
+%%HOME%%<a class="navintro" href="#intro">Présentation de l'album</a>
+%%NAV%%
+</nav>
+<main>
+<section id="intro" class="intro">
+<header class="album">
+<div class="cover"><img src="%%COVER%%" alt="Pochette de %%ALBUM%%"></div>
+<div>
+<div class="kicker">Guide d'écoute</div>
+<h1>%%ALBUM%%</h1>
+<div class="artist">%%ARTIST%%</div>
+<dl class="facts">
+%%FACTS%%
+</dl>
+<p class="ctx">%%CTX%%</p>
+<p class="hint">Un seul titre s'affiche à la fois, pour ne pas lire en avance. Navigation : menu des titres, boutons Précédent / Suivant, ou flèches gauche et droite du clavier.</p>
+<p style="margin-top:14px"><a class="btn primary" href="#t1">Commencer l'écoute &rarr;</a></p>
+</div>
+</header>
+</section>
+%%CARDS%%
+<footer>%%FOOTER%%</footer>
+</main>
+</div>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section.track'));
+  var intro=document.getElementById('intro');
+  var links=[].slice.call(document.querySelectorAll('[data-n]'));
+
+  var LOCAL=location.protocol==='file:'; if(LOCAL) document.documentElement.classList.add('local');
+  function loadGenius(sec){
+    var f=sec.querySelector('iframe.gframe'); if(!f||f.dataset.loaded) return;
+    var id=f.dataset.gid; f.dataset.loaded='1';
+    var GCSS=%%GCSS%%, GJS=%%GJS%%;
+    f.srcdoc='<!DOCTYPE html><html><head><meta charset="utf-8"><base href="https://genius.com/" target="_blank"><style>'+GCSS+'<\/style><script>'+GJS+'<\/script></head><body><div id="rg_embed_link_'+id+'" class="rg_embed_link" data-song-id="'+id+'"></div><script crossorigin src="https://genius.com/songs/'+id+'/embed.js"><\/script></body></html>';
+    function fit(){try{var d=f.contentDocument; if(d&&d.body){var h=Math.max(d.body.scrollHeight,d.documentElement.scrollHeight); if(h>200) f.style.height=(h+40)+'px';}}catch(e){}}
+    f.addEventListener('load',function(){fit(); setTimeout(fit,800); setTimeout(fit,2500); try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}});
+  }
+  function show(){
+    var m=location.hash.match(/^#t(\d+)$/); var n=m?+m[1]:0;
+    if(n<1||n>secs.length) n=0;
+    intro.hidden = n!==0;
+    secs.forEach(function(s,i){ var on=(i+1)===n; s.hidden=!on;
+      s.querySelectorAll('iframe[data-src]').forEach(function(f){ var want=(on&&!(LOCAL&&f.classList.contains('yt')))?f.dataset.src:'about:blank'; if(f.getAttribute('src')!==want) f.setAttribute('src',want); }); });
+
+    if(n>0) loadGenius(secs[n-1]);
+    links.forEach(function(a){ a.classList.toggle('active', +a.dataset.n===n); });
+    var act=document.querySelector('.mobnav a.active'); if(act) act.scrollIntoView({inline:'center',block:'nearest'});
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show); show();
+  document.addEventListener('keydown',function(e){
+    if(e.target.closest&&e.target.closest('input,textarea')) return;
+    var m=location.hash.match(/^#t(\d+)$/); var n=m?+m[1]:0;
+    if(e.key==='ArrowRight'&&n<secs.length) location.hash='#t'+(n+1);
+    if(e.key==='ArrowLeft'&&n>0) location.hash= n===1?'#intro':'#t'+(n-1);
+  });
+})();
+</script>
+</body>
+</html>
