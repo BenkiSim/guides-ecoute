@@ -19,6 +19,10 @@ def lire(nom):
     with open(os.path.join(ICI, nom), encoding="utf-8") as f:
         return f.read()
 
+def feat(t):
+    inv = str(t.get("invites", "")).strip()
+    return f'<small class="feat">feat. {esc(inv)}</small>' if inv and inv.lower() not in ("aucun", "aucune", "-") else ""
+
 def construire(chemin_json, sortie=None):
     with open(chemin_json, encoding="utf-8") as f:
         A = json.load(f)
@@ -42,7 +46,7 @@ def construire(chemin_json, sortie=None):
                 nav.append(f'<div class="navdisc">{esc(d["titre"])}</div>')
         clips = t.get("clips", [])
         nav.append(f'<a class="navitem" href="#t{n}" data-n="{n}"><span class="num">{n:02d}</span>'
-                   f'<span class="tt">{esc(t["titre"])}</span>{ICO if clips else ""}<span class="dur">{esc(t["duree"])}</span></a>')
+                   f'<span class="tt">{esc(t["titre"])}{feat(t)}</span>{ICO if clips else ""}<span class="dur">{esc(t["duree"])}</span></a>')
         prev = f'<a class="btn" href="#t{M[i-1]["n"]}">&larr; Précédent</a>' if i > 0 else '<span></span>'
         nxt = f'<a class="btn" href="#t{M[i+1]["n"]}">Suivant &rarr;</a>' if i < total - 1 else '<span></span>'
         anec = "".join(f"<li>{esc(a)}</li>" for a in t.get("anecdotes", []))

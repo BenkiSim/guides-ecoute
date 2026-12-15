@@ -42,7 +42,7 @@ Partir d'une copie de `albums/father-of-peace-the-year-of-madness-and-the-myster
 - `lien_accueil` (facultatif) : par défaut `../index.html`. Mettre `""` pour une page isolée sans lien de retour.
 
 **Morceau** (`morceaux`, dans l'ordre de la tracklist)
-- `n`, `titre`, `duree` (`m:ss`), `invites` (`aucun` si personne), `production`.
+- `n`, `titre`, `duree` (`m:ss`), `invites` (artistes en featuring séparés par des virgules, `aucun` si personne ; affichés en « feat. » dans la tracklist), `production`.
 - `slug_genius` : partie de l'URL Genius entre le préfixe et `-lyrics`.
 - `genius_song_id` : identifiant numérique Genius du morceau (visible dans le code de la page Genius : `"song_id":...`, ou via `genius.com/songs/<id>`).
 - `apple_music_id` : paramètre `?i=` de l'URL Apple Music du morceau.
