@@ -80,7 +80,7 @@ Si Genius ajoute ou modifie une annotation, refaire les mesures de ce morceau.
 - Le script de la page passe `node --check`.
 - Dans un navigateur : changement de morceau sans rechargement, lecteur Apple Music et clip qui s'arrêtent en changeant de morceau, annotations cadrées, pochette en couleur.
 - Typographie : Pirata One (police gothique, Google Fonts) uniquement pour le grand titre de l'accueil et le titre de l'album en tête de chaque guide ; tout le reste en Archivo, numéros et durées en Helvetica à chiffres alignés.
-- Lecteur Apple Music : barre fixe de 52 px en bas, qui ne montre que les boutons « Lire » et « Afficher sur Apple Music » de l'embed officiel (iframe 660 x 175 décalée de -118 px en haut et -146 px à gauche dans une fenêtre `.pcrop` de 352 x 44). Si Apple change la mise en page de son embed, remesurer ces deux décalages dans `gabarit.html`. Le bouton « Réduire » ramène la barre à 32 px, la lecture continue.
+- Lecteur Apple Music : barre fixe en bas qui montre l'embed officiel en entier, réduit à 60 % (iframe 600 x 175 avec `transform:scale(.6)` dans une fenêtre `.pcrop` de 360 x 105 ; 52 % sur téléphone). Ne pas recadrer l'embed : son contenu change pendant la lecture. Le bouton « Réduire » ne garde qu'une ligne avec le titre, la lecture continue.
 - En local (`file://`), YouTube refuse la lecture intégrée : la page affiche alors une vignette qui ouvre YouTube. En ligne (https) ou via `python3 -m http.server`, le clip se lit dans la page.
 
 ## 7. Publication
