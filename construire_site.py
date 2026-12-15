@@ -15,7 +15,7 @@ ACCUEIL = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guides d'écoute</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Pirata+One&display=swap">
 <style>
 :root{--bg:#f3f2f2;--surface:#eae9e9;--ink:#201e1d;--accent:#ec3013;--accent-100:#fff2ef;--muted:#605d5d;--line:2px solid var(--ink)}
 *{box-sizing:border-box;border-radius:0}
@@ -24,7 +24,7 @@ h1,h2,h3{font-weight:600;margin:0}
 header{border-bottom:var(--line);background:var(--surface)}
 .wrap{max-width:1440px;margin:0 auto;padding:28px 32px}
 .kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
-h1{font-size:44px;line-height:1.05;margin-top:6px}
+h1{font-family:"Pirata One","Archivo",serif;font-weight:400;font-size:58px;line-height:1.05;margin-top:6px;letter-spacing:.01em}
 .sub{color:var(--muted);margin:8px 0 0}
 .tools{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
 .tools input{font:inherit;padding:8px 12px;border:var(--line);background:#fff;min-width:260px}
