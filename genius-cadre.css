@@ -3,7 +3,8 @@ body{margin:0;padding:14px 482px 14px 18px!important;width:auto!important;positi
 [data-genius-referent-id]:hover,[data-genius-is-highlighted]{background:#ffc4b8!important}
 genius-back-page{position:absolute!important;left:auto!important;right:12px!important;bottom:auto!important;width:440px!important;max-width:none!important;overflow:hidden!important;z-index:50!important;border:2px solid #201e1d!important;background:#fff!important;box-shadow:none!important;transform:none!important;margin:0!important;transition:top .18s ease-out}
 genius-back-page:not(.showing){display:none!important}
-genius-back-page iframe{position:absolute!important;left:0!important;width:100%!important;height:4000px!important;border:0!important}
+html.gpre genius-back-page{opacity:0!important;pointer-events:none!important}
+genius-back-page iframe{position:absolute!important;left:0!important;width:100%!important;height:14000px!important;border:0!important}
 genius-back-page .gx{position:absolute;top:4px;right:6px;z-index:2;border:0;background:#201e1d;color:#fff;font:600 16px/1 Archivo,system-ui,sans-serif;width:26px;height:26px;cursor:pointer}
 genius-back-page-mobile-clickjacker{display:none!important}
 html.com-genius-Genius-showing,html.com-genius-Genius-showing body{overflow:visible!important}

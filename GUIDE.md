@@ -56,7 +56,9 @@ Partir d'une copie de `albums/father-of-peace-the-year-of-madness-and-the-myster
 
 ## 4. Règles de rédaction
 
-- Français, ton d'un passionné qui parle à quelqu'un qui s'y connaît : naturel, sans expliquer l'évident, pas robotique.
+- Français, ton académique et descriptif (demande de Simon, 15/12/2026) : analyser plutôt qu'interpréter, constater ce que dit le texte et ce que relèvent les sources, sans formules enthousiastes ni hypothèses présentées comme évidentes.
+- Pas de traductions approximatives des paroles anglaises : décrire le propos en français, citer au besoin quelques mots en anglais entre guillemets, sans les traduire mot à mot.
+- Aucune consigne d'usage dans les pages (« cliquez sur… », « si les paroles ne s'affichent pas… ») : Simon les a fait retirer.
 - Aucun tiret long (le script refuse le fichier), aucun émoji.
 - Chaque affirmation doit venir d'une source (Genius, critiques, pages officielles). Les dates contradictoires sont signalées entre parenthèses.
 - Ne jamais réécrire ni traduire les annotations Genius dans la page : elles sont affichées par Genius lui-même.
@@ -65,12 +67,14 @@ Partir d'une copie de `albums/father-of-peace-the-year-of-madness-and-the-myster
 
 Le panneau Genius liste toutes les annotations du morceau. Pour n'en montrer qu'une, la page le recadre grâce à `recadrage_genius` : pour chaque identifiant d'annotation (`data-genius-referent-id`), la position `[haut, bas]` en pixels de la carte active dans le panneau, à 440 px de large, sans zoom.
 
-Procédure (navigateur Chrome, à refaire seulement pour les morceaux annotés) :
-1. Ouvrir une page `https://example.com`, y écrire par script un document contenant le CSS de `genius-cadre.css` avec, pour `genius-back-page`, `top:0; height:1700px` et pour son `iframe`, `top:0`, plus l'embed `https://genius.com/songs/<genius_song_id>/embed.js`.
-2. Pour chaque passage surligné : cliquer sur le corps de la page (ferme l'annotation précédente), cliquer sur le passage, attendre 4 secondes, remettre `top:0` sur le panneau.
-3. Lire sur une capture le trait horizontal au-dessus du passage en jaune (haut) et celui sous la ligne « Upvote » (bas), en pixels depuis le haut du panneau. Défiler la page si la carte dépasse l'écran et ajouter le défilement.
-4. Ne pas utiliser de zoom CSS pour mesurer : il change la mise en page interne de Genius et fausse les valeurs.
-5. Reporter `"<id>": [haut, bas]` dans le JSON, reconstruire, puis vérifier en cliquant chaque passage : une seule annotation, ni la précédente ni la suivante visibles.
+Préchargement : au chargement de chaque morceau, `genius-cadre.js` clique lui-même deux fois sur chaque passage (120 ms d'écart, après une phase d'attente qui clique le premier passage jusqu'à ce que le panneau ait la classe `showing`), panneau masqué par la classe `gpre` sur `html`. Toutes les cartes sont ainsi chargées d'un coup et la mise en page du panneau est toujours la même. Un vrai clic de l'utilisateur interrompt le préchargement. L'iframe interne mesure 14000 px de haut (certaines cartes dépassent 10000 px).
+
+Procédure de mesure (automatisable, navigateur intégré ou Chrome) :
+1. Ouvrir un onglet sur `https://genius.com/api/songs/<genius_song_id>` (même origine que l'embed), y écrire par `document.write` un document contenant `genius-cadre.css`, `genius-cadre.js` et l'embed `https://genius.com/songs/<id>/embed.js`.
+2. Attendre la fin du préchargement (classe `gpre` retirée), cliquer le dernier passage pour afficher le panneau.
+3. Lire dans `contentDocument` de l'iframe du panneau chaque carte `.annotations_for_back_page > .embedded_annotation` : identifiant dans le href de `a.referent_content`, position par `getBoundingClientRect` (haut et bas relatifs au document du panneau).
+4. Ne pas utiliser de zoom CSS. Deux mesures successives doivent donner les mêmes valeurs.
+5. Reporter `"<id>": [haut, bas]` dans le JSON, reconstruire, puis vérifier qu'un clic n'affiche qu'une annotation.
 
 Si Genius ajoute ou modifie une annotation, refaire les mesures de ce morceau.
 

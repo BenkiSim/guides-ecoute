@@ -7,15 +7,34 @@
   "apple_music_album_id": 6842044292,
   "genius_prefixe": "https://genius.com/Laylow-",
   "fiche": [
-    ["Sortie", "4 décembre 2026"],
-    ["Label", "Digitalmundo (le label de Laylow)"],
-    ["Genre", "Rap français (Genius), avec des incursions rock, techno et dancehall"],
-    ["Format", "Album, 18 titres, 1 h 01"],
-    ["Artiste", "Laylow (Jérémy Larroux), production Loubenski et Mingo4u"]
+    [
+      "Sortie",
+      "4 décembre 2026"
+    ],
+    [
+      "Label",
+      "Digitalmundo (le label de Laylow)"
+    ],
+    [
+      "Genre",
+      "Rap français (Genius), avec des incursions rock, techno et dancehall"
+    ],
+    [
+      "Format",
+      "Album, 18 titres, 1 h 01"
+    ],
+    [
+      "Artiste",
+      "Laylow (Jérémy Larroux), production Loubenski et Mingo4u"
+    ]
   ],
-  "contexte": "Cinq ans de silence après L'Étrange Histoire de Mr. Anderson (2021), triple platine, et TRINITY (2020) : INTENSE est le troisième album de Laylow, annoncé le 16 novembre 2026 par une vidéo de trois minutes et présenté la veille de sa sortie dans un live diffusé sur Twitch, The Intense Show. Fini les concepts à personnages et l'univers numérique des deux premiers : ici tout part de l'émotion, et le son devient beaucoup plus brut, entre rap, guitares saturées, techno et dancehall. Loubenski tient presque toute la production, Mingo4u signe les titres les plus froids, et les invités viennent de loin (Beenie Man, FKA twigs, Blackhaine). C'est un disque exigeant et clivant, qui se livre mieux à la troisième écoute qu'à la première.",
+  "contexte": "INTENSE est le troisième album de Laylow, après TRINITY (2020) et L'Étrange Histoire de Mr. Anderson (2021), certifié triple platine. Il a été annoncé le 16 novembre 2026 par une vidéo de trois minutes, puis présenté la veille de sa sortie lors d'une émission diffusée sur Twitch, The Intense Show. Contrairement aux deux albums précédents, construits autour d'un concept narratif et d'un univers numérique, ce disque ne suit pas de récit d'ensemble. Sur le plan sonore, il élargit le rap vers les guitares saturées, la techno et le dancehall. Loubenski assure l'essentiel de la production, Mingo4u signe plusieurs titres, et les invités proviennent de scènes variées (Beenie Man, FKA twigs, Blackhaine, TH).",
   "disques": [
-    {"debut": 1, "titre": "Tracklist", "etiquette": "INTENSE (2026)"}
+    {
+      "debut": 1,
+      "titre": "Tracklist",
+      "etiquette": "INTENSE (2026)"
+    }
   ],
   "sources": "Sources : Genius (crédits, samples, descriptions, annotations), Apple Music (durées, label, invités), L'Éclaireur Fnac (critique de décembre 2026), Clash (décembre 2026). Les annotations Genius sont rédigées par des contributeurs et affichées depuis Genius. Usage personnel.",
   "genres": {
@@ -25,7 +44,920 @@
     "Dancehall": "Musique jamaïcaine née à la fin des années 1970, plus rapide et plus numérique que le reggae, chantée ou toastée par un deejay. Beenie Man, Bounty Killer et Vybz Kartel en sont des figures, et son rythme irrigue l'afrobeats et une bonne partie de la pop actuelle.",
     "Techno": "Musique électronique née à Detroit au milieu des années 1980 (Juan Atkins, Derrick May, Jeff Mills) : boucles répétitives, kick à quatre temps, sons de synthèse froids. Elle a pris racine à Berlin dans les années 1990 et revient régulièrement dans le rap par sa noirceur et sa pulsation."
   },
-  "recadrage_genius": {},
+  "recadrage_genius": {
+    "42434820": [
+      867,
+      1298
+    ],
+    "42644663": [
+      1501,
+      1841
+    ],
+    "42647969": [
+      90,
+      667
+    ],
+    "42648277": [
+      9498,
+      10112
+    ],
+    "42648664": [
+      90,
+      289
+    ],
+    "42649164": [
+      6108,
+      6307
+    ],
+    "42649727": [
+      313,
+      875
+    ],
+    "42649877": [
+      516,
+      715
+    ],
+    "42649878": [
+      1865,
+      2064
+    ],
+    "42649897": [
+      3644,
+      4109
+    ],
+    "42650004": [
+      5347,
+      5949
+    ],
+    "42650013": [
+      3419,
+      3597
+    ],
+    "42650206": [
+      4636,
+      4898
+    ],
+    "42650274": [
+      5124,
+      5323
+    ],
+    "42650294": [
+      2045,
+      2364
+    ],
+    "42650299": [
+      3025,
+      3266
+    ],
+    "42650441": [
+      2388,
+      2671
+    ],
+    "42650492": [
+      3661,
+      4090
+    ],
+    "42650496": [
+      6175,
+      6689
+    ],
+    "42651322": [
+      432,
+      909
+    ],
+    "42651403": [
+      5617,
+      6210
+    ],
+    "42651445": [
+      4639,
+      4871
+    ],
+    "42651554": [
+      2258,
+      2478
+    ],
+    "42651613": [
+      1048,
+      1281
+    ],
+    "42651731": [
+      2381,
+      2580
+    ],
+    "42651982": [
+      2784,
+      2962
+    ],
+    "42651990": [
+      2582,
+      2760
+    ],
+    "42652061": [
+      3400,
+      3760
+    ],
+    "42652065": [
+      5451,
+      5671
+    ],
+    "42652085": [
+      958,
+      1493
+    ],
+    "42652098": [
+      2861,
+      3082
+    ],
+    "42652404": [
+      5504,
+      6773
+    ],
+    "42652938": [
+      90,
+      310
+    ],
+    "42653921": [
+      1178,
+      2058
+    ],
+    "42654058": [
+      1177,
+      1565
+    ],
+    "42654059": [
+      2375,
+      2628
+    ],
+    "42654084": [
+      90,
+      408
+    ],
+    "42654090": [
+      2690,
+      3017
+    ],
+    "42654191": [
+      6745,
+      6923
+    ],
+    "42654216": [
+      5173,
+      5471
+    ],
+    "42654217": [
+      4908,
+      5214
+    ],
+    "42654241": [
+      1272,
+      1641
+    ],
+    "42654269": [
+      6797,
+      7208
+    ],
+    "42654378": [
+      7232,
+      7697
+    ],
+    "42654437": [
+      7721,
+      8069
+    ],
+    "42654488": [
+      8093,
+      8376
+    ],
+    "42654499": [
+      790,
+      1024
+    ],
+    "42654510": [
+      410,
+      845
+    ],
+    "42654537": [
+      2986,
+      3376
+    ],
+    "42654901": [
+      2013,
+      2837
+    ],
+    "42654986": [
+      1306,
+      1527
+    ],
+    "42655402": [
+      6331,
+      6595
+    ],
+    "42655483": [
+      6863,
+      7189
+    ],
+    "42655604": [
+      4317,
+      4612
+    ],
+    "42655830": [
+      1305,
+      1735
+    ],
+    "42656042": [
+      2682,
+      2914
+    ],
+    "42656206": [
+      962,
+      1439
+    ],
+    "42657154": [
+      531,
+      934
+    ],
+    "42657230": [
+      3848,
+      4091
+    ],
+    "42657424": [
+      664,
+      1025
+    ],
+    "42657466": [
+      2610,
+      2916
+    ],
+    "42657511": [
+      90,
+      386
+    ],
+    "42657519": [
+      1314,
+      1492
+    ],
+    "42657645": [
+      4908,
+      5149
+    ],
+    "42657658": [
+      3784,
+      3962
+    ],
+    "42657700": [
+      5468,
+      5646
+    ],
+    "42657748": [
+      3477,
+      3718
+    ],
+    "42657771": [
+      334,
+      640
+    ],
+    "42657793": [
+      887,
+      1170
+    ],
+    "42657848": [
+      2938,
+      3214
+    ],
+    "42657872": [
+      4377,
+      4577
+    ],
+    "42657905": [
+      5495,
+      5844
+    ],
+    "42658349": [
+      5238,
+      5480
+    ],
+    "42658762": [
+      1727,
+      2228
+    ],
+    "42658828": [
+      2252,
+      2837
+    ],
+    "42659428": [
+      2487,
+      2666
+    ],
+    "42660194": [
+      90,
+      515
+    ],
+    "42663060": [
+      1517,
+      1989
+    ],
+    "42663527": [
+      2425,
+      2667
+    ],
+    "42664584": [
+      3267,
+      3745
+    ],
+    "42664695": [
+      4631,
+      5078
+    ],
+    "42664698": [
+      7976,
+      8422
+    ],
+    "42665172": [
+      4325,
+      4884
+    ],
+    "42665588": [
+      5973,
+      6151
+    ],
+    "42665984": [
+      972,
+      1213
+    ],
+    "42666102": [
+      398,
+      598
+    ],
+    "42666284": [
+      2691,
+      3244
+    ],
+    "42666474": [
+      4076,
+      4308
+    ],
+    "42666669": [
+      2868,
+      3046
+    ],
+    "42667180": [
+      2274,
+      2558
+    ],
+    "42667192": [
+      504,
+      682
+    ],
+    "42671242": [
+      1037,
+      1311
+    ],
+    "42671331": [
+      441,
+      640
+    ],
+    "42671401": [
+      1802,
+      2022
+    ],
+    "42671424": [
+      2046,
+      2342
+    ],
+    "42671453": [
+      2366,
+      2586
+    ],
+    "42671517": [
+      869,
+      1154
+    ],
+    "42671570": [
+      1237,
+      1668
+    ],
+    "42671770": [
+      664,
+      863
+    ],
+    "42672667": [
+      3081,
+      3378
+    ],
+    "42679187": [
+      1665,
+      1990
+    ],
+    "42679252": [
+      9050,
+      9474
+    ],
+    "42679281": [
+      1589,
+      1980
+    ],
+    "42679461": [
+      2559,
+      3111
+    ],
+    "42679488": [
+      3848,
+      4111
+    ],
+    "42679686": [
+      1753,
+      1931
+    ],
+    "42679690": [
+      2264,
+      2463
+    ],
+    "42679705": [
+      3529,
+      3824
+    ],
+    "42680561": [
+      1049,
+      1290
+    ],
+    "42681135": [
+      1335,
+      2076
+    ],
+    "42681548": [
+      3402,
+      3601
+    ],
+    "42682752": [
+      3891,
+      4301
+    ],
+    "42683903": [
+      4673,
+      4851
+    ],
+    "42684371": [
+      90,
+      751
+    ],
+    "42684914": [
+      1450,
+      1628
+    ],
+    "42685654": [
+      5223,
+      5401
+    ],
+    "42686192": [
+      313,
+      624
+    ],
+    "42686745": [
+      90,
+      375
+    ],
+    "42687928": [
+      3944,
+      4607
+    ],
+    "42691961": [
+      3625,
+      3867
+    ],
+    "42692153": [
+      90,
+      289
+    ],
+    "42692564": [
+      739,
+      938
+    ],
+    "42694703": [
+      2371,
+      3130
+    ],
+    "42695401": [
+      3640,
+      3861
+    ],
+    "42695716": [
+      314,
+      492
+    ],
+    "42697230": [
+      775,
+      1248
+    ],
+    "42697234": [
+      899,
+      2401
+    ],
+    "42697417": [
+      3041,
+      3219
+    ],
+    "42697645": [
+      2858,
+      3057
+    ],
+    "42697834": [
+      90,
+      507
+    ],
+    "42697855": [
+      1058,
+      1644
+    ],
+    "42697899": [
+      377,
+      576
+    ],
+    "42698069": [
+      90,
+      290
+    ],
+    "42700510": [
+      4922,
+      5100
+    ],
+    "42701020": [
+      3646,
+      3824
+    ],
+    "42701210": [
+      8400,
+      8718
+    ],
+    "42701735": [
+      4114,
+      4293
+    ],
+    "42701869": [
+      1819,
+      2145
+    ],
+    "42701906": [
+      3886,
+      4214
+    ],
+    "42702207": [
+      999,
+      1198
+    ],
+    "42702248": [
+      462,
+      640
+    ],
+    "42702276": [
+      2604,
+      2782
+    ],
+    "42702332": [
+      3621,
+      3862
+    ],
+    "42702370": [
+      2169,
+      2347
+    ],
+    "42702866": [
+      1551,
+      1729
+    ],
+    "42703102": [
+      1516,
+      1778
+    ],
+    "42705218": [
+      6619,
+      6839
+    ],
+    "42705828": [
+      1194,
+      1477
+    ],
+    "42705872": [
+      2088,
+      2329
+    ],
+    "42706117": [
+      2022,
+      2413
+    ],
+    "42706809": [
+      2004,
+      2351
+    ],
+    "42706887": [
+      3135,
+      3622
+    ],
+    "42706946": [
+      1692,
+      2250
+    ],
+    "42707002": [
+      4601,
+      4884
+    ],
+    "42707023": [
+      4133,
+      4353
+    ],
+    "42707040": [
+      539,
+      843
+    ],
+    "42707049": [
+      5102,
+      5427
+    ],
+    "42707064": [
+      1322,
+      1703
+    ],
+    "42707069": [
+      3106,
+      3453
+    ],
+    "42707079": [
+      7626,
+      7952
+    ],
+    "42707101": [
+      7213,
+      7602
+    ],
+    "42707123": [
+      5695,
+      6084
+    ],
+    "42707143": [
+      90,
+      522
+    ],
+    "42707150": [
+      546,
+      766
+    ],
+    "42707164": [
+      3290,
+      3637
+    ],
+    "42707229": [
+      1759,
+      2021
+    ],
+    "42707235": [
+      2695,
+      3001
+    ],
+    "42707238": [
+      6713,
+      6997
+    ],
+    "42707258": [
+      691,
+      1040
+    ],
+    "42707263": [
+      1447,
+      1795
+    ],
+    "42707331": [
+      3154,
+      3395
+    ],
+    "42707364": [
+      4238,
+      4543
+    ],
+    "42707395": [
+      4567,
+      4916
+    ],
+    "42707426": [
+      600,
+      926
+    ],
+    "42707429": [
+      950,
+      1233
+    ],
+    "42707431": [
+      1257,
+      1541
+    ],
+    "42707446": [
+      1565,
+      1998
+    ],
+    "42707465": [
+      90,
+      353
+    ],
+    "42707502": [
+      399,
+      705
+    ],
+    "42707504": [
+      729,
+      1153
+    ],
+    "42707519": [
+      2652,
+      3087
+    ],
+    "42707524": [
+      3111,
+      3395
+    ],
+    "42707525": [
+      3419,
+      3745
+    ],
+    "42707803": [
+      90,
+      577
+    ],
+    "42707806": [
+      6234,
+      6721
+    ],
+    "42707872": [
+      648,
+      975
+    ],
+    "42707885": [
+      1222,
+      1590
+    ],
+    "42707929": [
+      90,
+      438
+    ],
+    "42707934": [
+      664,
+      1034
+    ],
+    "42707949": [
+      1668,
+      1973
+    ],
+    "42707956": [
+      1997,
+      2357
+    ],
+    "42707965": [
+      2806,
+      3220
+    ],
+    "42708015": [
+      2014,
+      2234
+    ],
+    "42708027": [
+      8742,
+      9026
+    ],
+    "42708088": [
+      933,
+      1282
+    ],
+    "42708110": [
+      1955,
+      2240
+    ],
+    "42708122": [
+      3243,
+      3505
+    ],
+    "42708141": [
+      2861,
+      3243
+    ],
+    "42708144": [
+      3769,
+      4052
+    ],
+    "42708146": [
+      4332,
+      4615
+    ],
+    "42708148": [
+      4895,
+      5199
+    ],
+    "42708182": [
+      601,
+      1013
+    ],
+    "42708194": [
+      2100,
+      2535
+    ],
+    "42708199": [
+      4135,
+      4673
+    ],
+    "42708220": [
+      5048,
+      5593
+    ],
+    "42708230": [
+      4697,
+      5024
+    ],
+    "42708247": [
+      90,
+      417
+    ],
+    "42708345": [
+      90,
+      374
+    ],
+    "42708359": [
+      622,
+      948
+    ],
+    "42708425": [
+      3268,
+      3616
+    ],
+    "42708434": [
+      3885,
+      4276
+    ],
+    "42708446": [
+      4300,
+      4649
+    ],
+    "42708454": [
+      4875,
+      5158
+    ],
+    "42708472": [
+      5182,
+      5444
+    ],
+    "42708475": [
+      5670,
+      5932
+    ],
+    "42708477": [
+      5956,
+      6240
+    ],
+    "42708493": [
+      90,
+      480
+    ],
+    "42708503": [
+      706,
+      1054
+    ],
+    "42708507": [
+      1078,
+      1426
+    ],
+    "42708520": [
+      1652,
+      1958
+    ],
+    "42708526": [
+      1982,
+      2331
+    ],
+    "42708532": [
+      2355,
+      2844
+    ],
+    "42708534": [
+      3070,
+      3417
+    ],
+    "42708576": [
+      1064,
+      1423
+    ],
+    "42708584": [
+      2353,
+      2658
+    ],
+    "42708588": [
+      3238,
+      3620
+    ],
+    "42749433": [
+      3742,
+      3920
+    ],
+    "42771977": [
+      2502,
+      2834
+    ]
+  },
   "morceaux": [
     {
       "n": 1,
@@ -34,13 +966,15 @@
       "slug_genius": "eglise-and-grillz",
       "production": "Loubenski",
       "invites": "Daniel Taylor, The Trinity Choir",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap ; L'Éclaireur Fnac relève les chants religieux qui ouvrent l'album.",
-      "en_une_phrase": "Un chœur d'église, un grillz qui brille : en trois minutes, Laylow pose tout le disque, la foi et l'ego, le doute et la flambe.",
-      "histoire": "C'est le premier morceau qu'on a entendu : ses paroles viennent de la vidéo d'annonce publiée le 16 novembre 2026, celle qui a mis fin à cinq ans d'attente. Le chœur qui ouvre le titre est celui de The Trinity Choir, dirigé par le contre-ténor canadien Daniel Taylor, tous deux crédités en invités sur Apple Music. Placer de la musique sacrée en tête d'un album de rap, c'est donner le ton : INTENSE se veut un disque de recherche intérieure plus qu'un retour en fanfare.",
-      "texte_resume": "Le chœur chante l'agneau de William Blake, puis Laylow arrive et demande « deux-trois secondes » pour retrouver un feeling qu'il a cherché pendant des années. Tout le morceau tourne autour de cette quête : le voyage (L.A., Londres, Tokyo), la peur d'avoir perdu la flamme, la conviction qu'il faut y croire pour le voir. Le refrain résume l'image du titre, souviens-toi de l'église et du grillz : le sacré et le bling dans la même phrase, ce qu'il a toujours été. Vers la fin, il lâche prise : c'est Dieu qui a la vision, personne ne pourra croire à sa place.",
+      "en_une_phrase": "Titre d'ouverture qui associe un chœur de musique sacrée à un texte rap centré sur la foi et la réussite matérielle.",
+      "histoire": "Les paroles de ce morceau sont apparues pour la première fois dans la vidéo d'annonce publiée le 16 novembre 2026. Le chœur d'ouverture est interprété par The Trinity Choir, sous la direction du contre-ténor canadien Daniel Taylor, tous deux crédités comme invités sur Apple Music. L'ouverture d'un album de rap par de la musique sacrée annonce la place qu'occupent les thèmes religieux dans le reste du disque.",
+      "texte_resume": "Le chœur chante les premiers vers de The Lamb, poème de William Blake. Laylow entre ensuite et décrit la recherche d'un état émotionnel qu'il dit avoir poursuivi pendant des années, en évoquant des déplacements (L.A., Londres, Tokyo) et la crainte de l'avoir perdu. Le refrain associe les deux termes du titre, l'église et le grillz, c'est-à-dire le registre religieux et celui de l'ostentation. La fin du morceau attribue à Dieu la maîtrise de la « vision ».",
       "anecdotes": [
-        "« Little Lamb who made thee » : les premiers mots du disque sont ceux de The Lamb, poème de William Blake tiré des Songs of Innocence (1789)."
+        "Les premiers mots de l'album sont ceux de The Lamb, poème de William Blake extrait des Songs of Innocence (1789)."
       ],
       "apple_music_id": 6842044297,
       "genius_song_id": 14663360,
@@ -53,13 +987,16 @@
       "slug_genius": "toro",
       "production": "Loubenski, Wraith9",
       "invites": "aucun",
-      "genres": ["Rap français", "Trap"],
+      "genres": [
+        "Rap français",
+        "Trap"
+      ],
       "source_genre": "Genius classe le titre en rap ; sa description parle de basses profondes et d'une ambiance sombre, typiques de la trap.",
-      "en_une_phrase": "L'uppercut de l'album : une intro brouillée, puis le morceau explose sans prévenir et ne relâche plus la pression.",
-      "histoire": "L'Éclaireur Fnac le décrit justement comme un coup de poing : après une introduction parasitée par un bruit de fond, le beat tombe d'un coup. Loubenski y glisse un sample de Never Never Land de Todd Rundgren, et Genius relève deux interpolations : le « That's the shit I don't like » de Chief Keef (I Don't Like, 2012, pilier de la drill de Chicago) et un clin d'œil à 10', un ancien titre de Laylow. Deux minutes et demie, pas une seconde de trop.",
-      "texte_resume": "Laylow se voit en taureau lancé dans l'arène : réservoir vide devant la station, il chasse toujours ses émotions, pour le meilleur et pour le pire. Le texte enchaîne les flashs (moto, Lamborghini Murciélago, cuir italien) mais revient sans cesse au même refrain, la vie, la mort du Toro. Derrière l'egotrip, un doute : qui a dit que la musique était un endroit sûr ? Il s'ouvre en musique et ça lui fait du mal. Le personnage est flamboyant, mais il sait comment finit la corrida.",
+      "en_une_phrase": "Morceau court et percussif, construit sur une rupture nette entre une introduction brouillée et le beat principal.",
+      "histoire": "L'Éclaireur Fnac décrit le titre comme un coup de poing : après une introduction parasitée par un bruit de fond, le beat entre brusquement. Loubenski y utilise un sample de Never Never Land de Todd Rundgren. Genius relève deux interpolations : une ligne de I Don't Like de Chief Keef (2012), titre de référence de la drill de Chicago, et une référence à 10', ancien morceau de Laylow.",
+      "texte_resume": "Le narrateur se compare à un taureau lancé dans l'arène. Le texte juxtapose des images de luxe (moto, Lamborghini Murciélago, cuir italien) et revient au refrain sur « la vie, la mort du Toro ». Un passage remet en question l'idée que la musique soit un « endroit sûr » et associe l'expression personnelle à une forme de souffrance. La métaphore de la corrida inscrit l'egotrip dans une issue présentée comme fatale.",
       "anecdotes": [
-        "Le titre sample Never Never Land de Todd Rundgren et reprend la ligne la plus célèbre de I Don't Like de Chief Keef."
+        "Le titre utilise un sample de Never Never Land de Todd Rundgren et reprend une ligne de I Don't Like de Chief Keef."
       ],
       "apple_music_id": 6842044298,
       "genius_song_id": 14754962,
@@ -72,11 +1009,14 @@
       "slug_genius": "megastar",
       "production": "Mingo4u",
       "invites": "TH",
-      "genres": ["Rap français", "Trap"],
+      "genres": [
+        "Rap français",
+        "Trap"
+      ],
       "source_genre": "Genius classe le titre en rap ; la description Genius oppose l'imaginaire de cité de TH à l'esthétique futuriste et froide de Laylow.",
-      "en_une_phrase": "Deux mondes dans le même morceau : la rue de TH, la science-fiction de Laylow, et une question qui les relie, scam ou mégastar ?",
-      "histoire": "Seul invité rappeur francophone de l'album, TH ouvre avec un couplet très ancré dans la cité (Bondy Nord), avant que Laylow bascule dans son registre cyber et décomplexé. La production de Mingo4u est l'une des plus froides du disque, et c'est ce contraste qui fait le titre : l'un raconte d'où il vient, l'autre ce qu'il est devenu.",
-      "texte_resume": "TH parle de Bondy Nord, de grosses allemandes et d'argent liquide. Laylow, lui, se met en vitrine : qu'on le regarde comme la Joconde, comme une œuvre de Léonard de Vinci. La meilleure image du texte est à la banque : l'employée a ses données sous les yeux et se demande s'il est un arnaqueur ou une mégastar. Pour quelqu'un qui a gagné sa vie avec des streams, la frontière est réellement floue, et il s'en amuse.",
+      "en_une_phrase": "Morceau en deux parties qui confronte le registre de quartier de TH à l'esthétique plus futuriste de Laylow.",
+      "histoire": "TH est le seul rappeur francophone invité sur l'album. Son couplet d'ouverture est ancré dans la cité de Bondy Nord ; Laylow adopte ensuite un registre plus abstrait. La production de Mingo4u est l'une des plus froides du disque. La description Genius souligne ce contraste entre les deux interprètes.",
+      "texte_resume": "TH évoque Bondy Nord, les voitures allemandes et l'argent liquide. Laylow se présente comme une œuvre exposée et se compare à la Joconde. Une scène à la banque donne son sujet au refrain : l'employée, face à ses données, ne sait pas s'il est un escroc ou une « mégastar ». Le texte aborde ainsi l'ambiguïté des revenus issus du streaming.",
       "anecdotes": [],
       "apple_music_id": 6842044299,
       "genius_song_id": 14754961,
@@ -89,11 +1029,15 @@
       "slug_genius": "wata",
       "production": "Loubenski, JayJay",
       "invites": "Beenie Man",
-      "genres": ["Dancehall", "Trap", "Rap français"],
+      "genres": [
+        "Dancehall",
+        "Trap",
+        "Rap français"
+      ],
       "source_genre": "La description Genius parle d'une fusion entre l'énergie du dancehall et des sonorités trap sombres.",
-      "en_une_phrase": "Laylow invite une légende du dancehall jamaïcain et se déclare waterproof : ni les larmes ni les manipulations ne passent.",
-      "histoire": "Beenie Man, star du dancehall depuis les années 1990, n'est pas un invité attendu sur un album de rap français. Le croisement fonctionne parce que Loubenski et JayJay gardent une base trap sombre sous le rythme jamaïcain, au lieu de faire une simple carte postale tropicale. C'est l'un des moments où l'on entend le mieux la promesse du disque : sortir du rap sans le renier.",
-      "texte_resume": "L'eau du titre, c'est l'argent qui coule et les larmes qui ne l'atteignent pas : Laylow est « water proof ». Les billets volent comme des avions de chasse, il fume le cigare comme Douk Saga, la légende du coupé-décalé. Mais le texte n'est pas qu'une fête : elle le regarde comme une Money Machine, et lui pensait qu'ils trouveraient l'alchimie. La relation n'est qu'une transaction, et il le sait.",
+      "en_une_phrase": "Rencontre entre le rap de Laylow et le dancehall jamaïcain de Beenie Man, sur une base trap.",
+      "histoire": "Beenie Man, figure du dancehall depuis les années 1990, est un invité peu attendu sur un album de rap français. Loubenski et JayJay conservent sous le rythme jamaïcain une base trap sombre, ce que la description Genius qualifie de fusion entre les deux genres.",
+      "texte_resume": "Le titre désigne l'eau sous plusieurs formes : l'argent qui circule et l'imperméabilité revendiquée par le narrateur, qui se dit « water proof ». Le texte cite Douk Saga, figure du coupé-décalé, et emploie des images d'abondance. Un second niveau décrit une relation fondée sur l'intérêt, dans laquelle la partenaire considère le narrateur comme une source de revenus.",
       "anecdotes": [],
       "apple_music_id": 6842044300,
       "genius_song_id": 14754963,
@@ -106,11 +1050,14 @@
       "slug_genius": "no-destination",
       "production": "Mingo4u",
       "invites": "Blackhaine",
-      "genres": ["Techno", "Rap français"],
+      "genres": [
+        "Techno",
+        "Rap français"
+      ],
       "source_genre": "L'Éclaireur Fnac parle de sonorités proches de la techno ; Genius classe le titre en rap (tags French Rap et UK Rap).",
-      "en_une_phrase": "Une minute vingt-quatre de chute libre, sur une pulsation techno, avec le rappeur le plus inquiétant de Manchester.",
-      "histoire": "Blackhaine, rappeur et chorégraphe de Manchester connu pour sa noirceur, ouvre le morceau en anglais. Mingo4u lui donne une production que L'Éclaireur Fnac rapproche de la techno, et Laylow enchaîne un couplet unique, court et sous tension. C'est le titre le plus bref de l'album, presque un interlude, mais il marque la rupture avec le rap plus classique des premières pistes.",
-      "texte_resume": "Blackhaine ne peut pas laisser le passé derrière lui, les drogues l'ont rendu aveugle. Laylow prend le relais avec la même sensation de dérive : il ne se souvient même plus de la veille, il se sent trop à l'étroit dans ce jeu et veut qu'on le laisse partir. Le morceau se termine sur sa devise du moment, sans thème, sans futur, sans destination : il ne faut pas regarder en bas, juste garder l'équilibre.",
+      "en_une_phrase": "Titre le plus bref de l'album, sur une production proche de la techno, avec le rappeur de Manchester Blackhaine.",
+      "histoire": "Blackhaine, rappeur et chorégraphe de Manchester, ouvre le morceau par un couplet en anglais. La production de Mingo4u est rapprochée de la techno par L'Éclaireur Fnac. Laylow livre ensuite un couplet unique. Par sa durée (1 min 24), le titre tient de l'interlude, et il marque une rupture avec les premières pistes.",
+      "texte_resume": "Le couplet de Blackhaine porte sur l'impossibilité de laisser le passé derrière soi et sur les effets de la drogue. Laylow reprend ce thème de la perte de repères : absence de souvenirs de la veille, sentiment d'enfermement dans le milieu musical, désir de partir. Le morceau se termine sur une formule qui en donne le titre : ni thème, ni futur, ni destination.",
       "anecdotes": [],
       "apple_music_id": 6842044303,
       "genius_song_id": 14754964,
@@ -123,11 +1070,13 @@
       "slug_genius": "geushtown",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Visite guidée d'une ville imaginaire au ciel violet, où tout le monde court après un feeling et où l'argent rend mauvais.",
-      "histoire": "Geushtown est une ville fictive, à mi-chemin entre Paris la nuit et une mégalopole cyberpunk : c'est ainsi que la lit la description Genius. Laylow retrouve ici l'art de construire un décor qu'il avait poussé loin dans Mr. Anderson, mais sans personnage ni récit, seulement une ambiance. Le refrain, répété comme un slogan, fait de la ville une sorte d'état d'esprit.",
-      "texte_resume": "À Geushtown, tout le monde cherche un feeling, ou l'infini. Le ciel est violet et il n'y a jamais d'étoiles. L'amour s'y monnaye, on avale une pilule et tout d'un coup on est drunk in love, et il suffit d'une dalle pour qu'un homme se transforme en chien. Laylow se demande au milieu de tout ça qui l'aime vraiment, et finit par une question amère : comment faire confiance à des gens qui ont tué le Christ ?",
+      "en_une_phrase": "Description d'une ville imaginaire qui sert de décor aux thèmes de la quête émotionnelle et de la corruption par l'argent.",
+      "histoire": "Geushtown est une ville fictive, que la description Genius rapproche à la fois du Paris nocturne et d'une mégalopole d'inspiration cyberpunk. Laylow reprend le procédé de construction d'un décor, déjà central dans Mr. Anderson, sans l'inscrire dans un récit ni lui associer de personnage. Le refrain, répété, fonctionne comme une définition du lieu.",
+      "texte_resume": "Le texte décrit une ville au ciel violet et sans étoiles, où chacun cherche un « feeling ». L'amour y est présenté comme marchand, la drogue comme un raccourci vers l'émotion, et le manque d'argent comme ce qui transforme les comportements. Le narrateur s'interroge sur la sincérité de son entourage, et le morceau se conclut sur une référence religieuse liée à la question de la confiance.",
       "anecdotes": [],
       "apple_music_id": 6842044304,
       "genius_song_id": 14754965,
@@ -140,11 +1089,13 @@
       "slug_genius": "les-ailes",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Tout ce qu'il a toujours voulu, c'étaient les ailes ; il les a, et elles ont changé la façon dont les autres le regardent.",
-      "histoire": "Après les morceaux de flambe du début, LES AILES ouvre une veine plus personnelle qui va grandir jusqu'à la fin de l'album. Le titre joue sur un double sens : les ailes de la réussite, et celles d'un ange dont on ne sait pas s'il vient du ciel ou de la mort. C'est aussi un des refrains les plus mélodiques du disque.",
-      "texte_resume": "Le rêve d'enfance est réalisé : il voulait voler, pas forcément l'argent ou la célébrité, et il vole. Il a même fait monter quelqu'un sur ses ailes. Mais le succès a un prix : un ami qu'il aimait bien le regarde bizarrement depuis, et ne le regarde même plus dans les yeux. Entre deux images de manga (blond platine, Super Saiyan, mégastar), Laylow se pose une vraie question : est-il un ange du ciel ou de la mort pour ceux qui l'entourent ?",
+      "en_une_phrase": "Morceau sur la réussite, où l'image des ailes renvoie à la fois à l'ascension et à un statut ambigu auprès des proches.",
+      "histoire": "LES AILES ouvre une série de titres plus personnels qui se poursuit jusqu'à la fin de l'album. Le titre repose sur un double sens : les ailes de la réussite et celles d'une figure angélique dont la nature reste indéterminée. Le refrain compte parmi les plus mélodiques du disque.",
+      "texte_resume": "Le narrateur présente la réussite comme la réalisation d'un désir d'enfance, celui de voler, distinct de l'argent ou de la célébrité. Il décrit ensuite les effets de ce succès sur ses relations, notamment un ami dont le regard a changé. Des références au manga (Super Saiyan) ponctuent le texte. La question centrale porte sur son rôle auprès de son entourage : ange du ciel ou ange de la mort.",
       "anecdotes": [],
       "apple_music_id": 6842044305,
       "genius_song_id": 14754966,
@@ -157,13 +1108,15 @@
       "slug_genius": "intense",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Le manifeste du disque, sur un sample de Kanye West : tout doit être vécu au maximum, l'amour comme la rage, sinon ça ne compte pas.",
-      "histoire": "Le morceau-titre est le plus écouté de l'album sur Genius, et il en est le cœur. Loubenski y sample Flashing Lights de Kanye West (2007), dont on entend les « lights, lights » en écho. Le texte décrit presque la fabrication du disque : une chanson ne passe que si Laylow la sent dans le ventre, mâchoire serrée. Quatre minutes cinquante, c'est aussi l'un des titres les plus longs, construit en plusieurs mouvements.",
-      "texte_resume": "Il veut l'amour vrai, inconditionnel, et intense, sinon rien. Il veut vivre cette vie et cette mort, pourvu que les deux soient intenses. Les platines et l'argent ne changent rien : l'argent peut l'apaiser, pas tuer sa rage. Il règle au passage ses comptes avec le haut des classements (« Fuck le mec au top du hit machine ») et se proclame champion. La fin bascule dans l'anglais, répétée jusqu'à saturation : it's too intense.",
+      "en_une_phrase": "Morceau-titre et pièce centrale de l'album, construit sur un sample de Kanye West.",
+      "histoire": "Le morceau-titre est le plus consulté de l'album sur Genius. Loubenski y utilise un sample de Flashing Lights de Kanye West (2007). Le texte évoque le critère de sélection des chansons, qui doivent être ressenties physiquement par l'artiste, ce qui en fait un commentaire sur la conception du disque. Avec 4 min 49, c'est l'un des titres les plus longs, organisé en plusieurs sections.",
+      "texte_resume": "Le narrateur pose l'intensité comme condition de toute expérience : l'amour, la vie et la mort n'ont de valeur que s'ils sont vécus pleinement. Il affirme que la réussite financière apaise sans éteindre sa colère, et vise au passage les artistes en tête des classements. La dernière partie répète une phrase en anglais jusqu'à saturation, procédé qui illustre le thème du morceau.",
       "anecdotes": [
-        "Le sample vient de Flashing Lights de Kanye West avec Dwele, l'un des titres phares de Graduation (2007)."
+        "Le sample provient de Flashing Lights de Kanye West avec Dwele, extrait de l'album Graduation (2007)."
       ],
       "apple_music_id": 6842044307,
       "genius_song_id": 14754967,
@@ -176,11 +1129,13 @@
       "slug_genius": "le-commun-des-mortels",
       "production": "Loubenski",
       "invites": "snuggle",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Laylow se croit au-dessus du lot, puis la voix de snuggle lui rappelle que nous ne sommes tous qu'une goutte dans l'océan.",
-      "histoire": "Le refrain chanté en anglais vient de snuggle, projet danois d'Andrea Johansen. Sa voix douce sert de contrepoint au Laylow mégalomane des couplets, et le morceau fonctionne comme un dialogue entre l'ego et la lucidité. C'est la charnière de l'album : après INTENSE, le ton devient de plus en plus intime.",
-      "texte_resume": "Le commun des mortels, c'est un cercle qui se répète : un bébé, des obsèques, et entre les deux une monnaie qui obsède. Laylow, lui, a l'aura qui monte, arrive en missile comme Kim (Jong-un) et trouve que le monde est trop petit, il faudrait le mettre à jour. snuggle lui répond que personne n'est au-dessus, que la même fin est écrite pour tous. Et il finit par l'admettre : il n'est qu'un homme, qui se laisse vivre avant d'arrêter de vivre.",
+      "en_une_phrase": "Dialogue entre les couplets de Laylow, centrés sur l'ego, et le refrain de snuggle, qui rappelle la condition commune.",
+      "histoire": "Le refrain en anglais est interprété par snuggle, projet de la musicienne danoise Andrea Johansen. Sa voix sert de contrepoint aux couplets de Laylow. Le morceau occupe une position charnière : à partir de ce titre, le ton de l'album devient plus introspectif.",
+      "texte_resume": "Le texte décrit le cycle de la vie ordinaire, de la naissance aux obsèques, dominé par la recherche de l'argent. Laylow s'en distingue d'abord par des images de puissance et de démesure. Le refrain de snuggle oppose à cette posture l'idée d'un destin partagé par tous. Le dernier couplet revient sur cette affirmation et reconnaît la condition humaine du narrateur.",
       "anecdotes": [],
       "apple_music_id": 6842044309,
       "genius_song_id": 14754968,
@@ -193,11 +1148,13 @@
       "slug_genius": "gwoaah",
       "production": "Mingo4u",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Une histoire d'emprise racontée comme un jeu vidéo : elle change de skin, personnalise son fusil, et lui en redemande.",
-      "histoire": "Le titre reprend l'onomatopée déjà lâchée dans TORO, et Genius y relève une interpolation de Personally de P-Square, tube nigérian des années 2010 (« J'l'ai pris personnally »). Mingo4u signe une production nerveuse, et Laylow multiplie les références pop (Madonna, Britney Spears et son Toxic) pour dessiner une femme qui change de costume à chaque couplet.",
-      "texte_resume": "Elle est toxique et c'est ce qui fait son charme. Elle prépare sûrement le pire en mâchant son chewing-gum, elle change de skin, elle est Madonna puis Britney Spears, et ses costumes sortent tout droit du clip de Toxic. Lui ne se souvient que d'avoir été high la veille. Le refrain dit tout : parfois sa pute, parfois sa psy, plus de mal que de bien, mais il la veut près de lui. S'il doit mourir, autant que ce soit pour elle.",
+      "en_une_phrase": "Portrait d'une relation d'emprise construit avec un vocabulaire emprunté au jeu vidéo et à la pop.",
+      "histoire": "Le titre reprend une onomatopée déjà présente dans TORO. Genius relève une interpolation de Personally du groupe nigérian P-Square. La production est signée Mingo4u. Les références à Madonna et à Britney Spears structurent la description du personnage féminin.",
+      "texte_resume": "Le texte décrit une femme présentée comme toxique, qui change d'apparence comme un personnage de jeu vidéo change de « skin », et dont les tenues renvoient au clip de Toxic de Britney Spears. Le refrain résume l'ambivalence de la relation, à la fois destructrice et recherchée. Le narrateur conclut qu'il accepterait d'en mourir.",
       "anecdotes": [],
       "apple_music_id": 6842044311,
       "genius_song_id": 14754969,
@@ -210,13 +1167,16 @@
       "slug_genius": "3",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap rock", "Rap français"],
+      "genres": [
+        "Rap rock",
+        "Rap français"
+      ],
       "source_genre": "L'Éclaireur Fnac le décrit comme le point culminant de l'album, où Laylow hurle comme un rockeur ; Genius classe le titre en rap.",
-      "en_une_phrase": "Le cœur brisé du titre, littéralement : Laylow hurle, supplie, et emprunte la mélodie de Wonderwall pour dire ne me laisse pas tomber.",
-      "histoire": "C'est le moment le plus intense de l'album selon L'Éclaireur Fnac, celui où Laylow quitte le rap pour crier comme un chanteur de rock sur une rupture. Genius relève une interpolation de Wonderwall d'Oasis, que la critique trouve d'ailleurs difficile à reconnaître, et un rappel de HELP !!!, un ancien titre de Laylow. Moins de trois minutes, sans armure.",
-      "texte_resume": "Toute la faute est pour lui : dans tous les cas ce n'est jamais elle, c'est toujours lui. Dans la ville des anges, quand il n'attendait plus rien, elle était la seule sans croix sur la tête. Il se demande si l'enfer c'est lui ou les autres, et supplie qu'elle le supporte quand lui ne se supporte plus. Le refrain est un appel à l'aide : elle est peut-être la seule au monde qui peut le sauver, et si elle part, il se laisse tomber.",
+      "en_une_phrase": "Titre sur la rupture, interprété dans un registre proche du rock, avec une interpolation d'Oasis.",
+      "histoire": "L'Éclaireur Fnac y voit le point culminant de l'album, Laylow abandonnant le rap pour un chant crié proche du rock. Genius relève une interpolation de Wonderwall d'Oasis, que la même critique juge difficile à reconnaître, ainsi qu'une référence à HELP !!!, ancien titre de Laylow.",
+      "texte_resume": "Le narrateur s'attribue l'entière responsabilité de la rupture. Il évoque sa rencontre avec cette personne à Los Angeles, à un moment où il n'attendait plus rien. Le texte fait référence à la formule de Sartre sur l'enfer et les autres, et le refrain prend la forme d'un appel à l'aide adressé à la seule personne présentée comme capable de le sauver.",
       "anecdotes": [
-        "Le titre s'écrit </3, le symbole du cœur brisé dans les messageries, d'où l'URL Genius réduite à « 3 »."
+        "Le titre s'écrit </3, symbole du cœur brisé dans les messageries, d'où l'adresse Genius réduite à « 3 »."
       ],
       "apple_music_id": 6842044312,
       "genius_song_id": 14754970,
@@ -229,11 +1189,13 @@
       "slug_genius": "4ever",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Il cherche encore le sens, il ne sait faire que brûler, et il voudrait rester jeune pour toujours, dans le ciel, jaloux des étoiles.",
-      "histoire": "Un des titres les plus mélancoliques du disque, qui se termine par une longue outro instrumentale (Genius crédite notamment du violoncelle). Laylow y cite Pink Floyd, et la construction prend son temps, loin de l'urgence de la première partie. On sent ici le virage vers l'introspection qui mène aux derniers morceaux.",
-      "texte_resume": "Le refrain avertit : si tu joues, tu es perdu d'avance. Laylow avoue qu'il n'a toujours pas trouvé le sens, qu'il n'est bon qu'à brûler, qu'il oublie l'essentiel. Il ne veut pas entrer dans leur danse, il reste dans son coin. Il dit à une fille ce qu'elle veut entendre tout en sachant qu'elle est bien et que lui n'est pas sûr de l'être. Et il revient à son enfance pour formuler son vœu : être forever young, rester pour toujours dans le ciel.",
+      "en_une_phrase": "Morceau mélancolique sur l'absence de sens et le désir de rester jeune, prolongé par une longue outro instrumentale.",
+      "histoire": "Le morceau se termine par une outro instrumentale développée, pour laquelle Genius crédite notamment du violoncelle. Laylow y cite Pink Floyd. Le tempo plus lent et la construction étendue marquent l'évolution de l'album vers l'introspection.",
+      "texte_resume": "Le refrain présente la vie comme un jeu perdu d'avance. Le narrateur reconnaît ne pas avoir trouvé de sens et se décrit comme incapable d'autre chose que de se consumer. Il se tient à l'écart des autres et doute de sa propre valeur dans une relation. La fin du texte revient à l'enfance et formule le souhait de rester éternellement jeune.",
       "anecdotes": [],
       "apple_music_id": 6842044316,
       "genius_song_id": 14754971,
@@ -246,11 +1208,13 @@
       "slug_genius": "sign",
       "production": "Loubenski, Mingo4u",
       "invites": "FKA twigs",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "La collaboration la plus prestigieuse du disque : FKA twigs et Laylow, la nuit, sur un boulevard, à attendre un signe.",
-      "histoire": "FKA twigs, la chanteuse et danseuse anglaise de LP1 et MAGDALENE, est l'invitée la plus inattendue de l'album. C'est l'un des titres les plus écoutés du disque sur Apple Music. Sa voix apporte une couleur presque irréelle, qui colle à l'idée du morceau : une prière urbaine plus qu'un duo classique.",
-      "texte_resume": "Laylow décrit des nuits qui se ressemblent toutes : le soleil se couche à l'ouest, les filles vont et viennent, il pose un billet sur une strip-teaseuse et la regarde comme Mona Lisa. Il troue son débardeur avec sa cigarette et ne fait rien pour que Dieu lui pardonne. Au milieu de cette boucle, il ne demande qu'une chose : envoie un signe, s'il te plaît. FKA twigs répond en anglais, comme dans un rêve : rêvais-tu, ou pas ?",
+      "en_une_phrase": "Duo avec FKA twigs, construit comme une demande de signe adressée à Dieu au milieu d'une routine nocturne.",
+      "histoire": "FKA twigs, chanteuse et danseuse britannique, autrice de LP1 et MAGDALENE, est l'invitée la plus inattendue de l'album. Le titre figure parmi les plus écoutés du disque sur Apple Music. Sa partie vocale, en anglais, contraste avec le registre de Laylow.",
+      "texte_resume": "Laylow décrit des nuits répétitives (coucher de soleil, clubs de strip-tease, cigarette) et l'absence de démarche pour obtenir le pardon divin. Au milieu de cette routine, le refrain formule une seule demande : un signe. La partie de FKA twigs installe une incertitude entre rêve et réalité.",
       "anecdotes": [],
       "apple_music_id": 6842044317,
       "genius_song_id": 14754972,
@@ -263,11 +1227,13 @@
       "slug_genius": "surf",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Le soleil se lève sur l'album : après la noirceur, Laylow se demande qui sait vraiment surfer cette vie.",
-      "histoire": "Premier volet d'un diptyque avec MORE SURF, le morceau marque un vrai changement de lumière dans la tracklist. Genius crédite un orchestre au générique, et l'instrumental s'ouvre plus largement que tout ce qui précède. Après </3 et 4EVER, c'est le début de la remontée.",
-      "texte_resume": "Tout commence au lever du soleil, wake up. Laylow s'est noyé toute sa vie et ne sait même pas comment il a tenu. Le refrain pose la question qui donne le titre : qui peut surfer cette vie, ressentir toutes les émotions sans couler ? Il s'imagine sur la planche comme Patrick Swayze dans Point Break, et s'adresse à quelqu'un qu'il attend depuis longtemps : ne lui dis pas qu'il est trop tard.",
+      "en_une_phrase": "Premier volet d'un diptyque, qui marque un changement de tonalité vers des thèmes plus lumineux.",
+      "histoire": "SURF forme un diptyque avec MORE SURF. Genius crédite un orchestre, et l'instrumentation est plus ample que dans les titres précédents. Placé après </3 et 4EVER, le morceau marque le début de la dernière partie de l'album, plus apaisée.",
+      "texte_resume": "Le texte s'ouvre sur un lever de soleil. Le narrateur dit avoir eu le sentiment de se noyer toute sa vie. Le refrain utilise la métaphore du surf pour désigner la capacité à traverser toutes les émotions sans être submergé. Le texte cite le film Point Break et s'adresse à une personne longtemps attendue.",
       "anecdotes": [],
       "apple_music_id": 6842044320,
       "genius_song_id": 14754973,
@@ -280,11 +1246,13 @@
       "slug_genius": "more-surf",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "La suite de SURF, plus légère encore : chaque matin est un nouveau jour, et Laylow se veut fluide comme l'eau.",
-      "histoire": "Le morceau prolonge SURF et s'ouvre sur un échange entre Laylow et Loubenski (young surfer), ce qui en fait aussi un clin d'œil au duo qui a fabriqué l'album. C'est le titre le plus apaisé du disque, une sorte de mantra positif.",
-      "texte_resume": "On ne peut pas gagner toutes les guerres, alors autant garder l'âme légère. Tous les matins c'est un new day, les aiguilles tournent, tout arrive à l'heure. Laylow se dit fluide comme l'eau (« be water », la formule de Bruce Lee), et voit sur cette vague un type tellement libre qu'il n'a plus rien à prouver. Même la fille qui aime ce qui brille, ce n'est pas sa faute. Et Dieu reste le meilleur designer.",
+      "en_une_phrase": "Suite de SURF, au ton apaisé, construite comme une série de maximes sur le renouvellement et l'acceptation.",
+      "histoire": "Le morceau prolonge SURF et s'ouvre sur un échange entre Laylow et Loubenski, principal producteur de l'album. C'est le titre le plus apaisé du disque.",
+      "texte_resume": "Le texte énonce une série de principes : accepter de ne pas gagner tous les combats, considérer chaque matin comme un nouveau départ, rester fluide comme l'eau, en référence à la formule de Bruce Lee. Le narrateur décrit un état de liberté dans lequel il n'a plus rien à prouver, et termine sur une référence religieuse.",
       "anecdotes": [],
       "apple_music_id": 6842044533,
       "genius_song_id": 14754974,
@@ -297,11 +1265,13 @@
       "slug_genius": "bestfriend",
       "production": "Loubenski, Ikaz Boi",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Une chanson pour les siens : les mêmes amis qu'en 2015, et un sourire qui suffit à relancer la journée.",
-      "histoire": "Coproduit avec Ikaz Boi, BESTFRIEND ouvre le triptyque final, tourné vers les proches. L'intro cite en anglais une phrase célèbre (lunettes noires parce que l'avenir s'annonce brillant) qui donne le ton : pour une fois, Laylow regarde devant lui sans angoisse. C'est un morceau simple, presque une dédicace.",
-      "texte_resume": "Rien n'est plus comme hier, mais il a gardé les mêmes amis qu'en 2015. La chanson est pour sa best bitch, son best friend, son frère né d'une autre mère. Il porte des enclumes sur les épaules et s'excuse si ça tourne toujours dans le même sens, mais il dit merci : si je te racontais tout ce que j'ai vu derrière la colline. Et il le répète en refrain : c'est juste un son, mais c'est pour eux.",
+      "en_une_phrase": "Morceau dédié aux proches, qui ouvre la séquence finale de l'album.",
+      "histoire": "Coproduit avec Ikaz Boi, BESTFRIEND ouvre les trois derniers titres de l'album, consacrés aux proches. L'introduction reprend une phrase connue sur le port de lunettes de soleil face à un avenir prometteur. Le morceau a la forme d'une dédicace.",
+      "texte_resume": "Le narrateur constate que beaucoup de choses ont changé, mais qu'il a conservé les mêmes amis depuis 2015. Il évoque le poids des responsabilités et exprime sa reconnaissance envers son entourage. Le refrain présente le morceau comme un simple hommage à ces personnes.",
       "anecdotes": [],
       "apple_music_id": 6842044535,
       "genius_song_id": 14754975,
@@ -314,11 +1284,13 @@
       "slug_genius": "4mypeople",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Un collage de messages vocaux de ses proches, posé sur un « my people » chanté en boucle : l'album laisse la parole aux siens.",
-      "histoire": "Presque pas de rap ici : le morceau est construit sur des extraits de messages vocaux et de conversations de proches de Laylow, une idée rare dans un album de cette ampleur. On entend une voix qui remercie Jésus pour le chemin parcouru, quelqu'un qui conseille de rester présent malgré le métier, un souvenir de voyage en voiture. Le titre fonctionne comme un générique de fin avant le dernier mot.",
-      "texte_resume": "Les voix se succèdent : une vidéo drôle qu'on veut envoyer, un « c'est le Pop mon gars » plein d'affection, un conseil qui pourrait résumer tout l'album (il y a toujours deux chemins, la peur ou l'amour). Un enfant au nez collé à la vitre regarde un pays défiler, un autre rappelle de rester présent pour les siens. Au milieu, quelqu'un fredonne Purple Rain. Laylow n'y dit presque rien, c'est le point.",
+      "en_une_phrase": "Collage de messages vocaux de proches de Laylow, sur un refrain chanté répété.",
+      "histoire": "Le morceau contient très peu de rap : il est construit à partir d'extraits de messages vocaux et de conversations de l'entourage de Laylow. Ce procédé est rare dans un album de cette ampleur. Le titre joue le rôle d'un générique de fin avant le dernier morceau.",
+      "texte_resume": "Les voix se succèdent : remerciements adressés à Dieu, conseils sur le fait de rester présent pour les siens malgré la carrière, souvenirs de voyage. L'une d'elles formule une opposition entre deux chemins, la peur et l'amour. Une autre fredonne Purple Rain. Laylow y intervient peu, laissant la parole à son entourage.",
       "anecdotes": [],
       "apple_music_id": 6842044544,
       "genius_song_id": 14754976,
@@ -331,13 +1303,15 @@
       "slug_genius": "le-chameau-le-lion-et-lenfant",
       "production": "Loubenski",
       "invites": "aucun",
-      "genres": ["Rap français"],
+      "genres": [
+        "Rap français"
+      ],
       "source_genre": "Genius classe le titre en rap.",
-      "en_une_phrase": "Le plus long morceau du disque referme la boucle avec Nietzsche : porter le poids, se révolter, puis redevenir un enfant.",
-      "histoire": "Le titre vient d'Ainsi parlait Zarathoustra (1883-1885) : le chameau qui porte tous les fardeaux, le lion qui dit non, l'enfant qui recommence tout avec innocence. Laylow en fait le résumé de sa trajectoire, de 2010 à aujourd'hui, dans un long morceau en plusieurs parties. Il y salue ses premiers compagnons de route, ceux qui étaient là quand personne ne lui donnait l'heure.",
-      "texte_resume": "Retour en 2010 : il claque la porte chez sa mère pour vivre comme un héros de roman, sans voir qu'il lui fait de la peine. Puis vient l'ascension, le premier argent du streaming, quatre ans dans le four à faire fondre ses certitudes. Il a voulu casser son ego, il se voit déformé comme un Dalí mais il sourit. Même avec un stade plein, il fait ça pour le frisson plus que pour l'argent. Et la veille, il a croisé l'ancienne version de lui-même : c'est l'enfant de la fin.",
+      "en_une_phrase": "Morceau de clôture, le plus long de l'album, qui reprend les trois métamorphoses de Nietzsche pour retracer le parcours de l'artiste.",
+      "histoire": "Le titre renvoie à Ainsi parlait Zarathoustra (1883-1885) de Nietzsche : le chameau qui porte les fardeaux, le lion qui refuse, l'enfant qui recommence. Laylow applique ce schéma à son propre parcours depuis 2010, dans un morceau en plusieurs parties. Il y mentionne les personnes qui l'ont accompagné à ses débuts.",
+      "texte_resume": "Le texte suit un ordre chronologique : le départ du domicile familial en 2010, les premières années de travail, les premiers revenus issus du streaming. Le narrateur évoque ensuite sa volonté de se défaire de son ego et affirme que sa motivation reste la sensation plus que l'argent. Le morceau se termine sur la rencontre avec une version antérieure de lui-même, qui correspond à la figure de l'enfant.",
       "anecdotes": [
-        "Les trois métamorphoses de l'esprit, chameau, lion et enfant, ouvrent la première partie d'Ainsi parlait Zarathoustra de Nietzsche."
+        "Les trois métamorphoses de l'esprit (chameau, lion, enfant) ouvrent la première partie d'Ainsi parlait Zarathoustra."
       ],
       "apple_music_id": 6842044556,
       "genius_song_id": 14754977,

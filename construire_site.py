@@ -44,7 +44,7 @@ footer{border-top:var(--line);font-size:12px;color:var(--muted)}
 <header><div class="wrap">
 <div class="kicker">Collection personnelle</div>
 <h1>Guides d'écoute</h1>
-<p class="sub">%%N%% album%%S%%. Cliquez sur une pochette pour ouvrir son guide.</p>
+<p class="sub">%%N%% album%%S%%</p>
 <div class="tools"><input id="q" type="search" placeholder="Rechercher un album ou un artiste" aria-label="Rechercher"></div>
 </div></header>
 <main class="wrap"><div class="grid" id="grid">

@@ -76,9 +76,8 @@ def construire(chemin_json, sortie=None):
 <div class="phrase"><h3>En une phrase</h3><p>{esc(t["en_une_phrase"])}</p></div>
 <h3>Histoire du morceau</h3><p>{esc(t["histoire"])}</p>
 <h3>Le texte en résumé</h3><p class="resume">{esc(t["texte_resume"])}</p>
-<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
-<div class="genwrap"><iframe class="gframe" data-gid="{t["genius_song_id"]}" title="Paroles Genius : {esc(t["titre"])}"></iframe>
-<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="{G}{t["slug_genius"]}-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="{t["genius_song_id"]}" title="Paroles Genius : {esc(t["titre"])}"></iframe></div>
 <div class="extra">
 {("<div><h3>Anecdotes</h3><ul>"+anec+"</ul></div>") if anec else ""}
 </div>
