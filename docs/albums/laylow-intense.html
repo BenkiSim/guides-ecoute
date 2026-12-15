@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide d'écoute · Laylow · INTENSE</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Pirata+One&display=swap">
+<style>
+:root{--bg:#f3f2f2;--surface:#eae9e9;--ink:#201e1d;--accent:#ec3013;--accent-100:#fff2ef;--muted:#605d5d;--line:2px solid var(--ink)}
+*{box-sizing:border-box;border-radius:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Archivo",system-ui,sans-serif}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;font-weight:600;margin:0}
+a{color:inherit}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.layout{display:grid;grid-template-columns:300px 1fr;max-width:1440px;margin:0 auto;min-height:100vh}
+nav.side{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:var(--line);background:var(--surface);padding:18px 0 140px}
+.brand{padding:0 18px 14px;border-bottom:var(--line);display:flex;gap:12px;align-items:center;text-decoration:none}
+.brand img{width:56px;height:56px;border:var(--line);object-fit:cover}
+.brand b{display:block;font-weight:600;line-height:1.2;font-size:14px}.brand small{color:var(--muted);font-size:12px}
+.navdisc{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;padding:16px 18px 6px}
+.navhome{display:block;padding:10px 18px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid #d6d4d4}.navhome:hover{color:var(--accent)}
+.navitem{display:flex;gap:10px;align-items:baseline;padding:7px 18px;text-decoration:none;border-left:4px solid transparent;font-size:15px}
+.navitem:hover{background:var(--bg)}
+.navitem.active{border-left-color:var(--accent);background:var(--bg);font-weight:600}
+.num,.dur,.mobnav a{font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;font-variant-numeric:tabular-nums lining-nums}
+.navitem .num{color:var(--accent);width:22px;font-weight:400}.navitem .feat{display:block;font-size:12px;color:var(--muted);font-weight:400;line-height:1.3}
+.navitem .tt{flex:1}.vico{color:var(--accent);flex:none;align-self:center}.mobnav .vico{width:10px;height:8px;margin-left:3px;vertical-align:middle}.clip{margin-top:28px}.ytthumb{display:none;position:absolute;inset:0}.ytthumb img{width:100%;height:100%;object-fit:cover;display:block}.ytthumb .play{position:absolute;left:50%;top:50%;width:72px;height:52px;margin:-26px 0 0 -36px;background:var(--accent)}.ytthumb .play:after{content:"";position:absolute;left:29px;top:15px;border-left:20px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}.ytthumb:hover .play{background:var(--ink)}html.local .ytthumb{display:block}html.local .ytbox iframe{display:none}.ytbox{position:relative;max-width:900px;aspect-ratio:16/9;background:#000;border:var(--line)}.ytbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.navitem .dur{font-size:12px;color:var(--muted)}
+.navintro{display:block;padding:10px 18px 0;font-size:14px;font-weight:600;text-decoration:none}
+main{padding:28px 40px 60px;min-width:0}
+header.album{display:grid;grid-template-columns:minmax(200px,340px) 1fr;gap:32px;align-items:start;border-bottom:var(--line);padding-bottom:28px;margin-bottom:28px}
+.cover{border:var(--line);aspect-ratio:1;overflow:hidden;background:var(--surface)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-family:"Pirata One","Archivo",serif;font-weight:400;font-size:46px;line-height:1.05;margin:6px 0 6px;letter-spacing:.01em}
+.artist{font-size:20px;font-weight:600;margin-bottom:16px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px;border-top:var(--line);border-bottom:var(--line);padding:10px 0;margin:0 0 16px}
+.facts dt{color:var(--muted)}.facts dd{margin:0}
+.ctx{margin:0 0 14px;max-width:70ch}
+.hint{font-size:13px;color:var(--muted);margin:0}
+.btn{display:inline-block;border:var(--line);padding:7px 12px;font-size:14px;font-weight:600;text-decoration:none;background:var(--bg);cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.trackhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:var(--line);padding-bottom:12px}
+.trackhead h2{font-size:32px;line-height:1.1;margin:4px 0}
+.trackhead h2 .num{color:var(--accent);font-weight:500}
+.meta{font-size:14px;color:var(--muted);margin:0}
+.pn{display:flex;gap:8px}.pn.bottom{justify-content:space-between;margin-top:28px;border-top:var(--line);padding-top:14px}
+.player{position:fixed;z-index:60;bottom:0;left:0;right:0;background:var(--surface);border-top:var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:6px 16px;box-sizing:border-box}
+.pcrop{position:relative;flex:1 1 auto;min-width:0;height:105px;overflow:hidden;border-radius:6px}
+iframe.am{position:absolute;top:0;left:0;width:calc(100% / .6);height:175px;max-width:none;border:0;display:block;background:transparent;transform:scale(.6);transform-origin:0 0}
+.ptitle{display:none;flex:1;min-width:0;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptoggle{flex:none;font:600 12px Archivo,system-ui,sans-serif;border:var(--line);background:#fff;color:var(--ink);padding:3px 8px;cursor:pointer}
+.ptoggle:hover{background:var(--accent-100)}
+html.pmin .pcrop{flex:0 0 0;width:0;height:0}
+html.pmin .ptitle{display:block}
+html.pmin .player{padding:4px 16px}
+main{padding-bottom:135px}
+html.pmin main{padding-bottom:52px}
+@media (max-width:520px){.pcrop{height:91px}iframe.am{width:calc(100% / .52);transform:scale(.52)}}
+.phrase{background:var(--accent-100);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0}
+.phrase h3{margin:0 0 4px}
+h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:22px 0 8px}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px}
+.colside{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow-y:auto;padding-right:4px}
+.gen{border:var(--line);padding:12px;background:#fff;overflow:auto;max-height:75vh}
+.ann{border-top:var(--line);padding:10px 0 8px}
+.ann blockquote{margin:0 0 6px;font-weight:600;font-size:18px;line-height:1.3}
+.ann p{margin:0;font-size:15px}
+ul{margin:0;padding-left:18px}li{margin-bottom:6px;font-size:15px}
+a.lnk{font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);font-size:14px}
+footer{margin-top:40px;font-size:12px;color:var(--muted);border-top:var(--line);padding-top:10px}
+.genre{margin:16px 0 0;padding:12px 0;border-top:var(--line);border-bottom:var(--line)}
+.glabel{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-right:10px}
+.gtag{position:relative;display:inline-block;border:var(--line);background:var(--ink);color:var(--bg);padding:4px 10px;margin:0 6px 6px 0;font-weight:600;font-size:14px;cursor:help}
+.gtag .gdef{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:20;width:320px;max-width:80vw;background:var(--bg);color:var(--ink);border:var(--line);border-top:4px solid var(--accent);padding:10px 12px;font-weight:400;font-size:14px;line-height:1.5;box-shadow:0 12px 32px rgba(45,43,43,.25)}
+.gtag:hover .gdef,.gtag:focus .gdef{display:block}
+.gsrc{font-size:13px;color:var(--muted);margin:4px 0 0}
+.resume{max-width:75ch}
+.genwrap{max-width:none}
+iframe.gframe{width:100%;height:80vh;border:var(--line);background:#fff;display:block}
+.gfall,.ghint{font-size:13px;color:var(--muted);margin:6px 0}
+.mobnav{display:none}
+@media (max-width:960px){
+.player{left:0;right:0;padding:6px 10px;gap:10px}html.pmin .player{padding:4px 10px}
+ .layout{grid-template-columns:1fr}
+ nav.side{display:none}
+ .mobnav{display:flex;position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:var(--line);overflow-x:auto;gap:0}
+ .mobnav a{flex:0 0 auto;padding:10px 12px;text-decoration:none;font-weight:600;font-size:14px;border-right:1px solid var(--muted)}
+ .mobnav a.active{background:var(--accent);color:#fff}
+ main{padding:18px 16px 48px}
+ header.album{grid-template-columns:1fr;gap:16px}
+ h1{font-size:36px}
+ .cols{grid-template-columns:1fr;gap:0}
+ .colside{position:static;max-height:none;overflow:visible}
+ .trackhead h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+<div class="mobnav" id="mobnav"><a href="#intro" data-n="0">Intro</a><a href="#t1" data-n="1">01</a><a href="#t2" data-n="2">02</a><a href="#t3" data-n="3">03</a><a href="#t4" data-n="4">04</a><a href="#t5" data-n="5">05</a><a href="#t6" data-n="6">06</a><a href="#t7" data-n="7">07</a><a href="#t8" data-n="8">08</a><a href="#t9" data-n="9">09</a><a href="#t10" data-n="10">10</a><a href="#t11" data-n="11">11</a><a href="#t12" data-n="12">12</a><a href="#t13" data-n="13">13</a><a href="#t14" data-n="14">14</a><a href="#t15" data-n="15">15</a><a href="#t16" data-n="16">16</a><a href="#t17" data-n="17">17</a><a href="#t18" data-n="18">18</a></div>
+<div class="layout">
+<nav class="side">
+<a class="brand" href="#intro"><img src="https://images.genius.com/f762879176f6ec1693cc00262f96c3f0.1000x1000x1.png" alt=""><span><b>INTENSE</b><small>Laylow · Guide d'écoute</small></span></a>
+<a class="navhome" href="../index.html">&larr; Tous les albums</a><a class="navintro" href="#intro">Présentation de l'album</a>
+<div class="navdisc">Tracklist</div>
+<a class="navitem" href="#t1" data-n="1"><span class="num">01</span><span class="tt">EGLISE &amp; GRILLZ<small class="feat">feat. Daniel Taylor, The Trinity Choir</small></span><span class="dur">3:45</span></a>
+<a class="navitem" href="#t2" data-n="2"><span class="num">02</span><span class="tt">TORO</span><span class="dur">2:30</span></a>
+<a class="navitem" href="#t3" data-n="3"><span class="num">03</span><span class="tt">MEGASTAR<small class="feat">feat. TH</small></span><span class="dur">2:54</span></a>
+<a class="navitem" href="#t4" data-n="4"><span class="num">04</span><span class="tt">WATA<small class="feat">feat. Beenie Man</small></span><span class="dur">2:27</span></a>
+<a class="navitem" href="#t5" data-n="5"><span class="num">05</span><span class="tt">NO DESTINATION<small class="feat">feat. Blackhaine</small></span><span class="dur">1:24</span></a>
+<a class="navitem" href="#t6" data-n="6"><span class="num">06</span><span class="tt">GEUSHTOWN</span><span class="dur">2:52</span></a>
+<a class="navitem" href="#t7" data-n="7"><span class="num">07</span><span class="tt">LES AILES</span><span class="dur">2:55</span></a>
+<a class="navitem" href="#t8" data-n="8"><span class="num">08</span><span class="tt">INTENSE</span><span class="dur">4:49</span></a>
+<a class="navitem" href="#t9" data-n="9"><span class="num">09</span><span class="tt">LE COMMUN DES MORTELS<small class="feat">feat. snuggle</small></span><span class="dur">3:23</span></a>
+<a class="navitem" href="#t10" data-n="10"><span class="num">10</span><span class="tt">GWOAAH</span><span class="dur">3:59</span></a>
+<a class="navitem" href="#t11" data-n="11"><span class="num">11</span><span class="tt">&lt;/3</span><span class="dur">2:56</span></a>
+<a class="navitem" href="#t12" data-n="12"><span class="num">12</span><span class="tt">4EVER</span><span class="dur">3:46</span></a>
+<a class="navitem" href="#t13" data-n="13"><span class="num">13</span><span class="tt">SIGN<small class="feat">feat. FKA twigs</small></span><span class="dur">3:47</span></a>
+<a class="navitem" href="#t14" data-n="14"><span class="num">14</span><span class="tt">SURF</span><span class="dur">3:32</span></a>
+<a class="navitem" href="#t15" data-n="15"><span class="num">15</span><span class="tt">MORE SURF</span><span class="dur">2:32</span></a>
+<a class="navitem" href="#t16" data-n="16"><span class="num">16</span><span class="tt">BESTFRIEND</span><span class="dur">4:07</span></a>
+<a class="navitem" href="#t17" data-n="17"><span class="num">17</span><span class="tt">4MYPEOPLE</span><span class="dur">4:31</span></a>
+<a class="navitem" href="#t18" data-n="18"><span class="num">18</span><span class="tt">LE CHAMEAU, LE LION ET L&#x27;ENFANT</span><span class="dur">5:36</span></a>
+</nav>
+<main>
+<section id="intro" class="intro">
+<header class="album">
+<div class="cover"><img src="https://images.genius.com/f762879176f6ec1693cc00262f96c3f0.1000x1000x1.png" alt="Pochette de INTENSE"></div>
+<div>
+<div class="kicker">Guide d'écoute</div>
+<h1>INTENSE</h1>
+<div class="artist">Laylow</div>
+<dl class="facts">
+<dt>Sortie</dt><dd>4 décembre 2026</dd>
+<dt>Label</dt><dd>Digitalmundo (le label de Laylow)</dd>
+<dt>Genre</dt><dd>Rap français (Genius), avec des incursions rock, techno et dancehall</dd>
+<dt>Format</dt><dd>Album, 18 titres, 1 h 01</dd>
+<dt>Artiste</dt><dd>Laylow (Jérémy Larroux), production Loubenski et Mingo4u</dd>
+</dl>
+<p class="ctx">Cinq ans de silence après L&#x27;Étrange Histoire de Mr. Anderson (2021), triple platine, et TRINITY (2020) : INTENSE est le troisième album de Laylow, annoncé le 16 novembre 2026 par une vidéo de trois minutes et présenté la veille de sa sortie dans un live diffusé sur Twitch, The Intense Show. Fini les concepts à personnages et l&#x27;univers numérique des deux premiers : ici tout part de l&#x27;émotion, et le son devient beaucoup plus brut, entre rap, guitares saturées, techno et dancehall. Loubenski tient presque toute la production, Mingo4u signe les titres les plus froids, et les invités viennent de loin (Beenie Man, FKA twigs, Blackhaine). C&#x27;est un disque exigeant et clivant, qui se livre mieux à la troisième écoute qu&#x27;à la première.</p>
+<p class="hint">Un seul titre s'affiche à la fois, pour ne pas lire en avance. Navigation : menu des titres, boutons Précédent / Suivant, ou flèches gauche et droite du clavier.</p>
+<p style="margin-top:14px"><a class="btn primary" href="#t1">Commencer l'écoute &rarr;</a></p>
+</div>
+</header>
+</section>
+<section class="track" id="t1" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">01</span> EGLISE &amp; GRILLZ</h2>
+<p class="meta">3:45 · Invités : Daniel Taylor, The Trinity Choir · Production : Loubenski</p></div>
+<div class="pn"><span></span><a class="btn" href="#t2">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/eglise-and-grillz/6842044292?i=6842044297" title="Apple Music : EGLISE &amp; GRILLZ"></iframe></div>
+<span class="ptitle">EGLISE &amp; GRILLZ</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap ; L&#x27;Éclaireur Fnac relève les chants religieux qui ouvrent l&#x27;album.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Un chœur d&#x27;église, un grillz qui brille : en trois minutes, Laylow pose tout le disque, la foi et l&#x27;ego, le doute et la flambe.</p></div>
+<h3>Histoire du morceau</h3><p>C&#x27;est le premier morceau qu&#x27;on a entendu : ses paroles viennent de la vidéo d&#x27;annonce publiée le 16 novembre 2026, celle qui a mis fin à cinq ans d&#x27;attente. Le chœur qui ouvre le titre est celui de The Trinity Choir, dirigé par le contre-ténor canadien Daniel Taylor, tous deux crédités en invités sur Apple Music. Placer de la musique sacrée en tête d&#x27;un album de rap, c&#x27;est donner le ton : INTENSE se veut un disque de recherche intérieure plus qu&#x27;un retour en fanfare.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le chœur chante l&#x27;agneau de William Blake, puis Laylow arrive et demande « deux-trois secondes » pour retrouver un feeling qu&#x27;il a cherché pendant des années. Tout le morceau tourne autour de cette quête : le voyage (L.A., Londres, Tokyo), la peur d&#x27;avoir perdu la flamme, la conviction qu&#x27;il faut y croire pour le voir. Le refrain résume l&#x27;image du titre, souviens-toi de l&#x27;église et du grillz : le sacré et le bling dans la même phrase, ce qu&#x27;il a toujours été. Vers la fin, il lâche prise : c&#x27;est Dieu qui a la vision, personne ne pourra croire à sa place.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14663360" title="Paroles Genius : EGLISE &amp; GRILLZ"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-eglise-and-grillz-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>« Little Lamb who made thee » : les premiers mots du disque sont ceux de The Lamb, poème de William Blake tiré des Songs of Innocence (1789).</li></ul></div>
+</div>
+
+<div class="pn bottom"><span></span><a class="btn" href="#t2">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t2" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">02</span> TORO</h2>
+<p class="meta">2:30 · Invités : aucun · Production : Loubenski, Wraith9</p></div>
+<div class="pn"><a class="btn" href="#t1">&larr; Précédent</a><a class="btn" href="#t3">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/toro/6842044292?i=6842044298" title="Apple Music : TORO"></iframe></div>
+<span class="ptitle">TORO</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><span class="gtag" tabindex="0">Trap<span class="gdef">Né à Atlanta au début des années 2000 (T.I., Gucci Mane), devenu le son dominant du rap mondial dans les années 2010. Rafales de charlestons rapides, basses 808 très graves, atmosphère sombre ; références : Future, Migos, et en France Kaaris ou PNL.</span></span><p class="gsrc">Genius classe le titre en rap ; sa description parle de basses profondes et d&#x27;une ambiance sombre, typiques de la trap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>L&#x27;uppercut de l&#x27;album : une intro brouillée, puis le morceau explose sans prévenir et ne relâche plus la pression.</p></div>
+<h3>Histoire du morceau</h3><p>L&#x27;Éclaireur Fnac le décrit justement comme un coup de poing : après une introduction parasitée par un bruit de fond, le beat tombe d&#x27;un coup. Loubenski y glisse un sample de Never Never Land de Todd Rundgren, et Genius relève deux interpolations : le « That&#x27;s the shit I don&#x27;t like » de Chief Keef (I Don&#x27;t Like, 2012, pilier de la drill de Chicago) et un clin d&#x27;œil à 10&#x27;, un ancien titre de Laylow. Deux minutes et demie, pas une seconde de trop.</p>
+<h3>Le texte en résumé</h3><p class="resume">Laylow se voit en taureau lancé dans l&#x27;arène : réservoir vide devant la station, il chasse toujours ses émotions, pour le meilleur et pour le pire. Le texte enchaîne les flashs (moto, Lamborghini Murciélago, cuir italien) mais revient sans cesse au même refrain, la vie, la mort du Toro. Derrière l&#x27;egotrip, un doute : qui a dit que la musique était un endroit sûr ? Il s&#x27;ouvre en musique et ça lui fait du mal. Le personnage est flamboyant, mais il sait comment finit la corrida.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754962" title="Paroles Genius : TORO"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-toro-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Le titre sample Never Never Land de Todd Rundgren et reprend la ligne la plus célèbre de I Don&#x27;t Like de Chief Keef.</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t1">&larr; Précédent</a><a class="btn" href="#t3">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t3" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">03</span> MEGASTAR</h2>
+<p class="meta">2:54 · Invités : TH · Production : Mingo4u</p></div>
+<div class="pn"><a class="btn" href="#t2">&larr; Précédent</a><a class="btn" href="#t4">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/megastar/6842044292?i=6842044299" title="Apple Music : MEGASTAR"></iframe></div>
+<span class="ptitle">MEGASTAR</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><span class="gtag" tabindex="0">Trap<span class="gdef">Né à Atlanta au début des années 2000 (T.I., Gucci Mane), devenu le son dominant du rap mondial dans les années 2010. Rafales de charlestons rapides, basses 808 très graves, atmosphère sombre ; références : Future, Migos, et en France Kaaris ou PNL.</span></span><p class="gsrc">Genius classe le titre en rap ; la description Genius oppose l&#x27;imaginaire de cité de TH à l&#x27;esthétique futuriste et froide de Laylow.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Deux mondes dans le même morceau : la rue de TH, la science-fiction de Laylow, et une question qui les relie, scam ou mégastar ?</p></div>
+<h3>Histoire du morceau</h3><p>Seul invité rappeur francophone de l&#x27;album, TH ouvre avec un couplet très ancré dans la cité (Bondy Nord), avant que Laylow bascule dans son registre cyber et décomplexé. La production de Mingo4u est l&#x27;une des plus froides du disque, et c&#x27;est ce contraste qui fait le titre : l&#x27;un raconte d&#x27;où il vient, l&#x27;autre ce qu&#x27;il est devenu.</p>
+<h3>Le texte en résumé</h3><p class="resume">TH parle de Bondy Nord, de grosses allemandes et d&#x27;argent liquide. Laylow, lui, se met en vitrine : qu&#x27;on le regarde comme la Joconde, comme une œuvre de Léonard de Vinci. La meilleure image du texte est à la banque : l&#x27;employée a ses données sous les yeux et se demande s&#x27;il est un arnaqueur ou une mégastar. Pour quelqu&#x27;un qui a gagné sa vie avec des streams, la frontière est réellement floue, et il s&#x27;en amuse.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754961" title="Paroles Genius : MEGASTAR"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-megastar-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t2">&larr; Précédent</a><a class="btn" href="#t4">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t4" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">04</span> WATA</h2>
+<p class="meta">2:27 · Invités : Beenie Man · Production : Loubenski, JayJay</p></div>
+<div class="pn"><a class="btn" href="#t3">&larr; Précédent</a><a class="btn" href="#t5">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/wata/6842044292?i=6842044300" title="Apple Music : WATA"></iframe></div>
+<span class="ptitle">WATA</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Dancehall<span class="gdef">Musique jamaïcaine née à la fin des années 1970, plus rapide et plus numérique que le reggae, chantée ou toastée par un deejay. Beenie Man, Bounty Killer et Vybz Kartel en sont des figures, et son rythme irrigue l&#x27;afrobeats et une bonne partie de la pop actuelle.</span></span><span class="gtag" tabindex="0">Trap<span class="gdef">Né à Atlanta au début des années 2000 (T.I., Gucci Mane), devenu le son dominant du rap mondial dans les années 2010. Rafales de charlestons rapides, basses 808 très graves, atmosphère sombre ; références : Future, Migos, et en France Kaaris ou PNL.</span></span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">La description Genius parle d&#x27;une fusion entre l&#x27;énergie du dancehall et des sonorités trap sombres.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Laylow invite une légende du dancehall jamaïcain et se déclare waterproof : ni les larmes ni les manipulations ne passent.</p></div>
+<h3>Histoire du morceau</h3><p>Beenie Man, star du dancehall depuis les années 1990, n&#x27;est pas un invité attendu sur un album de rap français. Le croisement fonctionne parce que Loubenski et JayJay gardent une base trap sombre sous le rythme jamaïcain, au lieu de faire une simple carte postale tropicale. C&#x27;est l&#x27;un des moments où l&#x27;on entend le mieux la promesse du disque : sortir du rap sans le renier.</p>
+<h3>Le texte en résumé</h3><p class="resume">L&#x27;eau du titre, c&#x27;est l&#x27;argent qui coule et les larmes qui ne l&#x27;atteignent pas : Laylow est « water proof ». Les billets volent comme des avions de chasse, il fume le cigare comme Douk Saga, la légende du coupé-décalé. Mais le texte n&#x27;est pas qu&#x27;une fête : elle le regarde comme une Money Machine, et lui pensait qu&#x27;ils trouveraient l&#x27;alchimie. La relation n&#x27;est qu&#x27;une transaction, et il le sait.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754963" title="Paroles Genius : WATA"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-wata-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t3">&larr; Précédent</a><a class="btn" href="#t5">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t5" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">05</span> NO DESTINATION</h2>
+<p class="meta">1:24 · Invités : Blackhaine · Production : Mingo4u</p></div>
+<div class="pn"><a class="btn" href="#t4">&larr; Précédent</a><a class="btn" href="#t6">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/no-destination/6842044292?i=6842044303" title="Apple Music : NO DESTINATION"></iframe></div>
+<span class="ptitle">NO DESTINATION</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Techno<span class="gdef">Musique électronique née à Detroit au milieu des années 1980 (Juan Atkins, Derrick May, Jeff Mills) : boucles répétitives, kick à quatre temps, sons de synthèse froids. Elle a pris racine à Berlin dans les années 1990 et revient régulièrement dans le rap par sa noirceur et sa pulsation.</span></span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">L&#x27;Éclaireur Fnac parle de sonorités proches de la techno ; Genius classe le titre en rap (tags French Rap et UK Rap).</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Une minute vingt-quatre de chute libre, sur une pulsation techno, avec le rappeur le plus inquiétant de Manchester.</p></div>
+<h3>Histoire du morceau</h3><p>Blackhaine, rappeur et chorégraphe de Manchester connu pour sa noirceur, ouvre le morceau en anglais. Mingo4u lui donne une production que L&#x27;Éclaireur Fnac rapproche de la techno, et Laylow enchaîne un couplet unique, court et sous tension. C&#x27;est le titre le plus bref de l&#x27;album, presque un interlude, mais il marque la rupture avec le rap plus classique des premières pistes.</p>
+<h3>Le texte en résumé</h3><p class="resume">Blackhaine ne peut pas laisser le passé derrière lui, les drogues l&#x27;ont rendu aveugle. Laylow prend le relais avec la même sensation de dérive : il ne se souvient même plus de la veille, il se sent trop à l&#x27;étroit dans ce jeu et veut qu&#x27;on le laisse partir. Le morceau se termine sur sa devise du moment, sans thème, sans futur, sans destination : il ne faut pas regarder en bas, juste garder l&#x27;équilibre.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754964" title="Paroles Genius : NO DESTINATION"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-no-destination-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t4">&larr; Précédent</a><a class="btn" href="#t6">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t6" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">06</span> GEUSHTOWN</h2>
+<p class="meta">2:52 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t5">&larr; Précédent</a><a class="btn" href="#t7">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/geushtown/6842044292?i=6842044304" title="Apple Music : GEUSHTOWN"></iframe></div>
+<span class="ptitle">GEUSHTOWN</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Visite guidée d&#x27;une ville imaginaire au ciel violet, où tout le monde court après un feeling et où l&#x27;argent rend mauvais.</p></div>
+<h3>Histoire du morceau</h3><p>Geushtown est une ville fictive, à mi-chemin entre Paris la nuit et une mégalopole cyberpunk : c&#x27;est ainsi que la lit la description Genius. Laylow retrouve ici l&#x27;art de construire un décor qu&#x27;il avait poussé loin dans Mr. Anderson, mais sans personnage ni récit, seulement une ambiance. Le refrain, répété comme un slogan, fait de la ville une sorte d&#x27;état d&#x27;esprit.</p>
+<h3>Le texte en résumé</h3><p class="resume">À Geushtown, tout le monde cherche un feeling, ou l&#x27;infini. Le ciel est violet et il n&#x27;y a jamais d&#x27;étoiles. L&#x27;amour s&#x27;y monnaye, on avale une pilule et tout d&#x27;un coup on est drunk in love, et il suffit d&#x27;une dalle pour qu&#x27;un homme se transforme en chien. Laylow se demande au milieu de tout ça qui l&#x27;aime vraiment, et finit par une question amère : comment faire confiance à des gens qui ont tué le Christ ?</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754965" title="Paroles Genius : GEUSHTOWN"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-geushtown-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t5">&larr; Précédent</a><a class="btn" href="#t7">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t7" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">07</span> LES AILES</h2>
+<p class="meta">2:55 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t6">&larr; Précédent</a><a class="btn" href="#t8">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/les-ailes/6842044292?i=6842044305" title="Apple Music : LES AILES"></iframe></div>
+<span class="ptitle">LES AILES</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Tout ce qu&#x27;il a toujours voulu, c&#x27;étaient les ailes ; il les a, et elles ont changé la façon dont les autres le regardent.</p></div>
+<h3>Histoire du morceau</h3><p>Après les morceaux de flambe du début, LES AILES ouvre une veine plus personnelle qui va grandir jusqu&#x27;à la fin de l&#x27;album. Le titre joue sur un double sens : les ailes de la réussite, et celles d&#x27;un ange dont on ne sait pas s&#x27;il vient du ciel ou de la mort. C&#x27;est aussi un des refrains les plus mélodiques du disque.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le rêve d&#x27;enfance est réalisé : il voulait voler, pas forcément l&#x27;argent ou la célébrité, et il vole. Il a même fait monter quelqu&#x27;un sur ses ailes. Mais le succès a un prix : un ami qu&#x27;il aimait bien le regarde bizarrement depuis, et ne le regarde même plus dans les yeux. Entre deux images de manga (blond platine, Super Saiyan, mégastar), Laylow se pose une vraie question : est-il un ange du ciel ou de la mort pour ceux qui l&#x27;entourent ?</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754966" title="Paroles Genius : LES AILES"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-les-ailes-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t6">&larr; Précédent</a><a class="btn" href="#t8">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t8" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">08</span> INTENSE</h2>
+<p class="meta">4:49 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t7">&larr; Précédent</a><a class="btn" href="#t9">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/intense/6842044292?i=6842044307" title="Apple Music : INTENSE"></iframe></div>
+<span class="ptitle">INTENSE</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Le manifeste du disque, sur un sample de Kanye West : tout doit être vécu au maximum, l&#x27;amour comme la rage, sinon ça ne compte pas.</p></div>
+<h3>Histoire du morceau</h3><p>Le morceau-titre est le plus écouté de l&#x27;album sur Genius, et il en est le cœur. Loubenski y sample Flashing Lights de Kanye West (2007), dont on entend les « lights, lights » en écho. Le texte décrit presque la fabrication du disque : une chanson ne passe que si Laylow la sent dans le ventre, mâchoire serrée. Quatre minutes cinquante, c&#x27;est aussi l&#x27;un des titres les plus longs, construit en plusieurs mouvements.</p>
+<h3>Le texte en résumé</h3><p class="resume">Il veut l&#x27;amour vrai, inconditionnel, et intense, sinon rien. Il veut vivre cette vie et cette mort, pourvu que les deux soient intenses. Les platines et l&#x27;argent ne changent rien : l&#x27;argent peut l&#x27;apaiser, pas tuer sa rage. Il règle au passage ses comptes avec le haut des classements (« Fuck le mec au top du hit machine ») et se proclame champion. La fin bascule dans l&#x27;anglais, répétée jusqu&#x27;à saturation : it&#x27;s too intense.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754967" title="Paroles Genius : INTENSE"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-intense-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Le sample vient de Flashing Lights de Kanye West avec Dwele, l&#x27;un des titres phares de Graduation (2007).</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t7">&larr; Précédent</a><a class="btn" href="#t9">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t9" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">09</span> LE COMMUN DES MORTELS</h2>
+<p class="meta">3:23 · Invités : snuggle · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t8">&larr; Précédent</a><a class="btn" href="#t10">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/le-commun-des-mortels/6842044292?i=6842044309" title="Apple Music : LE COMMUN DES MORTELS"></iframe></div>
+<span class="ptitle">LE COMMUN DES MORTELS</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Laylow se croit au-dessus du lot, puis la voix de snuggle lui rappelle que nous ne sommes tous qu&#x27;une goutte dans l&#x27;océan.</p></div>
+<h3>Histoire du morceau</h3><p>Le refrain chanté en anglais vient de snuggle, projet danois d&#x27;Andrea Johansen. Sa voix douce sert de contrepoint au Laylow mégalomane des couplets, et le morceau fonctionne comme un dialogue entre l&#x27;ego et la lucidité. C&#x27;est la charnière de l&#x27;album : après INTENSE, le ton devient de plus en plus intime.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le commun des mortels, c&#x27;est un cercle qui se répète : un bébé, des obsèques, et entre les deux une monnaie qui obsède. Laylow, lui, a l&#x27;aura qui monte, arrive en missile comme Kim (Jong-un) et trouve que le monde est trop petit, il faudrait le mettre à jour. snuggle lui répond que personne n&#x27;est au-dessus, que la même fin est écrite pour tous. Et il finit par l&#x27;admettre : il n&#x27;est qu&#x27;un homme, qui se laisse vivre avant d&#x27;arrêter de vivre.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754968" title="Paroles Genius : LE COMMUN DES MORTELS"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-le-commun-des-mortels-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t8">&larr; Précédent</a><a class="btn" href="#t10">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t10" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">10</span> GWOAAH</h2>
+<p class="meta">3:59 · Invités : aucun · Production : Mingo4u</p></div>
+<div class="pn"><a class="btn" href="#t9">&larr; Précédent</a><a class="btn" href="#t11">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/gwoaah/6842044292?i=6842044311" title="Apple Music : GWOAAH"></iframe></div>
+<span class="ptitle">GWOAAH</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Une histoire d&#x27;emprise racontée comme un jeu vidéo : elle change de skin, personnalise son fusil, et lui en redemande.</p></div>
+<h3>Histoire du morceau</h3><p>Le titre reprend l&#x27;onomatopée déjà lâchée dans TORO, et Genius y relève une interpolation de Personally de P-Square, tube nigérian des années 2010 (« J&#x27;l&#x27;ai pris personnally »). Mingo4u signe une production nerveuse, et Laylow multiplie les références pop (Madonna, Britney Spears et son Toxic) pour dessiner une femme qui change de costume à chaque couplet.</p>
+<h3>Le texte en résumé</h3><p class="resume">Elle est toxique et c&#x27;est ce qui fait son charme. Elle prépare sûrement le pire en mâchant son chewing-gum, elle change de skin, elle est Madonna puis Britney Spears, et ses costumes sortent tout droit du clip de Toxic. Lui ne se souvient que d&#x27;avoir été high la veille. Le refrain dit tout : parfois sa pute, parfois sa psy, plus de mal que de bien, mais il la veut près de lui. S&#x27;il doit mourir, autant que ce soit pour elle.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754969" title="Paroles Genius : GWOAAH"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-gwoaah-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t9">&larr; Précédent</a><a class="btn" href="#t11">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t11" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">11</span> &lt;/3</h2>
+<p class="meta">2:56 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t10">&larr; Précédent</a><a class="btn" href="#t12">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/3/6842044292?i=6842044312" title="Apple Music : &lt;/3"></iframe></div>
+<span class="ptitle">&lt;/3</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap rock<span class="gdef">Croisement du rap et des guitares électriques apparu dans les années 1980 (Run-DMC avec Aerosmith, Beastie Boys), puis porté par Rage Against the Machine. Plus récemment, Travis Scott, Playboi Carti ou Kanye West sur Yeezus en ont repris l&#x27;énergie saturée et les cris plutôt que les riffs.</span></span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">L&#x27;Éclaireur Fnac le décrit comme le point culminant de l&#x27;album, où Laylow hurle comme un rockeur ; Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Le cœur brisé du titre, littéralement : Laylow hurle, supplie, et emprunte la mélodie de Wonderwall pour dire ne me laisse pas tomber.</p></div>
+<h3>Histoire du morceau</h3><p>C&#x27;est le moment le plus intense de l&#x27;album selon L&#x27;Éclaireur Fnac, celui où Laylow quitte le rap pour crier comme un chanteur de rock sur une rupture. Genius relève une interpolation de Wonderwall d&#x27;Oasis, que la critique trouve d&#x27;ailleurs difficile à reconnaître, et un rappel de HELP !!!, un ancien titre de Laylow. Moins de trois minutes, sans armure.</p>
+<h3>Le texte en résumé</h3><p class="resume">Toute la faute est pour lui : dans tous les cas ce n&#x27;est jamais elle, c&#x27;est toujours lui. Dans la ville des anges, quand il n&#x27;attendait plus rien, elle était la seule sans croix sur la tête. Il se demande si l&#x27;enfer c&#x27;est lui ou les autres, et supplie qu&#x27;elle le supporte quand lui ne se supporte plus. Le refrain est un appel à l&#x27;aide : elle est peut-être la seule au monde qui peut le sauver, et si elle part, il se laisse tomber.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754970" title="Paroles Genius : &lt;/3"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-3-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Le titre s&#x27;écrit &lt;/3, le symbole du cœur brisé dans les messageries, d&#x27;où l&#x27;URL Genius réduite à « 3 ».</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t10">&larr; Précédent</a><a class="btn" href="#t12">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t12" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">12</span> 4EVER</h2>
+<p class="meta">3:46 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t11">&larr; Précédent</a><a class="btn" href="#t13">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/4ever/6842044292?i=6842044316" title="Apple Music : 4EVER"></iframe></div>
+<span class="ptitle">4EVER</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Il cherche encore le sens, il ne sait faire que brûler, et il voudrait rester jeune pour toujours, dans le ciel, jaloux des étoiles.</p></div>
+<h3>Histoire du morceau</h3><p>Un des titres les plus mélancoliques du disque, qui se termine par une longue outro instrumentale (Genius crédite notamment du violoncelle). Laylow y cite Pink Floyd, et la construction prend son temps, loin de l&#x27;urgence de la première partie. On sent ici le virage vers l&#x27;introspection qui mène aux derniers morceaux.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le refrain avertit : si tu joues, tu es perdu d&#x27;avance. Laylow avoue qu&#x27;il n&#x27;a toujours pas trouvé le sens, qu&#x27;il n&#x27;est bon qu&#x27;à brûler, qu&#x27;il oublie l&#x27;essentiel. Il ne veut pas entrer dans leur danse, il reste dans son coin. Il dit à une fille ce qu&#x27;elle veut entendre tout en sachant qu&#x27;elle est bien et que lui n&#x27;est pas sûr de l&#x27;être. Et il revient à son enfance pour formuler son vœu : être forever young, rester pour toujours dans le ciel.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754971" title="Paroles Genius : 4EVER"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-4ever-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t11">&larr; Précédent</a><a class="btn" href="#t13">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t13" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">13</span> SIGN</h2>
+<p class="meta">3:47 · Invités : FKA twigs · Production : Loubenski, Mingo4u</p></div>
+<div class="pn"><a class="btn" href="#t12">&larr; Précédent</a><a class="btn" href="#t14">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/sign/6842044292?i=6842044317" title="Apple Music : SIGN"></iframe></div>
+<span class="ptitle">SIGN</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>La collaboration la plus prestigieuse du disque : FKA twigs et Laylow, la nuit, sur un boulevard, à attendre un signe.</p></div>
+<h3>Histoire du morceau</h3><p>FKA twigs, la chanteuse et danseuse anglaise de LP1 et MAGDALENE, est l&#x27;invitée la plus inattendue de l&#x27;album. C&#x27;est l&#x27;un des titres les plus écoutés du disque sur Apple Music. Sa voix apporte une couleur presque irréelle, qui colle à l&#x27;idée du morceau : une prière urbaine plus qu&#x27;un duo classique.</p>
+<h3>Le texte en résumé</h3><p class="resume">Laylow décrit des nuits qui se ressemblent toutes : le soleil se couche à l&#x27;ouest, les filles vont et viennent, il pose un billet sur une strip-teaseuse et la regarde comme Mona Lisa. Il troue son débardeur avec sa cigarette et ne fait rien pour que Dieu lui pardonne. Au milieu de cette boucle, il ne demande qu&#x27;une chose : envoie un signe, s&#x27;il te plaît. FKA twigs répond en anglais, comme dans un rêve : rêvais-tu, ou pas ?</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754972" title="Paroles Genius : SIGN"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-sign-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t12">&larr; Précédent</a><a class="btn" href="#t14">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t14" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">14</span> SURF</h2>
+<p class="meta">3:32 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t13">&larr; Précédent</a><a class="btn" href="#t15">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/surf/6842044292?i=6842044320" title="Apple Music : SURF"></iframe></div>
+<span class="ptitle">SURF</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Le soleil se lève sur l&#x27;album : après la noirceur, Laylow se demande qui sait vraiment surfer cette vie.</p></div>
+<h3>Histoire du morceau</h3><p>Premier volet d&#x27;un diptyque avec MORE SURF, le morceau marque un vrai changement de lumière dans la tracklist. Genius crédite un orchestre au générique, et l&#x27;instrumental s&#x27;ouvre plus largement que tout ce qui précède. Après &lt;/3 et 4EVER, c&#x27;est le début de la remontée.</p>
+<h3>Le texte en résumé</h3><p class="resume">Tout commence au lever du soleil, wake up. Laylow s&#x27;est noyé toute sa vie et ne sait même pas comment il a tenu. Le refrain pose la question qui donne le titre : qui peut surfer cette vie, ressentir toutes les émotions sans couler ? Il s&#x27;imagine sur la planche comme Patrick Swayze dans Point Break, et s&#x27;adresse à quelqu&#x27;un qu&#x27;il attend depuis longtemps : ne lui dis pas qu&#x27;il est trop tard.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754973" title="Paroles Genius : SURF"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-surf-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t13">&larr; Précédent</a><a class="btn" href="#t15">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t15" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">15</span> MORE SURF</h2>
+<p class="meta">2:32 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t14">&larr; Précédent</a><a class="btn" href="#t16">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/more-surf/6842044292?i=6842044533" title="Apple Music : MORE SURF"></iframe></div>
+<span class="ptitle">MORE SURF</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>La suite de SURF, plus légère encore : chaque matin est un nouveau jour, et Laylow se veut fluide comme l&#x27;eau.</p></div>
+<h3>Histoire du morceau</h3><p>Le morceau prolonge SURF et s&#x27;ouvre sur un échange entre Laylow et Loubenski (young surfer), ce qui en fait aussi un clin d&#x27;œil au duo qui a fabriqué l&#x27;album. C&#x27;est le titre le plus apaisé du disque, une sorte de mantra positif.</p>
+<h3>Le texte en résumé</h3><p class="resume">On ne peut pas gagner toutes les guerres, alors autant garder l&#x27;âme légère. Tous les matins c&#x27;est un new day, les aiguilles tournent, tout arrive à l&#x27;heure. Laylow se dit fluide comme l&#x27;eau (« be water », la formule de Bruce Lee), et voit sur cette vague un type tellement libre qu&#x27;il n&#x27;a plus rien à prouver. Même la fille qui aime ce qui brille, ce n&#x27;est pas sa faute. Et Dieu reste le meilleur designer.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754974" title="Paroles Genius : MORE SURF"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-more-surf-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t14">&larr; Précédent</a><a class="btn" href="#t16">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t16" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">16</span> BESTFRIEND</h2>
+<p class="meta">4:07 · Invités : aucun · Production : Loubenski, Ikaz Boi</p></div>
+<div class="pn"><a class="btn" href="#t15">&larr; Précédent</a><a class="btn" href="#t17">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/bestfriend/6842044292?i=6842044535" title="Apple Music : BESTFRIEND"></iframe></div>
+<span class="ptitle">BESTFRIEND</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Une chanson pour les siens : les mêmes amis qu&#x27;en 2015, et un sourire qui suffit à relancer la journée.</p></div>
+<h3>Histoire du morceau</h3><p>Coproduit avec Ikaz Boi, BESTFRIEND ouvre le triptyque final, tourné vers les proches. L&#x27;intro cite en anglais une phrase célèbre (lunettes noires parce que l&#x27;avenir s&#x27;annonce brillant) qui donne le ton : pour une fois, Laylow regarde devant lui sans angoisse. C&#x27;est un morceau simple, presque une dédicace.</p>
+<h3>Le texte en résumé</h3><p class="resume">Rien n&#x27;est plus comme hier, mais il a gardé les mêmes amis qu&#x27;en 2015. La chanson est pour sa best bitch, son best friend, son frère né d&#x27;une autre mère. Il porte des enclumes sur les épaules et s&#x27;excuse si ça tourne toujours dans le même sens, mais il dit merci : si je te racontais tout ce que j&#x27;ai vu derrière la colline. Et il le répète en refrain : c&#x27;est juste un son, mais c&#x27;est pour eux.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754975" title="Paroles Genius : BESTFRIEND"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-bestfriend-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t15">&larr; Précédent</a><a class="btn" href="#t17">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t17" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">17</span> 4MYPEOPLE</h2>
+<p class="meta">4:31 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t16">&larr; Précédent</a><a class="btn" href="#t18">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/4mypeople/6842044292?i=6842044544" title="Apple Music : 4MYPEOPLE"></iframe></div>
+<span class="ptitle">4MYPEOPLE</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Un collage de messages vocaux de ses proches, posé sur un « my people » chanté en boucle : l&#x27;album laisse la parole aux siens.</p></div>
+<h3>Histoire du morceau</h3><p>Presque pas de rap ici : le morceau est construit sur des extraits de messages vocaux et de conversations de proches de Laylow, une idée rare dans un album de cette ampleur. On entend une voix qui remercie Jésus pour le chemin parcouru, quelqu&#x27;un qui conseille de rester présent malgré le métier, un souvenir de voyage en voiture. Le titre fonctionne comme un générique de fin avant le dernier mot.</p>
+<h3>Le texte en résumé</h3><p class="resume">Les voix se succèdent : une vidéo drôle qu&#x27;on veut envoyer, un « c&#x27;est le Pop mon gars » plein d&#x27;affection, un conseil qui pourrait résumer tout l&#x27;album (il y a toujours deux chemins, la peur ou l&#x27;amour). Un enfant au nez collé à la vitre regarde un pays défiler, un autre rappelle de rester présent pour les siens. Au milieu, quelqu&#x27;un fredonne Purple Rain. Laylow n&#x27;y dit presque rien, c&#x27;est le point.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754976" title="Paroles Genius : 4MYPEOPLE"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-4mypeople-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t16">&larr; Précédent</a><a class="btn" href="#t18">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t18" hidden>
+<div class="trackhead">
+<div><div class="kicker">INTENSE (2026)</div>
+<h2><span class="num">18</span> LE CHAMEAU, LE LION ET L&#x27;ENFANT</h2>
+<p class="meta">5:36 · Invités : aucun · Production : Loubenski</p></div>
+<div class="pn"><a class="btn" href="#t17">&larr; Précédent</a><span></span></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/le-chameau-le-lion-et-lenfant/6842044292?i=6842044556" title="Apple Music : LE CHAMEAU, LE LION ET L&#x27;ENFANT"></iframe></div>
+<span class="ptitle">LE CHAMEAU, LE LION ET L&#x27;ENFANT</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Rap français<span class="gdef">Né au milieu des années 1980 (Dee Nasty, NTM, IAM), devenu en trente ans le genre le plus écouté en France. Depuis les années 2010, il absorbe la trap, la pop et l&#x27;électronique ; Laylow appartient à la génération qui en a fait un terrain d&#x27;expérimentation, à côté de Josman ou Nekfeu.</span></span><p class="gsrc">Genius classe le titre en rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Le plus long morceau du disque referme la boucle avec Nietzsche : porter le poids, se révolter, puis redevenir un enfant.</p></div>
+<h3>Histoire du morceau</h3><p>Le titre vient d&#x27;Ainsi parlait Zarathoustra (1883-1885) : le chameau qui porte tous les fardeaux, le lion qui dit non, l&#x27;enfant qui recommence tout avec innocence. Laylow en fait le résumé de sa trajectoire, de 2010 à aujourd&#x27;hui, dans un long morceau en plusieurs parties. Il y salue ses premiers compagnons de route, ceux qui étaient là quand personne ne lui donnait l&#x27;heure.</p>
+<h3>Le texte en résumé</h3><p class="resume">Retour en 2010 : il claque la porte chez sa mère pour vivre comme un héros de roman, sans voir qu&#x27;il lui fait de la peine. Puis vient l&#x27;ascension, le premier argent du streaming, quatre ans dans le four à faire fondre ses certitudes. Il a voulu casser son ego, il se voit déformé comme un Dalí mais il sourit. Même avec un stade plein, il fait ça pour le frisson plus que pour l&#x27;argent. Et la veille, il a croisé l&#x27;ancienne version de lui-même : c&#x27;est l&#x27;enfant de la fin.</p>
+<h3>Paroles et annotations (Genius)</h3><p class="ghint">Cliquez sur un passage surligné pour afficher l’annotation Genius.</p>
+<div class="genwrap"><iframe class="gframe" data-gid="14754977" title="Paroles Genius : LE CHAMEAU, LE LION ET L&#x27;ENFANT"></iframe>
+<p class="gfall">Si les paroles ne s'affichent pas : <a class="lnk" href="https://genius.com/Laylow-le-chameau-le-lion-et-lenfant-lyrics" target="_blank" rel="noopener">paroles et annotations sur Genius</a></p></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Les trois métamorphoses de l&#x27;esprit, chameau, lion et enfant, ouvrent la première partie d&#x27;Ainsi parlait Zarathoustra de Nietzsche.</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t17">&larr; Précédent</a><span></span></div>
+</section>
+<footer>Sources : Genius (crédits, samples, descriptions, annotations), Apple Music (durées, label, invités), L&#x27;Éclaireur Fnac (critique de décembre 2026), Clash (décembre 2026). Les annotations Genius sont rédigées par des contributeurs et affichées depuis Genius. Usage personnel.</footer>
+</main>
+</div>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section.track'));
+  var intro=document.getElementById('intro');
+  var links=[].slice.call(document.querySelectorAll('[data-n]'));
+
+  try{if(localStorage.getItem('pmin')==='1'){document.documentElement.classList.add('pmin');[].forEach.call(document.querySelectorAll('.ptoggle'),function(x){x.textContent='Afficher le lecteur';});}}catch(e){}
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ptoggle');if(!b)return;var m=document.documentElement.classList.toggle('pmin');try{localStorage.setItem('pmin',m?'1':'0');}catch(e){}
+    [].forEach.call(document.querySelectorAll('.ptoggle'),function(x){x.textContent=m?'Afficher le lecteur':'Réduire';});});
+  var LOCAL=location.protocol==='file:'; if(LOCAL) document.documentElement.classList.add('local');
+  function loadGenius(sec){
+    var f=sec.querySelector('iframe.gframe'); if(!f||f.dataset.loaded) return;
+    var id=f.dataset.gid; f.dataset.loaded='1';
+    var GCSS="body{margin:0;padding:14px 482px 14px 18px!important;width:auto!important;position:relative;font-family:Archivo,system-ui,sans-serif;background:#fff}[data-genius-referent-id]{background:#ffe0d9!important;color:inherit!important;cursor:pointer}[data-genius-referent-id]:hover,[data-genius-is-highlighted]{background:#ffc4b8!important}genius-back-page{position:absolute!important;left:auto!important;right:12px!important;bottom:auto!important;width:440px!important;max-width:none!important;overflow:hidden!important;z-index:50!important;border:2px solid #201e1d!important;background:#fff!important;box-shadow:none!important;transform:none!important;margin:0!important;transition:top .18s ease-out}genius-back-page:not(.showing){display:none!important}genius-back-page iframe{position:absolute!important;left:0!important;width:100%!important;height:4000px!important;border:0!important}genius-back-page .gx{position:absolute;top:4px;right:6px;z-index:2;border:0;background:#201e1d;color:#fff;font:600 16px/1 Archivo,system-ui,sans-serif;width:26px;height:26px;cursor:pointer}genius-back-page-mobile-clickjacker{display:none!important}html.com-genius-Genius-showing,html.com-genius-Genius-showing body{overflow:visible!important}", GJS="(function(){\nvar A={};\nvar W=440,cur=null,anchorY=0;\nfunction panel(){return document.querySelector('genius-back-page');}\nfunction zoomF(){return 1;}\nfunction setup(id){\n  var c=panel();if(!c)return;var m=A[id]||[90,690],T=m[0]-4,H=m[1]-m[0]+6,z=zoomF();\n  c.style.setProperty('zoom',z,'important');\n  c.style.setProperty('height',H+'px','important');\n  var f=c.querySelector('iframe');if(f){f.style.setProperty('top',(-T)+'px','important');}\n  if(!c.querySelector('.gx')){var b=document.createElement('button');b.className='gx';b.type='button';b.textContent='\u00d7';b.title='Fermer';\n    b.addEventListener('click',function(e){e.stopPropagation();e.preventDefault();cur=null;document.body.dispatchEvent(new MouseEvent('click',{bubbles:true}));});c.appendChild(b);}\n}\nfunction place(){\n  var c=panel();if(!c||!cur)return;var z=zoomF(),h=c.offsetHeight*z,top=anchorY,vt=window.scrollY,vh=window.innerHeight;\n  try{var fe=window.frameElement;if(fe){var r=fe.getBoundingClientRect();vt=-r.top;vh=window.parent.innerHeight;}}catch(e){}\n  var D=document.documentElement.scrollHeight;\n  if(h<vh-24){top=Math.max(anchorY,vt+12);}else{top=Math.max(anchorY,Math.min(vt+12,anchorY));}\n  top=Math.max(4,Math.min(top,D-h-4));\n  c.style.setProperty('top',(top/z)+'px','important');\n}\ndocument.addEventListener('click',function(e){\n  var a=e.target.closest&&e.target.closest('[data-genius-referent-id]');if(!a)return;\n  var c=panel();\n  if(c&&c.classList.contains('showing')&&!a.hasAttribute('data-genius-is-highlighted')){document.body.dispatchEvent(new MouseEvent('click',{bubbles:true}));}\n  var id=a.getAttribute('data-genius-referent-id'),r=a.getBoundingClientRect(),z=zoomF();\n  cur=id;anchorY=(z<1)?(r.bottom+window.scrollY+8):(r.top+window.scrollY-12);\n  setup(id);place();setTimeout(function(){setup(id);place();},400);setTimeout(place,1200);\n},true);\ntry{window.parent.addEventListener('scroll',place,{passive:true});window.parent.addEventListener('resize',place);}catch(e){}\nwindow.addEventListener('scroll',place,{passive:true});\n})();\n";
+    f.srcdoc='<!DOCTYPE html><html><head><meta charset="utf-8"><base href="https://genius.com/" target="_blank"><style>'+GCSS+'<\/style><script>'+GJS+'<\/script></head><body><div id="rg_embed_link_'+id+'" class="rg_embed_link" data-song-id="'+id+'"></div><script crossorigin src="https://genius.com/songs/'+id+'/embed.js"><\/script></body></html>';
+    function fit(){try{var d=f.contentDocument; if(d&&d.body){var h=Math.max(d.body.scrollHeight,d.documentElement.scrollHeight); if(h>200) f.style.height=(h+40)+'px';}}catch(e){}}
+    f.addEventListener('load',function(){fit(); setTimeout(fit,800); setTimeout(fit,2500); try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}});
+  }
+  function show(){
+    var m=location.hash.match(/^#t(\d+)$/); var n=m?+m[1]:0;
+    if(n<1||n>secs.length) n=0;
+    intro.hidden = n!==0;
+    secs.forEach(function(s,i){ var on=(i+1)===n; s.hidden=!on;
+      s.querySelectorAll('iframe[data-src]').forEach(function(f){ var want=(on&&!(LOCAL&&f.classList.contains('yt')))?f.dataset.src:'about:blank'; if(f.getAttribute('src')!==want) f.setAttribute('src',want); }); });
+
+    if(n>0) loadGenius(secs[n-1]);
+    links.forEach(function(a){ a.classList.toggle('active', +a.dataset.n===n); });
+    var act=document.querySelector('.mobnav a.active'); if(act) act.scrollIntoView({inline:'center',block:'nearest'});
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show); show();
+  document.addEventListener('keydown',function(e){
+    if(e.target.closest&&e.target.closest('input,textarea')) return;
+    var m=location.hash.match(/^#t(\d+)$/); var n=m?+m[1]:0;
+    if(e.key==='ArrowRight'&&n<secs.length) location.hash='#t'+(n+1);
+    if(e.key==='ArrowLeft'&&n>0) location.hash= n===1?'#intro':'#t'+(n-1);
+  });
+})();
+</script>
+</body>
+</html>
