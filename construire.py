@@ -53,11 +53,10 @@ def construire(chemin_json, sortie=None):
         genres = "".join(f'<span class="gtag" tabindex="0">{esc(g)}<span class="gdef">{esc(A["genres"][g])}</span></span>' for g in t["genres"])
         am = t.get("apple_music_id")
         alb = A["apple_music_album_id"]
-        player = (f'<div class="player"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" '
+        player = (f'<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" '
                   f'sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" '
-                  f'data-src="https://embed.music.apple.com/fr/album/{t["slug_genius"]}/{alb}?i={am}" title="Apple Music : {esc(t["titre"])}"></iframe>\n'
-                  f'<div class="pside"><b>{esc(t["titre"])}</b><button class="ptoggle" type="button">Réduire le lecteur</button>'
-                  f'<a class="lnk" href="https://music.apple.com/fr/album/{t["slug_genius"]}/{alb}?i={am}" target="_blank" rel="noopener">Ouvrir dans Apple Music</a></div></div>') if am else ""
+                  f'data-src="https://embed.music.apple.com/fr/album/{t["slug_genius"]}/{alb}?i={am}" title="Apple Music : {esc(t["titre"])}"></iframe></div>\n'
+                  f'<span class="ptitle">{esc(t["titre"])}</span><button class="ptoggle" type="button">Réduire</button></div>') if am else ""
         clip_html = "".join(
             f'<div class="clip"><h3>{esc(c["libelle"])}</h3><div class="ytbox"><a class="ytthumb" href="https://www.youtube.com/watch?v={c["youtube_id"]}" target="_blank" rel="noopener" title="Lire sur YouTube">'
             f'<img src="https://i.ytimg.com/vi/{c["youtube_id"]}/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a>'
