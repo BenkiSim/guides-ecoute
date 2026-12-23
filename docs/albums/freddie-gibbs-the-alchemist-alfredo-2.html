@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide d'écoute · Freddie Gibbs &amp; The Alchemist · Alfredo 2</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600&family=Pirata+One&display=swap">
+<style>
+:root{--bg:#f3f2f2;--surface:#eae9e9;--ink:#201e1d;--accent:#ec3013;--accent-100:#fff2ef;--muted:#605d5d;--line:2px solid var(--ink)}
+*{box-sizing:border-box;border-radius:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Archivo",system-ui,sans-serif}
+h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;font-weight:600;margin:0}
+a{color:inherit}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.layout{display:grid;grid-template-columns:300px 1fr;max-width:1440px;margin:0 auto;min-height:100vh}
+nav.side{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:var(--line);background:var(--surface);padding:18px 0 140px}
+.brand{padding:0 18px 14px;border-bottom:var(--line);display:flex;gap:12px;align-items:center;text-decoration:none}
+.brand img{width:56px;height:56px;border:var(--line);object-fit:cover}
+.brand b{display:block;font-weight:600;line-height:1.2;font-size:14px}.brand small{color:var(--muted);font-size:12px}
+.navdisc{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;padding:16px 18px 6px}
+.navhome{display:block;padding:10px 18px;font-size:13px;color:var(--muted);text-decoration:none;border-bottom:1px solid #d6d4d4}.navhome:hover{color:var(--accent)}
+.navitem{display:flex;gap:10px;align-items:baseline;padding:7px 18px;text-decoration:none;border-left:4px solid transparent;font-size:15px}
+.navitem:hover{background:var(--bg)}
+.navitem.active{border-left-color:var(--accent);background:var(--bg);font-weight:600}
+.num,.dur,.mobnav a{font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;font-variant-numeric:tabular-nums lining-nums}
+.navitem .num{color:var(--accent);width:22px;font-weight:400}.navitem .feat{display:block;font-size:12px;color:var(--muted);font-weight:400;line-height:1.3}
+.navitem .tt{flex:1}.vico{color:var(--accent);flex:none;align-self:center}.mobnav .vico{width:10px;height:8px;margin-left:3px;vertical-align:middle}.clip{margin-top:28px}.ytthumb{display:none;position:absolute;inset:0}.ytthumb img{width:100%;height:100%;object-fit:cover;display:block}.ytthumb .play{position:absolute;left:50%;top:50%;width:72px;height:52px;margin:-26px 0 0 -36px;background:var(--accent)}.ytthumb .play:after{content:"";position:absolute;left:29px;top:15px;border-left:20px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}.ytthumb:hover .play{background:var(--ink)}html.local .ytthumb{display:block}html.local .ytbox iframe{display:none}.ytbox{position:relative;max-width:900px;aspect-ratio:16/9;background:#000;border:var(--line)}.ytbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.navitem .dur{font-size:12px;color:var(--muted)}
+.navintro{display:block;padding:10px 18px 0;font-size:14px;font-weight:600;text-decoration:none}
+main{padding:28px 40px 60px;min-width:0}
+header.album{display:grid;grid-template-columns:minmax(200px,340px) 1fr;gap:32px;align-items:start;border-bottom:var(--line);padding-bottom:28px;margin-bottom:28px}
+.cover{border:var(--line);aspect-ratio:1;overflow:hidden;background:var(--surface)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-family:"Pirata One","Archivo",serif;font-weight:400;font-size:46px;line-height:1.05;margin:6px 0 6px;letter-spacing:.01em}
+.artist{font-size:20px;font-weight:600;margin-bottom:16px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:14px;border-top:var(--line);border-bottom:var(--line);padding:10px 0;margin:0 0 16px}
+.facts dt{color:var(--muted)}.facts dd{margin:0}
+.ctx{margin:0 0 14px;max-width:70ch}
+.hint{font-size:13px;color:var(--muted);margin:0}
+.btn{display:inline-block;border:var(--line);padding:7px 12px;font-size:14px;font-weight:600;text-decoration:none;background:var(--bg);cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.trackhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:var(--line);padding-bottom:12px}
+.trackhead h2{font-size:32px;line-height:1.1;margin:4px 0}
+.trackhead h2 .num{color:var(--accent);font-weight:500}
+.meta{font-size:14px;color:var(--muted);margin:0}
+.pn{display:flex;gap:8px}.pn.bottom{justify-content:space-between;margin-top:28px;border-top:var(--line);padding-top:14px}
+.player{position:fixed;z-index:60;bottom:0;left:0;right:0;background:var(--surface);border-top:var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:6px 16px;box-sizing:border-box}
+.pcrop{position:relative;flex:1 1 auto;min-width:0;height:105px;overflow:hidden;border-radius:6px}
+iframe.am{position:absolute;top:0;left:0;width:calc(100% / .6);height:175px;max-width:none;border:0;display:block;background:transparent;transform:scale(.6);transform-origin:0 0}
+.ptitle{display:none;flex:1;min-width:0;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptoggle{flex:none;font:600 12px Archivo,system-ui,sans-serif;border:var(--line);background:#fff;color:var(--ink);padding:3px 8px;cursor:pointer}
+.ptoggle:hover{background:var(--accent-100)}
+html.pmin .pcrop{flex:0 0 0;width:0;height:0}
+html.pmin .ptitle{display:block}
+html.pmin .player{padding:4px 16px}
+main{padding-bottom:135px}
+html.pmin main{padding-bottom:52px}
+@media (max-width:520px){.pcrop{height:91px}iframe.am{width:calc(100% / .52);transform:scale(.52)}}
+.phrase{background:var(--accent-100);border-left:4px solid var(--accent);padding:12px 16px;margin:18px 0}
+.phrase h3{margin:0 0 4px}
+h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:22px 0 8px}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px}
+.colside{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow-y:auto;padding-right:4px}
+.gen{border:var(--line);padding:12px;background:#fff;overflow:auto;max-height:75vh}
+.ann{border-top:var(--line);padding:10px 0 8px}
+.ann blockquote{margin:0 0 6px;font-weight:600;font-size:18px;line-height:1.3}
+.ann p{margin:0;font-size:15px}
+ul{margin:0;padding-left:18px}li{margin-bottom:6px;font-size:15px}
+a.lnk{font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);font-size:14px}
+footer{margin-top:40px;font-size:12px;color:var(--muted);border-top:var(--line);padding-top:10px}
+.genre{margin:16px 0 0;padding:12px 0;border-top:var(--line);border-bottom:var(--line)}
+.glabel{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-right:10px}
+.gtag{position:relative;display:inline-block;border:var(--line);background:var(--ink);color:var(--bg);padding:4px 10px;margin:0 6px 6px 0;font-weight:600;font-size:14px;cursor:help}
+.gtag .gdef{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:20;width:320px;max-width:80vw;background:var(--bg);color:var(--ink);border:var(--line);border-top:4px solid var(--accent);padding:10px 12px;font-weight:400;font-size:14px;line-height:1.5;box-shadow:0 12px 32px rgba(45,43,43,.25)}
+.gtag:hover .gdef,.gtag:focus .gdef{display:block}
+.gsrc{font-size:13px;color:var(--muted);margin:4px 0 0}
+.resume{max-width:75ch}
+.genwrap{max-width:none}
+iframe.gframe{width:100%;height:80vh;border:var(--line);background:#fff;display:block}
+.gfall,.ghint{font-size:13px;color:var(--muted);margin:6px 0}
+.mobnav{display:none}
+@media (max-width:960px){
+.player{left:0;right:0;padding:6px 10px;gap:10px}html.pmin .player{padding:4px 10px}
+ .layout{grid-template-columns:1fr}
+ nav.side{display:none}
+ .mobnav{display:flex;position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:var(--line);overflow-x:auto;gap:0}
+ .mobnav a{flex:0 0 auto;padding:10px 12px;text-decoration:none;font-weight:600;font-size:14px;border-right:1px solid var(--muted)}
+ .mobnav a.active{background:var(--accent);color:#fff}
+ main{padding:18px 16px 48px}
+ header.album{grid-template-columns:1fr;gap:16px}
+ h1{font-size:36px}
+ .cols{grid-template-columns:1fr;gap:0}
+ .colside{position:static;max-height:none;overflow:visible}
+ .trackhead h2{font-size:26px}
+}
+</style>
+</head>
+<body>
+<div class="mobnav" id="mobnav"><a href="#intro" data-n="0">Intro</a><a href="#t1" data-n="1">01<svg class="vico" viewBox="0 0 16 12" width="16" height="12" aria-label="Clip vidéo" role="img"><title>Clip vidéo</title><rect x="0.75" y="0.75" width="14.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 3.2v5.6L10.6 6z" fill="currentColor"/></svg></a><a href="#t2" data-n="2">02</a><a href="#t3" data-n="3">03</a><a href="#t4" data-n="4">04</a><a href="#t5" data-n="5">05</a><a href="#t6" data-n="6">06</a><a href="#t7" data-n="7">07</a><a href="#t8" data-n="8">08</a><a href="#t9" data-n="9">09<svg class="vico" viewBox="0 0 16 12" width="16" height="12" aria-label="Clip vidéo" role="img"><title>Clip vidéo</title><rect x="0.75" y="0.75" width="14.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 3.2v5.6L10.6 6z" fill="currentColor"/></svg></a><a href="#t10" data-n="10">10</a><a href="#t11" data-n="11">11</a><a href="#t12" data-n="12">12</a><a href="#t13" data-n="13">13</a><a href="#t14" data-n="14">14<svg class="vico" viewBox="0 0 16 12" width="16" height="12" aria-label="Clip vidéo" role="img"><title>Clip vidéo</title><rect x="0.75" y="0.75" width="14.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 3.2v5.6L10.6 6z" fill="currentColor"/></svg></a></div>
+<div class="layout">
+<nav class="side">
+<a class="brand" href="#intro"><img src="https://images.genius.com/060f1ea107b9e30bf79745b4276999f4.1000x1000x1.png" alt=""><span><b>Alfredo 2</b><small>Freddie Gibbs &amp; The Alchemist · Guide d'écoute</small></span></a>
+<a class="navhome" href="../index.html">&larr; Tous les albums</a><a class="navintro" href="#intro">Présentation de l'album</a>
+<div class="navdisc">Acte I</div>
+<a class="navitem" href="#t1" data-n="1"><span class="num">01</span><span class="tt">1995</span><svg class="vico" viewBox="0 0 16 12" width="16" height="12" aria-label="Clip vidéo" role="img"><title>Clip vidéo</title><rect x="0.75" y="0.75" width="14.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 3.2v5.6L10.6 6z" fill="currentColor"/></svg><span class="dur">4:49</span></a>
+<a class="navitem" href="#t2" data-n="2"><span class="num">02</span><span class="tt">Mar-a-Lago</span><span class="dur">2:59</span></a>
+<a class="navitem" href="#t3" data-n="3"><span class="num">03</span><span class="tt">Lemon Pepper Steppers</span><span class="dur">2:46</span></a>
+<a class="navitem" href="#t4" data-n="4"><span class="num">04</span><span class="tt">Ensalada<small class="feat">feat. Anderson .Paak</small></span><span class="dur">3:46</span></a>
+<a class="navitem" href="#t5" data-n="5"><span class="num">05</span><span class="tt">Empanadas</span><span class="dur">3:08</span></a>
+<div class="navdisc">Acte II</div>
+<a class="navitem" href="#t6" data-n="6"><span class="num">06</span><span class="tt">Skinny Suge II</span><span class="dur">3:11</span></a>
+<a class="navitem" href="#t7" data-n="7"><span class="num">07</span><span class="tt">Feeling<small class="feat">feat. Larry June</small></span><span class="dur">3:55</span></a>
+<a class="navitem" href="#t8" data-n="8"><span class="num">08</span><span class="tt">I Still Love H.E.R.</span><span class="dur">2:52</span></a>
+<a class="navitem" href="#t9" data-n="9"><span class="num">09</span><span class="tt">Shangri La</span><svg class="vico" viewBox="0 0 16 12" width="16" height="12" aria-label="Clip vidéo" role="img"><title>Clip vidéo</title><rect x="0.75" y="0.75" width="14.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 3.2v5.6L10.6 6z" fill="currentColor"/></svg><span class="dur">3:02</span></a>
+<a class="navitem" href="#t10" data-n="10"><span class="num">10</span><span class="tt">Gas Station Sushi</span><span class="dur">3:29</span></a>
+<div class="navdisc">Acte III</div>
+<a class="navitem" href="#t11" data-n="11"><span class="num">11</span><span class="tt">Lavish Habits</span><span class="dur">2:57</span></a>
+<a class="navitem" href="#t12" data-n="12"><span class="num">12</span><span class="tt">Gold Feet<small class="feat">feat. JID</small></span><span class="dur">3:41</span></a>
+<a class="navitem" href="#t13" data-n="13"><span class="num">13</span><span class="tt">Jean Claude</span><span class="dur">3:04</span></a>
+<a class="navitem" href="#t14" data-n="14"><span class="num">14</span><span class="tt">A Thousand Mountains</span><svg class="vico" viewBox="0 0 16 12" width="16" height="12" aria-label="Clip vidéo" role="img"><title>Clip vidéo</title><rect x="0.75" y="0.75" width="14.5" height="10.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 3.2v5.6L10.6 6z" fill="currentColor"/></svg><span class="dur">4:05</span></a>
+</nav>
+<main>
+<section id="intro" class="intro">
+<header class="album">
+<div class="cover"><img src="https://images.genius.com/060f1ea107b9e30bf79745b4276999f4.1000x1000x1.png" alt="Pochette de Alfredo 2"></div>
+<div>
+<div class="kicker">Guide d'écoute</div>
+<h1>Alfredo 2</h1>
+<div class="artist">Freddie Gibbs &amp; The Alchemist</div>
+<dl class="facts">
+<dt>Sortie</dt><dd>25 juillet 2025</dd>
+<dt>Label</dt><dd>ESGN et ALC Records, distribution Virgin Music Group</dd>
+<dt>Genre</dt><dd>Gangsta rap et jazz rap (Wikipédia, Genius)</dd>
+<dt>Format</dt><dd>Album, 14 titres en trois actes, 48 min</dd>
+<dt>Artiste</dt><dd>Freddie Gibbs (Fredrick Tipton), rap ; The Alchemist (Alan Maman), production</dd>
+</dl>
+<p class="ctx">Alfredo 2 est la suite d&#x27;Alfredo (2020), nommé au Grammy Award du meilleur album de rap, et le troisième album commun de Freddie Gibbs et The Alchemist si l&#x27;on compte Fetti (2018), enregistré avec Curren$y. Entre les deux volumes, Gibbs a publié Soul Sold Separately (2022) et You Only Die 1nce (2024). La majeure partie du disque a été enregistrée au studio Shangri-La de Malibu ; sa pochette, dessinée par Mike del Mundo, remplace les pâtes du premier volume par un bol de ramen, en accord avec le court métrage Alfredo: The Movie, tourné au Japon. L&#x27;album est entré à la 13e place du Billboard 200 et a reçu un accueil très favorable (82/100 sur Metacritic), plusieurs critiques lui préférant néanmoins le premier volume.</p>
+<p style="margin-top:14px"><a class="btn primary" href="#t1">Commencer l'écoute &rarr;</a></p>
+</div>
+</header>
+</section>
+<section class="track" id="t1" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte I</div>
+<h2><span class="num">01</span> 1995</h2>
+<p class="meta">4:49 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><span></span><a class="btn" href="#t2">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/1995/1824019687?i=1824019690" title="Apple Music : 1995"></iframe></div>
+<span class="ptitle">1995</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Jazz rap<span class="gdef">Né à la fin des années 1980 (Gang Starr, A Tribe Called Quest, The Pharcyde), il échantillonne ou rejoue le jazz : contrebasse, piano, cuivres. The Alchemist en propose une version ralentie et brumeuse, souvent avec peu de batterie.</span></span><span class="gtag" tabindex="0">Rap rock<span class="gdef">Croisement du rap et des guitares électriques apparu dans les années 1980 (Run-DMC avec Aerosmith, Beastie Boys), puis porté par Rage Against the Machine. Ici, l&#x27;étiquette tient au riff de guitare de la seconde partie du morceau.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap, jazz rap et rap rock ; Beats Per Minute y voit le morceau le plus proche du premier Alfredo.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Single d&#x27;ouverture en deux parties, l&#x27;une bâtie sur une boucle vocale, l&#x27;autre sur une guitare électrique, qui prolonge 1985, premier titre d&#x27;Alfredo (2020).</p></div>
+<h3>Histoire du morceau</h3><p>Le titre est sorti en single le 17 juillet 2025, le même jour que le court métrage Alfredo: The Movie, une semaine avant l&#x27;album. Il fait explicitement suite à 1985, qui ouvrait le premier volume. La première partie repose sur Heaven in Your Eyes de Shaun Cassidy, dont la voix reste audible dans le refrain ; Genius relève aussi deux titres du groupe espagnol Iceberg et un de Grupo Carrusel. À mi-parcours, la boucle laisse place à un riff de guitare. La réception est partagée : Clash salue une introduction réflexive, tandis que Pitchfork la juge laborieuse.</p>
+<h3>Le texte en résumé</h3><p class="resume">La première partie relève de l&#x27;egotrip : Gibbs se dit imité par une génération de « Freddie clones » et compare son duo avec The Alchemist à Riggs et Murtaugh, les policiers de L&#x27;Arme fatale. Il se mesure aussi à Avon Barksdale et Marlo Stanfield, les deux chefs rivaux de The Wire. La seconde partie est plus autobiographique. Elle oppose les débuts dans la vente de drogue à la réussite actuelle et revient sur une période d&#x27;incarcération marquée par des pensées suicidaires, que les annotations Genius rattachent à sa détention de 2016 en Autriche, conclue par un acquittement. Le dernier couplet reprend la menace d&#x27;acheter les premiers rangs d&#x27;un concert rival, procédé attribué à 50 Cent contre Ja Rule.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12147051" title="Paroles Genius : 1995"></iframe></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Les voix en japonais de la fin proviennent d&#x27;Alfredo: The Movie : deux yakuzas y demandent à The Alchemist, devenu restaurateur, de reprendre du service avec son ancien partenaire.</li></ul></div>
+</div>
+<div class="clip"><h3>Clip officiel</h3><div class="ytbox"><a class="ytthumb" href="https://www.youtube.com/watch?v=r8-YsU0Xn9o" target="_blank" rel="noopener" title="Lire sur YouTube"><img src="https://i.ytimg.com/vi/r8-YsU0Xn9o/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a><iframe class="yt" src="about:blank" data-src="https://www.youtube-nocookie.com/embed/r8-YsU0Xn9o?rel=0" title="Clip officiel : 1995" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a class="lnk" href="https://www.youtube.com/watch?v=r8-YsU0Xn9o" target="_blank" rel="noopener">Voir sur YouTube</a></div>
+<div class="pn bottom"><span></span><a class="btn" href="#t2">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t2" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte I</div>
+<h2><span class="num">02</span> Mar-a-Lago</h2>
+<p class="meta">2:59 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t1">&larr; Précédent</a><a class="btn" href="#t3">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/mar-a-lago/1824019687?i=1824019692" title="Apple Music : Mar-a-Lago"></iframe></div>
+<span class="ptitle">Mar-a-Lago</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Morceau à la production trouble, où Gibbs compare la surveillance policière dont il se dit l&#x27;objet à la perquisition de la résidence de Donald Trump.</p></div>
+<h3>Histoire du morceau</h3><p>Genius relève deux samples : Maybe Tomorrow du guitariste de jazz Grant Green et The Bell Tree du groupe britannique Paz. Des dialogues de Baby Boy, film de John Singleton sorti en 2001, sont répartis dans tout le morceau ; ils sont prononcés par le personnage que joue Ving Rhames. Consequence relève le contraste entre le scintillement et la part d&#x27;ombre de la production, et Pitchfork situe ici le moment où l&#x27;album prend de l&#x27;énergie.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le titre renvoie à la perquisition menée par le FBI en août 2022 dans la propriété de Donald Trump. Gibbs décrit des agents fédéraux garés devant chez lui et assure qu&#x27;ils ne trouveront rien. Autour de cette idée, le texte aligne voitures noires, conquêtes et menaces. « Meeched the fleet » fait un verbe du surnom de Big Meech, cofondateur de la Black Mafia Family connu pour ses convois de véhicules de luxe. Une ligne sur les accidents dont il est sorti sans perdre son statut introduit une note plus grave, relevée par Consequence.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154328" title="Paroles Genius : Mar-a-Lago"></iframe></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Le passage qui cite Born x Raised et les Nike de « Spanto » rend hommage au fondateur disparu de cette marque de Los Angeles, à qui l&#x27;album est dédié selon Genius.</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t1">&larr; Précédent</a><a class="btn" href="#t3">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t3" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte I</div>
+<h2><span class="num">03</span> Lemon Pepper Steppers</h2>
+<p class="meta">2:46 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t2">&larr; Précédent</a><a class="btn" href="#t4">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/lemon-pepper-steppers/1824019687?i=1824019694" title="Apple Music : Lemon Pepper Steppers"></iframe></div>
+<span class="ptitle">Lemon Pepper Steppers</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; RapReviews parle d&#x27;un beat psychédélique.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Démonstration de flow sur un beat sombre, avec des changements de débit à l&#x27;intérieur d&#x27;un même couplet.</p></div>
+<h3>Histoire du morceau</h3><p>La critique s&#x27;arrête surtout sur la technique. Mixtape Madness décrit un premier débit haché, un second plus relâché, un retour au premier, puis une accélération en triolets. Pitchfork note que Gibbs rappe ici sur l&#x27;avant du temps, avec un contrôle constant, et y entend l&#x27;un de ses meilleurs moments récents. La production associe des éclats de piano dissonants et une guitare légère. La fin du morceau quitte le rap pour un sermon enregistré, puis un collage de voix soul.</p>
+<h3>Le texte en résumé</h3><p class="resume">Les couplets décrivent des représailles armées et l&#x27;annulation de concerts de rivaux, avec un surnom récurrent, « Mr. Insane ». Le refrain place côte à côte l&#x27;idée d&#x27;une vie laissée derrière soi, un garage passé aux voitures électriques et une scène sexuelle située à la sortie de l&#x27;église. Le sermon de conclusion, qui condamne les tenues légères, répond ironiquement à cette image.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154329" title="Paroles Genius : Lemon Pepper Steppers"></iframe></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Le sermon final est extrait d&#x27;une émission de la First Church Truth of God.</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t2">&larr; Précédent</a><a class="btn" href="#t4">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t4" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte I</div>
+<h2><span class="num">04</span> Ensalada</h2>
+<p class="meta">3:46 · Invités : Anderson .Paak · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t3">&larr; Précédent</a><a class="btn" href="#t5">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/ensalada/1824019687?i=1824019699" title="Apple Music : Ensalada"></iframe></div>
+<span class="ptitle">Ensalada</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; Beats Per Minute y voit un possible succès radio, grâce à sa guitare et à son refrain chanté.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Titre le plus mélodique de l&#x27;album, construit sur un jeu sonore entre « ensalada » et « it&#x27;s a lotta ».</p></div>
+<h3>Histoire du morceau</h3><p>The Alchemist y utilise Tendre torture, du groupe Octobre. Anderson .Paak, qui avait déjà collaboré avec Gibbs sur Giannis (2019) et Feel No Pain (2022), chante le refrain. Beats Per Minute considère que le morceau fixe un nouveau niveau d&#x27;accessibilité dans la collaboration du duo. Le 9 octobre 2025, il a fait l&#x27;objet du premier épisode de l&#x27;Alfredo 2 Video Magazine, avec les trois musiciens.</p>
+<h3>Le texte en résumé</h3><p class="resume">Gibbs énumère ce dont il y a « beaucoup » : nuits froides, faim, armes, sueurs froides, blessures. Le ton est celui du bilan plutôt que de la célébration. Il décrit la vente de drogue aux proches de ses amis, les visages des morts qui reviennent les yeux fermés, et la règle de ne se fier qu&#x27;à soi-même. Un vers sur une tentative d&#x27;assassinat et le refus de témoigner est rattaché par Genius à la fusillade de novembre 2014 à Brooklyn. Le refrain d&#x27;Anderson .Paak exprime le désir de quitter ce lieu, tout en maintenant une forme de gratitude, et demande au chauffeur de rouler à l&#x27;opposé de Las Vegas.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154331" title="Paroles Genius : Ensalada"></iframe></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t3">&larr; Précédent</a><a class="btn" href="#t5">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t5" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte I</div>
+<h2><span class="num">05</span> Empanadas</h2>
+<p class="meta">3:08 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t4">&larr; Précédent</a><a class="btn" href="#t6">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/empanadas/1824019687?i=1824019702" title="Apple Music : Empanadas"></iframe></div>
+<span class="ptitle">Empanadas</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Un seul long couplet, porté par la ligne de basse, qui mêle humour, voyages et règlements de comptes.</p></div>
+<h3>Histoire du morceau</h3><p>Le morceau contient deux samples de dancehall jamaïcain : Dust a Sound Boy de Super Beagle et Cuh Oonuh de Reggie Stepper, dont une exclamation ponctue l&#x27;introduction. Consequence décrit un dialogue fluide entre la basse et la voix. La presse a surtout commenté les attaques contre Jim Jones et Benny the Butcher, ce dernier ayant pourtant participé au premier Alfredo sur Frank Lucas.</p>
+<h3>Le texte en résumé</h3><p class="resume">Gibbs enchaîne des scènes de voyage (Waikiki, le Nicaragua, Bali) et des portraits de femmes, avec le retour au foyer et les empanadas de la mère de son enfant comme point fixe. Le milieu du couplet évoque deux altercations réelles : celle de Miami avec l&#x27;entourage de Jim Jones, en décembre 2021, et celle de Buffalo, en 2022, qu&#x27;il associe à Benny the Butcher. Il oppose ensuite les rappeurs de Love &amp; Hip Hop, émission de téléréalité à laquelle Jim Jones a participé, à sa propre présence aux Oscars.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154332" title="Paroles Genius : Empanadas"></iframe></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>« Billie Jean me » transforme en verbe le titre de Michael Jackson, natif de Gary comme Gibbs, pour désigner une fausse attribution de paternité.</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t4">&larr; Précédent</a><a class="btn" href="#t6">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t6" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte II</div>
+<h2><span class="num">06</span> Skinny Suge II</h2>
+<p class="meta">3:11 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t5">&larr; Précédent</a><a class="btn" href="#t7">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/skinny-suge-ii/1824019687?i=1824019704" title="Apple Music : Skinny Suge II"></iframe></div>
+<span class="ptitle">Skinny Suge II</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; Beats Per Minute évoque une ambiance de film noir des années 1980.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Suite de Skinny Suge (Alfredo, 2020), ouverte par une citation d&#x27;Ice-T et dominée par l&#x27;image de la crucifixion.</p></div>
+<h3>Histoire du morceau</h3><p>Ce titre ouvre le deuxième des trois actes de l&#x27;album. Genius relève un sample de Colorado du groupe O.R.M. et deux interpolations : Skinny Suge, dont il est la suite, et Colors d&#x27;Ice-T (1988), dont Gibbs reprend les premiers mots. Pitchfork souligne la différence d&#x27;usage : Ice-T commentait le regard de la police, alors que Gibbs semble incarner le personnage. Consequence relève un son aigu proche du cri et des basses très réverbérées, qui en font l&#x27;un des titres les plus agressifs du disque.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le nom renvoie à Suge Knight, ancien patron de Death Row Records. Gibbs se représente en Christ noir et chauve crucifié par l&#x27;industrie, image que Genius rapproche de la pochette de The Don Killuminati de 2Pac, puis file la métaphore avec Pâques et le lapin, son emblème. Le deuxième couplet est plus sombre : il évoque la tentation d&#x27;arrêter, le nombre de rappeurs tués et l&#x27;idée que chaque texte peut être le dernier. Le refrain mentionne les prières récitées avant de sortir de chez lui (« duas », « mashallahs »).</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154335" title="Paroles Genius : Skinny Suge II"></iframe></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t5">&larr; Précédent</a><a class="btn" href="#t7">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t7" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte II</div>
+<h2><span class="num">07</span> Feeling</h2>
+<p class="meta">3:55 · Invités : Larry June · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t6">&larr; Précédent</a><a class="btn" href="#t8">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/feeling/1824019687?i=1824019707" title="Apple Music : Feeling"></iframe></div>
+<span class="ptitle">Feeling</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">West Coast rap<span class="gdef">Rap de la côte ouest des États-Unis, développé à Los Angeles et dans la baie de San Francisco dans les années 1980. Du G-funk de Dr. Dre à l&#x27;indépendance de Too $hort ou E-40, il privilégie les tempos souples et les basses rondes ; Larry June prolonge la branche de San Francisco.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et West Coast rap, étiquette liée à la présence de Larry June, rappeur de San Francisco.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Morceau lent au piano, où le débit rapide de Gibbs s&#x27;oppose à la diction traînante de Larry June.</p></div>
+<h3>Histoire du morceau</h3><p>Larry June est un collaborateur régulier de The Alchemist, avec lequel il a signé The Great Escape (2023) puis Life Is Beautiful (2025, avec 2 Chainz). Les critiques divergent : Clash estime l&#x27;association très réussie et RapReviews souligne le contraste des débits, tandis que Pitchfork y entend un creux dans l&#x27;album. Mixtape Madness note que Gibbs adopte un refrain plus mélodique que d&#x27;habitude. Selon les crédits repris par Wikipédia, c&#x27;est le seul titre mixé par Todd Cooper, le reste l&#x27;étant par Eddie Sancho ; Genius crédite Sancho partout.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le refrain associe une conquête et une place au bord du terrain, signe de statut lors des matchs de NBA, et déclare le narrateur « married to the game », donc indisponible pour un engagement. Le premier couplet reste dans ce registre de séduction et de détachement. Larry June décrit des déplacements d&#x27;une ville à l&#x27;autre, des hôtels et une préférence pour les cartes prépayées. Le dernier passage se réduit à une liste de prénoms féminins, sur le principe d&#x27;une litanie.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154336" title="Paroles Genius : Feeling"></iframe></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t6">&larr; Précédent</a><a class="btn" href="#t8">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t8" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte II</div>
+<h2><span class="num">08</span> I Still Love H.E.R.</h2>
+<p class="meta">2:52 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t7">&larr; Précédent</a><a class="btn" href="#t9">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/i-still-love-her/1824019687?i=1824019711" title="Apple Music : I Still Love H.E.R."></iframe></div>
+<span class="ptitle">I Still Love H.E.R.</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Boom bap<span class="gdef">Style dominant à New York à la fin des années 1980 et dans les années 1990, nommé d&#x27;après le son de la grosse caisse et de la caisse claire. Samples courts, batterie sèche et mise en avant du texte ; références : DJ Premier, Pete Rock, Common.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap ; Wikipédia, à partir de la critique, le rattache au boom bap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Lettre d&#x27;amour au rap, dans la tradition ouverte par I Used to Love H.E.R. de Common (1994).</p></div>
+<h3>Histoire du morceau</h3><p>Le morceau reprend une métaphore classique du hip-hop, celle du rap personnifié en femme, popularisée par Common. Le titre exact avait déjà été utilisé par Teriyaki Boyz avec Kanye West. Genius relève aussi des interpolations de Gold Digger de Kanye West, d&#x27;Int&#x27;l Players Anthem d&#x27;UGK et OutKast, et de Nothing Is Freestyle de The Alchemist. Beats Per Minute en fait l&#x27;un des sommets de l&#x27;album et RapReviews y lit une métaphore qui vaut autant pour le rap que pour la rue.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le couplet commence par une série de provocations, avec des références à l&#x27;intervenant Umar Johnson, à la télévision et au basket. Il rappelle aussi la fusillade de novembre 2014 à Brooklyn, au cours de laquelle DJ Izzo avait été blessé. Le propos bascule quand Gibbs annonce que ce n&#x27;est plus du rap mais une « love letter » : le milieu est décrit comme une relation sous pression, qu&#x27;il refuse pourtant de renier. Il ajoute ne pas vouloir transmettre ce parcours à ses enfants. L&#x27;outro prend la forme d&#x27;une excuse et reconnaît que les textes vont parfois trop loin.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154337" title="Paroles Genius : I Still Love H.E.R."></iframe></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t7">&larr; Précédent</a><a class="btn" href="#t9">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t9" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte II</div>
+<h2><span class="num">09</span> Shangri La</h2>
+<p class="meta">3:02 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t8">&larr; Précédent</a><a class="btn" href="#t10">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/shangri-la/1824019687?i=1824019986" title="Apple Music : Shangri La"></iframe></div>
+<span class="ptitle">Shangri La</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; Beats Per Minute y entend le rap teinté de R&amp;B des années 2000.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Titre au tempo relâché, dont le flot très dense contraste avec une production feutrée et un sample de Three 6 Mafia.</p></div>
+<h3>Histoire du morceau</h3><p>Le nom est aussi celui du studio Shangri-La de Malibu, où a été enregistrée la majeure partie de l&#x27;album. Genius relève un sample de Mafia Niggaz de Three 6 Mafia, groupe de Memphis, ainsi qu&#x27;un lien avec SO CALLED FRIENDS, morceau de ¥$ (Kanye West et Ty Dolla $ign) auquel Gibbs participe. RapReviews insiste sur le débit sans respiration et l&#x27;accumulation de syllabes rimées. Pitchfork est plus réservé et juge le morceau presque engourdi. Une vidéo réalisée par Nick Walker a suivi le 2 octobre 2025.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le texte commence par un réveil à Malibu, entre gratitude pour une journée de plus et consommation de drogue. Il décrit ensuite une relation sans engagement, dans laquelle le narrateur décline toute responsabilité : le cœur de l&#x27;autre était déjà brisé et la relation « optional ». La méfiance traverse le morceau sous la forme d&#x27;une question répétée, celle de savoir si la partenaire pourrait lui tendre un piège, formule que Genius rapproche d&#x27;Against All Odds de 2Pac.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154338" title="Paroles Genius : Shangri La"></iframe></div>
+<div class="extra">
+
+</div>
+<div class="clip"><h3>Clip officiel (Alfredo Uncut Edition)</h3><div class="ytbox"><a class="ytthumb" href="https://www.youtube.com/watch?v=Sk9TdfYeIKo" target="_blank" rel="noopener" title="Lire sur YouTube"><img src="https://i.ytimg.com/vi/Sk9TdfYeIKo/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a><iframe class="yt" src="about:blank" data-src="https://www.youtube-nocookie.com/embed/Sk9TdfYeIKo?rel=0" title="Clip officiel (Alfredo Uncut Edition) : Shangri La" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a class="lnk" href="https://www.youtube.com/watch?v=Sk9TdfYeIKo" target="_blank" rel="noopener">Voir sur YouTube</a></div>
+<div class="pn bottom"><a class="btn" href="#t8">&larr; Précédent</a><a class="btn" href="#t10">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t10" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte II</div>
+<h2><span class="num">10</span> Gas Station Sushi</h2>
+<p class="meta">3:29 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t9">&larr; Précédent</a><a class="btn" href="#t11">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/gas-station-sushi/1824019687?i=1824019989" title="Apple Music : Gas Station Sushi"></iframe></div>
+<span class="ptitle">Gas Station Sushi</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; Beats Per Minute parle d&#x27;une ambiance rétrofuturiste et cinématographique.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Clôture du deuxième acte, sur un sample de synthétiseur japonais, entre confession, deuil et attaque contre Curren$y.</p></div>
+<h3>Histoire du morceau</h3><p>La production repose sur Désillusion de Jun Fukamachi, claviériste japonais pionnier du synthétiseur, choix cohérent avec le décor tokyoïte de l&#x27;album. Mixtape Madness distingue la ligne de synthé et les accords de piano percussifs. L&#x27;attaque contre Curren$y a retenu l&#x27;attention, puisque les trois hommes avaient publié ensemble Fetti en 2018 ; Pitchfork regrette d&#x27;entendre ce proche de The Alchemist visé sur l&#x27;un de ses beats.</p>
+<h3>Le texte en résumé</h3><p class="resume">Le refrain associe la chute évitée, un appartement à Sunny Isles en Floride et une damnation annoncée dès la naissance. Le premier couplet est l&#x27;un des plus introspectifs du disque : vieillissement, solitude, deuils, hypothèse d&#x27;arrêter le rap, puis un constat sur la suprématie blanche et le manque de solidarité au sein de la communauté noire. Le deuxième exprime l&#x27;indifférence à l&#x27;élection présidentielle de 2024. Le dernier vise Curren$y : Gibbs affirme qu&#x27;il aurait pu porter Fetti seul et moque son goût pour les Chevrolet.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154340" title="Paroles Genius : Gas Station Sushi"></iframe></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>RapReviews lit dans le vers sur « Mack » un hommage à Mac Miller. Les annotations Genius y voient plutôt T-Mack, ami défunt de Gibbs également salué dans l&#x27;introduction de Skinny Suge II.</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t9">&larr; Précédent</a><a class="btn" href="#t11">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t11" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte III</div>
+<h2><span class="num">11</span> Lavish Habits</h2>
+<p class="meta">2:57 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t10">&larr; Précédent</a><a class="btn" href="#t12">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/lavish-habits/1824019687?i=1824019995" title="Apple Music : Lavish Habits"></iframe></div>
+<span class="ptitle">Lavish Habits</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Ouverture du troisième acte, où l&#x27;étalage du luxe s&#x27;accompagne de la crainte d&#x27;être tué.</p></div>
+<h3>Histoire du morceau</h3><p>The Alchemist y utilise Sakano Ueno Ie de la chanteuse japonaise Junko Ohashi, second emprunt au répertoire japonais après Gas Station Sushi. Clash y relève certains des meilleurs jeux de mots de Gibbs. Le morceau tient en un seul couplet encadré par une formule répétée, et sa première moitié a été largement commentée pour les personnalités qu&#x27;elle vise.</p>
+<h3>Le texte en résumé</h3><p class="resume">Gibbs s&#x27;en prend d&#x27;abord au commentateur DJ Akademiks, avec lequel il est en conflit depuis 2020, puis à Gunna, pour l&#x27;accord judiciaire que celui-ci a conclu en 2022, et raille Diddy. Le ton change au milieu du couplet : il énumère les effets de la pauvreté, puis ceux de la réussite pour un homme noir, et cite trois rappeurs assassinés, Nipsey Hussle, Takeoff et Young Dolph. Les montres et le pendentif en forme de lapin qui donnent son titre au morceau apparaissent ainsi comme des signes de statut autant que des motifs de danger.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154339" title="Paroles Genius : Lavish Habits"></iframe></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t10">&larr; Précédent</a><a class="btn" href="#t12">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t12" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte III</div>
+<h2><span class="num">12</span> Gold Feet</h2>
+<p class="meta">3:41 · Invités : JID · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t11">&larr; Précédent</a><a class="btn" href="#t13">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/gold-feet/1824019687?i=1824020001" title="Apple Music : Gold Feet"></iframe></div>
+<span class="ptitle">Gold Feet</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; Beats Per Minute souligne le caractère abstrait de son piano.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Exercice de virtuosité partagé avec JID, dont le couplet est le plus commenté de l&#x27;album.</p></div>
+<h3>Histoire du morceau</h3><p>Un extrait avait été présenté en public quelques jours avant la sortie de l&#x27;album. The Alchemist construit le beat sur des traits de piano ascendants et descendants. Genius relève deux interpolations : GhettoMusick d&#x27;OutKast, dont Gibbs reprend le « feelin&#x27; good, feelin&#x27; great », et Ma Boy de JID et Lute. RapReviews estime que JID surpasse son hôte et Mixtape Madness s&#x27;arrête sur ses rimes internes ; Pitchfork, à l&#x27;inverse, trouve le morceau daté.</p>
+<h3>Le texte en résumé</h3><p class="resume">Les « gold feet » désignent des jantes dorées : Gibbs préfère les offrir à sa Chevrolet Caprice plutôt que d&#x27;acheter une bague. Son couplet évoque l&#x27;approvisionnement entre Los Angeles et San Diego et rend hommage à Lisa « Left Eye » Lopes, du groupe TLC. JID adopte une écriture plus imagée : Atlanta et le quartier de Mechanicsville, un ami d&#x27;enfance dont la trajectoire criminelle est mise en parallèle avec la sienne, puis Howard Hughes, figure de la fortune et de la folie. Les deux rappeurs partagent la même question finale, « how &#x27;bout you? ».</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154333" title="Paroles Genius : Gold Feet"></iframe></div>
+<div class="extra">
+
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t11">&larr; Précédent</a><a class="btn" href="#t13">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t13" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte III</div>
+<h2><span class="num">13</span> Jean Claude</h2>
+<p class="meta">3:04 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t12">&larr; Précédent</a><a class="btn" href="#t14">Suivant &rarr;</a></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/jean-claude/1824019687?i=1824020007" title="Apple Music : Jean Claude"></iframe></div>
+<span class="ptitle">Jean Claude</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; Clash rapproche la production de l&#x27;avant-funk.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Réflexion sur l&#x27;inconstance du succès, placée sous le signe de Bloodsport et de Jean-Claude Van Damme.</p></div>
+<h3>Histoire du morceau</h3><p>Beats Per Minute associe la chaleur du morceau aux couchers de soleil de Miami et juge qu&#x27;il n&#x27;aurait pas pu figurer sur le premier Alfredo, plus sombre. Pitchfork cite l&#x27;ouverture du couplet comme exemple de la tension que Gibbs sait créer avec des moyens simples. L&#x27;outro contient un dialogue sur les sommets à gravir, qui annonce le titre suivant, A Thousand Mountains.</p>
+<h3>Le texte en résumé</h3><p class="resume">La comptine « she loves me, she loves me not » s&#x27;applique d&#x27;abord à une femme, attirée par la réussite, puis au rap, qui « don&#x27;t love nobody ». Gibbs recommande la constance et compare la vie au tournoi clandestin de Bloodsport (1988). Il revient sur la cérémonie des Grammy Awards de 2021, où Alfredo avait perdu face à King&#x27;s Disease de Nas, et compare cette défaite au Heisman Trophy rendu par le footballeur Reggie Bush. Un passage évoque sans le nommer Benny the Butcher, blessé par balle sur un parking de Houston en 2020.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154341" title="Paroles Genius : Jean Claude"></iframe></div>
+<div class="extra">
+<div><h3>Anecdotes</h3><ul><li>Le frère de Gibbs, Matthew, cité dans le couplet pour son doctorat, est médecin selon Genius.</li></ul></div>
+</div>
+
+<div class="pn bottom"><a class="btn" href="#t12">&larr; Précédent</a><a class="btn" href="#t14">Suivant &rarr;</a></div>
+</section>
+<section class="track" id="t14" hidden>
+<div class="trackhead">
+<div><div class="kicker">Alfredo 2 (2025) · Acte III</div>
+<h2><span class="num">14</span> A Thousand Mountains</h2>
+<p class="meta">4:05 · Invités : aucun · Production : The Alchemist</p></div>
+<div class="pn"><a class="btn" href="#t13">&larr; Précédent</a><span></span></div>
+</div>
+<div class="player"><div class="pcrop"><iframe class="am" src="about:blank" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" data-src="https://embed.music.apple.com/fr/album/a-thousand-mountains/1824019687?i=1824020102" title="Apple Music : A Thousand Mountains"></iframe></div>
+<span class="ptitle">A Thousand Mountains</span><button class="ptoggle" type="button">Réduire</button></div>
+<div class="genre"><span class="glabel">Genre</span><span class="gtag" tabindex="0">Gangsta rap<span class="gdef">Apparu au milieu des années 1980 (Schoolly D, Ice-T, N.W.A), il prend pour sujet la rue, la drogue et la violence, à la première personne. Références : 2Pac, Scarface et, pour la génération de Gibbs, Jeezy.</span></span><span class="gtag" tabindex="0">Midwest rap<span class="gdef">Rap du Midwest américain (Chicago, Cleveland, Detroit, Saint-Louis, Gary), affirmé dans les années 1990. Il se distingue souvent par des débits rapides et mélodiques, au croisement des influences du Sud et des deux côtes ; références : Bone Thugs-N-Harmony, Twista, Crucial Conflict.</span></span><p class="gsrc">Genius étiquette le titre gangsta rap et Midwest rap ; RapReviews y voit le morceau le plus cinématographique du disque.</p></div>
+<div class="phrase"><h3>En une phrase</h3><p>Conclusion à la flûte, où Gibbs évoque la tentation de disparaître dans les montagnes.</p></div>
+<h3>Histoire du morceau</h3><p>Genius relève un sample de Neptune&#x27;s Empire Part 1 du groupe Neptune&#x27;s Empire. Les bois et le piano sombre rapprochent le morceau d&#x27;une bande originale de film policier japonais, selon RapReviews ; Clash y voit un sommet du travail de The Alchemist. Le clip, réalisé par Nick Walker, a été publié le 31 juillet 2025 et prolonge l&#x27;univers du court métrage tourné au Japon.</p>
+<h3>Le texte en résumé</h3><p class="resume">Gibbs se compare à André 3000, qui a délaissé le rap pour un album de flûte, New Blue Sun (2023), et imagine à son tour partir dans les montagnes avec un instrument. Cette image de retrait, reprise à la fin du morceau, côtoie l&#x27;affirmation inverse, celle d&#x27;une carrière de vingt ans loin d&#x27;être terminée. Il se présente en Bruce Wayne noir, allusion à Batman Begins, et cite l&#x27;explorateur Matthew Henson, associé à la conquête du pôle Nord. Le dernier couplet rappelle ses origines à l&#x27;est de Gary, entre aide alimentaire et logements sociaux.</p>
+<h3>Paroles et annotations (Genius)</h3>
+<div class="genwrap"><iframe class="gframe" data-gid="12154330" title="Paroles Genius : A Thousand Mountains"></iframe></div>
+<div class="extra">
+
+</div>
+<div class="clip"><h3>Clip officiel</h3><div class="ytbox"><a class="ytthumb" href="https://www.youtube.com/watch?v=k3OTpuNep_o" target="_blank" rel="noopener" title="Lire sur YouTube"><img src="https://i.ytimg.com/vi/k3OTpuNep_o/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span></a><iframe class="yt" src="about:blank" data-src="https://www.youtube-nocookie.com/embed/k3OTpuNep_o?rel=0" title="Clip officiel : A Thousand Mountains" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a class="lnk" href="https://www.youtube.com/watch?v=k3OTpuNep_o" target="_blank" rel="noopener">Voir sur YouTube</a></div>
+<div class="pn bottom"><a class="btn" href="#t13">&larr; Précédent</a><span></span></div>
+</section>
+<footer>Sources : Genius (crédits, samples, annotations), Apple Music (durées, date de sortie), Wikipédia en anglais (contexte, actes, classements), critiques de Pitchfork, Clash, Consequence, Beats Per Minute, RapReviews et Mixtape Madness (juillet 2025), iHeart (25 juillet 2025), chaîne YouTube de Freddie Gibbs. Les annotations Genius sont rédigées par des contributeurs et affichées depuis Genius. Usage personnel.</footer>
+</main>
+</div>
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section.track'));
+  var intro=document.getElementById('intro');
+  var links=[].slice.call(document.querySelectorAll('[data-n]'));
+
+  try{if(localStorage.getItem('pmin')==='1'){document.documentElement.classList.add('pmin');[].forEach.call(document.querySelectorAll('.ptoggle'),function(x){x.textContent='Afficher le lecteur';});}}catch(e){}
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.ptoggle');if(!b)return;var m=document.documentElement.classList.toggle('pmin');try{localStorage.setItem('pmin',m?'1':'0');}catch(e){}
+    [].forEach.call(document.querySelectorAll('.ptoggle'),function(x){x.textContent=m?'Afficher le lecteur':'Réduire';});});
+  var LOCAL=location.protocol==='file:'; if(LOCAL) document.documentElement.classList.add('local');
+  function loadGenius(sec){
+    var f=sec.querySelector('iframe.gframe'); if(!f||f.dataset.loaded) return;
+    var id=f.dataset.gid; f.dataset.loaded='1';
+    var GCSS="body{margin:0;padding:14px 482px 14px 18px!important;width:auto!important;position:relative;font-family:Archivo,system-ui,sans-serif;background:#fff}[data-genius-referent-id]{background:#ffe0d9!important;color:inherit!important;cursor:pointer}[data-genius-referent-id]:hover,[data-genius-is-highlighted]{background:#ffc4b8!important}genius-back-page{position:absolute!important;left:auto!important;right:12px!important;bottom:auto!important;width:440px!important;max-width:none!important;overflow:hidden!important;z-index:50!important;border:2px solid #201e1d!important;background:#fff!important;box-shadow:none!important;transform:none!important;margin:0!important;transition:top .18s ease-out}genius-back-page:not(.showing){display:none!important}html.gpre genius-back-page{opacity:0!important;pointer-events:none!important}genius-back-page iframe{position:absolute!important;left:0!important;width:100%!important;height:14000px!important;border:0!important}genius-back-page .gx{position:absolute;top:4px;right:6px;z-index:2;border:0;background:#201e1d;color:#fff;font:600 16px/1 Archivo,system-ui,sans-serif;width:26px;height:26px;cursor:pointer}genius-back-page-mobile-clickjacker{display:none!important}html.com-genius-Genius-showing,html.com-genius-Genius-showing body{overflow:visible!important}", GJS="(function(){\nvar A={};\nvar W=440,cur=null,anchorY=0;\nfunction panel(){return document.querySelector('genius-back-page');}\nfunction zoomF(){return 1;}\nfunction setup(id){\n  var c=panel();if(!c)return;var m=A[id]||[90,690],T=m[0]-4,H=m[1]-m[0]+6,z=zoomF();\n  c.style.setProperty('zoom',z,'important');\n  c.style.setProperty('height',H+'px','important');\n  var f=c.querySelector('iframe');if(f){f.style.setProperty('top',(-T)+'px','important');}\n  if(!c.querySelector('.gx')){var b=document.createElement('button');b.className='gx';b.type='button';b.textContent='\u00d7';b.title='Fermer';\n    b.addEventListener('click',function(e){e.stopPropagation();e.preventDefault();cur=null;document.body.dispatchEvent(new MouseEvent('click',{bubbles:true}));});c.appendChild(b);}\n}\nfunction place(){\n  var c=panel();if(!c||!cur)return;var z=zoomF(),h=c.offsetHeight*z,top=anchorY,vt=window.scrollY,vh=window.innerHeight;\n  try{var fe=window.frameElement;if(fe){var r=fe.getBoundingClientRect();vt=-r.top;vh=window.parent.innerHeight;}}catch(e){}\n  var D=document.documentElement.scrollHeight;\n  if(h<vh-24){top=Math.max(anchorY,vt+12);}else{top=Math.max(anchorY,Math.min(vt+12,anchorY));}\n  top=Math.max(4,Math.min(top,D-h-4));\n  c.style.setProperty('top',(top/z)+'px','important');\n}\nvar pre=null;\nfunction stopPre(){if(pre){clearTimeout(pre);pre=null;}document.documentElement.classList.remove('gpre');}\nfunction preload(){\n  var els=[].slice.call(document.querySelectorAll('[data-genius-referent-id]'));\n  if(!els.length){pre=setTimeout(preload,200);return;}\n  var seen={},list=[];els.forEach(function(x){var i=x.getAttribute('data-genius-referent-id');if(!seen[i]){seen[i]=1;list.push(x);}});\n  var all=list.concat(list),k=0,tries=0;document.documentElement.classList.add('gpre');\n  function next(){if(k>=all.length){document.body.dispatchEvent(new MouseEvent('click',{bubbles:true}));cur=null;stopPre();return;}\n    all[k++].click();pre=setTimeout(next,120);}\n  (function warm(){var c=panel();\n    if(c&&c.classList.contains('showing')){k=1;pre=setTimeout(next,120);return;}\n    if(++tries>40){stopPre();return;}\n    list[0].click();pre=setTimeout(warm,250);})();\n}\npre=setTimeout(preload,300);\ndocument.addEventListener('click',function(e){\n  var a=e.target.closest&&e.target.closest('[data-genius-referent-id]');if(!a)return;\n  if(e.isTrusted&&document.documentElement.classList.contains('gpre'))stopPre();\n  var c=panel();\n  if(c&&c.classList.contains('showing')&&!a.hasAttribute('data-genius-is-highlighted')){document.body.dispatchEvent(new MouseEvent('click',{bubbles:true}));}\n  var id=a.getAttribute('data-genius-referent-id'),r=a.getBoundingClientRect(),z=zoomF();\n  cur=id;anchorY=(z<1)?(r.bottom+window.scrollY+8):(r.top+window.scrollY-12);\n  setup(id);place();setTimeout(function(){setup(id);place();},400);setTimeout(place,1200);\n},true);\ntry{window.parent.addEventListener('scroll',place,{passive:true});window.parent.addEventListener('resize',place);}catch(e){}\nwindow.addEventListener('scroll',place,{passive:true});\n})();\n";
+    f.srcdoc='<!DOCTYPE html><html><head><meta charset="utf-8"><base href="https://genius.com/" target="_blank"><style>'+GCSS+'<\/style><script>'+GJS+'<\/script></head><body><div id="rg_embed_link_'+id+'" class="rg_embed_link" data-song-id="'+id+'"></div><script crossorigin src="https://genius.com/songs/'+id+'/embed.js"><\/script></body></html>';
+    function fit(){try{var d=f.contentDocument; if(d&&d.body){var h=Math.max(d.body.scrollHeight,d.documentElement.scrollHeight); if(h>200) f.style.height=(h+40)+'px';}}catch(e){}}
+    f.addEventListener('load',function(){fit(); setTimeout(fit,800); setTimeout(fit,2500); try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}});
+  }
+  function show(){
+    var m=location.hash.match(/^#t(\d+)$/); var n=m?+m[1]:0;
+    if(n<1||n>secs.length) n=0;
+    intro.hidden = n!==0;
+    secs.forEach(function(s,i){ var on=(i+1)===n; s.hidden=!on;
+      s.querySelectorAll('iframe[data-src]').forEach(function(f){ var want=(on&&!(LOCAL&&f.classList.contains('yt')))?f.dataset.src:'about:blank'; if(f.getAttribute('src')!==want) f.setAttribute('src',want); }); });
+
+    if(n>0) loadGenius(secs[n-1]);
+    links.forEach(function(a){ a.classList.toggle('active', +a.dataset.n===n); });
+    var act=document.querySelector('.mobnav a.active'); if(act) act.scrollIntoView({inline:'center',block:'nearest'});
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show); show();
+  document.addEventListener('keydown',function(e){
+    if(e.target.closest&&e.target.closest('input,textarea')) return;
+    var m=location.hash.match(/^#t(\d+)$/); var n=m?+m[1]:0;
+    if(e.key==='ArrowRight'&&n<secs.length) location.hash='#t'+(n+1);
+    if(e.key==='ArrowLeft'&&n>0) location.hash= n===1?'#intro':'#t'+(n-1);
+  });
+})();
+</script>
+</body>
+</html>
